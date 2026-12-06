@@ -1,69 +1,136 @@
-# Attunement Monthly Observatory
+# Attunement Observatory
 
-A monthly foresight loop across 22 Human–AI themes that treats deep research
-as **re-search**: every run grades the previous runs' claims against reality
-before making new ones. The project transforms abstract philosophical
-questions into grounded, institutional near-future scenarios, and keeps a
-public score of how its own claims fare.
+A weekly foresight loop across 22 Human-AI themes. Each week a frontier model
+is asked to look at one group of themes, find the question each one needs
+asked now, explore it in five loops of question and answer, and imagine the
+world that exploration points to. Then the observatory holds the model to it:
+every scenario is turned into dated, falsifiable bets, and every later run
+starts by grading earlier bets against what actually happened.
 
-## 🚀 Mission
+It is not a prediction engine. It is an instrument for listening to how a
+model imagines the near future, with a public score of how those imaginings
+fare.
 
-Produce evidence-anchored foresight artifacts on a 0–5 year horizon, with a
-compounding memory (the signals ledger) and an honest monthly scorecard.
+## How it works (method v3)
 
-## 🛠 Architecture (method v2)
+```text
+every week, for one cohort of 5 or 6 themes
 
-Agent skills for Claude Code, orchestrated as a phased monthly loop.
+  grade      check the theme's open claims against reality    web research
+  question   find the question the theme needs asked now      web research
+  explore    an answer, then five loops: a new lens, a        pure imagination
+             non-obvious question, an unrestrained answer
+  scenario   one lived world, within ten years                pure imagination
+  bets       three dated claims that test the scenario        web research
 
-- **Entry point**: `CLAUDE.md` (learning contract, invariants, loop definition)
-- **Skills**: `.claude/skills/`, `orchestrator` is the only monthly entry skill
-- **Themes**: `themes/THEMES.md` (22 themes)
-- **Memory**: `ledger/`, append-only per-theme claims + bounded `CALIBRATION.md`
-- **Output**: `output/YYYY-MM-DD/` (one folder per run, so multiple runs in a month compound instead of overwriting)
-- **Method changes**: `proposals/`, quarterly `instrument-review`, human-merged
+every four weeks, when all 22 themes are fresh
 
-## 🔄 The monthly loop
+  calibration   what the grades say about the pipeline's own biases
+  delta report  the receipts
+  frameworks    several models each map the 22 scenarios into five waves
+  meta          where those models agree, diverge and drift
+  outlook       the essay
+```
 
-1. **Grade** (`signal-grading`), research every open ledger claim; grade it
- confirmed / decayed / falsified / expired / open, with sources. Distill
- recurring errors into bounded calibration heuristics.
-2. **Sweep** (`evidence-sweep`), real, cited research across all 22 themes.
- Hard citation gate: no URL + date, no claim. Each sweep logs 2–4 new
- falsifiable claims to the ledger.
-3. **Select** (`theme-selection`), rank themes by evidence delta; pick 4–6
- for deep dives. Every theme is covered at least once per 5 months.
-4. **Deep-dive** (selected themes only), structural-question → exploration →
- PESTLE → forces-feelings → scenario → epistemic eval.
-5. **Outlook** (`outlook-generator`, manual after human review), the monthly
- essay, opening with the scorecard and what changed since last month.
+Two rules shape everything:
 
-## 🧠 The learning contract
+**Evidence flows downstream only.** The question, the exploration and the
+scenario see the theme and one short paragraph of standpoint
+(`prompts/lens.md`). They never see the ledger, earlier grades or the
+calibration memo. Accountability is attached after the imagining, as bets.
+The model's picture of the future stays its own, and the ledger scores it.
 
-Three layers, three speeds (details in `CLAUDE.md`):
+**Code owns what must be exact; the model owns what needs judgment.** The
+schedule, the budget, the ledger and the house style live in Python
+(`observatory/`). What the model is asked lives in thirteen short prompts
+(`prompts/`). The model never edits the ledger: it proposes grades and bets
+as data, and code that can only append writes them.
 
-| Layer | Where | Changes | Gate |
-|-------|-------|---------|------|
-| State | `ledger/*.md` | every run | append-only |
-| Calibration | `ledger/CALIBRATION.md` | monthly | max 10 heuristics, evidence-cited, auto-expiring |
-| Instrument | `.claude/skills/` | quarterly at most | human merges proposals, METHOD_VERSION bump |
+## Setup (once)
 
-Calibration corrects the pipeline's observed biases without touching the
-skills; skills only change through human-reviewed proposals, so scorecards
-stay comparable within a method version.
+You need Python 3.11 or newer.
 
-## 🗓 Monthly operating procedure
+```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python -m observatory doctor        # creates .env; open it and paste your API key
+python -m observatory doctor --live # checks the key with one tiny paid call
+```
 
-Target run date: the 25th of each month.
+`doctor --live` costs about a cent and tells you the key works and which
+credential was used. The key in `.env` is a Claude Platform
+key, so runs draw on API credits and never on a Claude subscription. `.env`
+is ignored by git.
 
-1. Run `orchestrator` (Phases A–D).
-2. Review the grading scorecards, SELECTION.md, and the deep-dive evals.
-3. Regenerate weak artifacts if needed.
-4. Run `outlook-generator` in `debug` mode; review for readability and grounding.
-5. Run `outlook-generator` in `production` mode for publication.
+## Every week
 
-## 📜 History
+```bash
+./automation/weekly.sh
+```
 
-The `output/2026-02/` run predates method v2 (built with a different
-architecture and no real research). Its forward-looking horizon claims were
-seeded into the ledger, marked ungrounded, so the first v2 run can grade
-the old baseline.
+This starts (or continues) the run on its own branch, commits, pushes and
+opens a pull request. Review the pull request, merge it, done. The pieces,
+if you want to run them yourself:
+
+```bash
+python -m observatory status          # where things stand, whose turn it is
+python -m observatory run --dry-run   # the plan, spending nothing
+python -m observatory run             # do it, or continue where it stopped
+```
+
+A run pauses cleanly when it reaches `per_run_usd` in `observatory.toml`, or
+when a step fails. Starting it again does only what is missing. If it paused
+on the budget, continue with a higher cap: `./automation/weekly.sh --budget 40`.
+
+## Every four weeks
+
+```bash
+python -m observatory close
+```
+
+Writes `output/cycle-<date>/`: calibration, delta report, one framework per
+model in `[framework] models`, the meta-analysis, and the outlook.
+
+## Comparing models
+
+Two ways, both holding the input constant so the difference is the model.
+
+- **Frameworks.** At every close, each model in `[framework] models` builds a
+  five-wave framework from the same 22 scenarios. `meta.md` compares them and
+  tracks drift against the previous cycle.
+- **Lanes.** `python -m observatory lane --model <id>` lets another model run
+  the exploration and scenario for the same questions. Results sit beside the
+  main ones in `<run>/<theme>/lanes/<model>/`. Lanes never touch the ledger.
+  Model ids starting with `openrouter/` go through OpenRouter and need
+  `OPENROUTER_API_KEY` in `.env`.
+
+## Where things are
+
+| Path | What it is |
+|---|---|
+| `observatory.toml` | models, budgets, cohorts: everything you tune |
+| `prompts/` | what the model is asked. This is the method |
+| `observatory/` | the program. Start with `steps.py` |
+| `ledger/` | the claims and their grades, append-only. The asset |
+| `output/<date>/` | one weekly run. Start with `RUN.md` |
+| `output/cycle-<date>/` | one cycle close |
+| `proposals/` | the record of every change to the method |
+| `tests/` | `python -m pytest`: the whole pipeline against a scripted model |
+
+## Changing the method
+
+Scorecards are only comparable within one `METHOD_VERSION`
+(`observatory/__init__.py`). A change to a prompt, the cohorts or the code
+that shapes output goes through `proposals/` and bumps the version. The
+calibration memo is how the pipeline learns between versions without anyone
+touching a prompt.
+
+## History
+
+- v1 (2025-11 to 2026-02): notebooks, many models, five-wave frameworks.
+  [ai-attunement-observability](https://github.com/SwePalm/ai-attunement-observability)
+- v2 (2026-07 to 2026-10): Claude Code skills, the ledger, calibration.
+  Last v2 commit: `b365210`. Its output folders are kept as they were.
+- v3 (2026-12): this. See `proposals/2026-12-method-v3.md` for what changed
+  and why.

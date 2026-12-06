@@ -1,12 +1,13 @@
 # Calibration memo
 
-Written only by `signal-grading`. Read by `evidence-sweep`,
-`scenario-generator`, and `scenario-eval` as context.
+The pipeline's observed biases in writing and grading claims. Updated at each
+cycle close by `observatory/calibration.py` from changes the model proposes.
+Read by the bets step as a checklist against itself.
 
-Hard bounds: max 10 active heuristics; each must cite >= 2 graded claim IDs;
-each has an expiry and is retired unless re-confirmed by new grades.
-This file never modifies skills, `instrument-review` is the human-gated
-path for method changes.
+Hard bounds, enforced in code: max 10 active heuristics; each new one must
+cite >= 2 real claim IDs; each has an expiry and is retired unless
+re-confirmed by new grades. This file never changes prompts,
+`instrument-review` is the human-gated path for method changes.
 
 Heuristic format:
 
