@@ -1,6 +1,8 @@
 # Proposals
 
-Output of `instrument-review` (quarterly, manual). Each file proposes skill
-diffs with evidence, expected effect, and drift risk. A human merges (or
-declines) and bumps METHOD_VERSION in CLAUDE.md on merge. Agents never
-apply these changes themselves.
+The record of every change to the method. A proposal names the files and the
+exact text to change, the evidence, the expected effect and the drift risk.
+The maintainer merges or declines; on merge, `METHOD_VERSION` in
+`observatory/__init__.py` is bumped and scorecards before and after are no
+longer comparable. Agents propose here and never apply changes themselves
+(see the `instrument-review` skill).
