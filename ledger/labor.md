@@ -171,6 +171,33 @@ Format: see ledger/README.md. Append-only.
   - none yet
  - 2026-12-06: open, A search for lawsuits against SB 947, SB 951 or AB 1883 found no court challenge or news report so far; the window runs to 2026-12 and has not closed.
 
+### labor-2026-12-01
+- Claim: The PCAOB (Board or staff) publishes a new staff spotlight, staff guidance document or proposed standard amendment dated 7 Dec 2026 to 31 Mar 2027 that specifically addresses auditor supervision or review of output produced by generative-AI or agentic tools (e.g., reviewer reliance, documentation of review).
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-03)
+- Source: https://pcaobus.org/documents/generative-ai-spotlight.pdf, Jul 2024
+- Origin: scenario output/2026-12-06/labor/scenario.md
+- Baseline: as of 2026-12-06, As of Dec 2026 the only PCAOB staff spotlight specifically on generative AI is the July 2024 one; a search found no 2026 PCAOB generative-AI spotlight. Staff guidance in late 2025 covered electronic-information reliability under AS 1105 (secondary-source report).
+- Status: open
+- Grades:
+
+### labor-2026-12-02
+- Claim: The PCAOB announces a settled or litigated disciplinary order against a registered audit firm or named auditor between 7 Dec 2026 and 30 Sep 2027 whose published findings cite deficient supervision, review or documentation of work produced with AI or automated tools.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-09)
+- Source: https://news.bgov.com/financial-accounting/us-audit-board-targets-ai-misuse-with-specialty-enforcement-unit, Nov 2026
+- Origin: scenario output/2026-12-06/labor/scenario.md
+- Baseline: as of 2026-12-06, Bloomberg Government headlined on 10 Nov 2026 that the PCAOB created a specialty enforcement unit targeting AI misuse. I could read only the headline. I found no PCAOB order citing AI-related review failures.
+- Status: open
+- Grades:
+
+### labor-2026-12-03
+- Claim: A Big Four firm (Deloitte, PwC, EY or KPMG) publicly announces a program that gives junior or associate audit staff access to senior reviewers' recorded AI-agent sessions or reasoning transcripts, or scored expectations recorded before agent output, as a training or review tool, by 30 Jun 2027.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://www.aol.com/articles/big-fours-ai-revolution-problem-111001677.html, 2026
+- Origin: scenario output/2026-12-06/labor/scenario.md
+- Baseline: as of 2026-12-06, Big Four firms are retraining juniors to supervise AI output (PwC, Deloitte, EY coverage from 2026). I found no announcement of a transcript-sharing or recorded-expectation program.
+- Status: open
+- Grades:
+
 ## Resolved claims
 
 ### labor-2026-02-01
