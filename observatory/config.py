@@ -41,6 +41,8 @@ class Config:
     parallel: int
     exploration_loops: int
     bets_per_theme: int
+    answer_words: int
+    effort: dict[str, str]
     framework_models: list[str]
     cohorts: dict[str, list[str]]
     anthropic_key: str
@@ -81,6 +83,8 @@ def load_config(root: Path = ROOT) -> Config:
         parallel=int(data["run"]["parallel"]),
         exploration_loops=int(data["run"]["exploration_loops"]),
         bets_per_theme=int(data["run"]["bets_per_theme"]),
+        answer_words=int(data["run"].get("answer_words", 700)),
+        effort=dict(data.get("effort", {})),
         framework_models=list(data["framework"]["models"]),
         cohorts={k: list(v) for k, v in data["cohorts"].items()},
         anthropic_key=env.get("ANTHROPIC_API_KEY", ""),
