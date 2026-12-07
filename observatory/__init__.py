@@ -7,4 +7,4 @@ everything that needs judgment (asking, exploring, imagining, grading).
 
 # Scorecards are only comparable inside one method version. Bump this when a
 # prompt in prompts/ or a rule in this package changes what a run produces.
-METHOD_VERSION = "3.0"
+METHOD_VERSION = "3.1"
