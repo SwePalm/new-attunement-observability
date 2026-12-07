@@ -26,7 +26,7 @@ def test_real_claims_parse_completely():
             assert claim.text and claim.logged and claim.resolve_by, claim.id
         assert all(c.status == "open" for c in book.open), path.name
         assert all(c.status != "open" for c in book.resolved), path.name
-    assert total == 432
+    assert total >= 432      # the count on the day v3 was built; it only grows
 
 
 def test_grading_only_appends_and_moves(cfg):
