@@ -30,6 +30,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
  - 2026-08-04: open, the AI Omnibus is now in force and the Commission's own framework page lists 2 December 2027 as the Annex III application date, with no further deferral adopted or proposed as of this run (source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai, Aug 2026)
  - 2026-09-25: open, the Commission's AI framework page (last updated 3 Aug 2026) still lists 2 December 2027 as the Annex III application date and practitioner coverage dated 23 Sep 2026 reports no proposed or adopted deferral beyond it, so the date is holding but cannot resolve before Dec 2027 (source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai, Aug 2026)
+  - 2026-10-02: open, the Commission's AI framework page still lists 2 December 2027 for Annex III and no further deferral was found proposed or adopted in a week-old search; cannot resolve before Dec 2027 (source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai, Aug 2026)
  - 2026-12-07: open, Law-firm coverage of the Digital Omnibus (Council final approval 29 Jun 2026) still gives 2 Dec 2027 for Annex III and I found no further deferral proposal, but the resolve-by month (Jan 2028) is in the future; I did not re-open the Commission page.
 
 ### trust-2026-07-02
@@ -40,6 +41,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
  - 2026-08-04: open, the Article 50 transparency obligations became applicable only on 2 August 2026 (two days before this run), with enforcement assigned to national market surveillance authorities, the AI Office and the EDPS and fines up to 15M EUR or 3% of turnover, so no action could yet have issued (source: https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en, Aug 2026)
  - 2026-09-25: open, searched English and Spanish (AESIA) coverage for any Article 50 warning or enforcement action against a named deployer and found none; practitioner analysis dated 17 Sep 2026 describes enforcement as resting with national market surveillance authorities with no cases yet reported (source: https://www.claytonutz.com/insights/2026/september/no-hiding-in-plain-text-the-eu-ai-acts-transparency-rules-are-now-in-force, Sep 2026)
+  - 2026-10-02: open, a search for an Article 50 warning or enforcement action against a named deployer found none; coverage five weeks after 2 Aug 2026 reports the enforcement ledger at zero (source: https://www.aiactblog.nl/en/posts/article-50-enforcement-fines-ai-act-2026, Sep 2026)
  - 2026-12-07: open, Searched for a first Article 50 enforcement action or warning against a named deployer and found only guidance (Commission guidelines of 20 Jul 2026) and commentary that enforcement sits with national authorities, with nothing reported; the window runs to Sep 2027.
 
 ### trust-2026-08-01
@@ -50,6 +52,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the statement remains proposed only: published in the Federal Register on 7 Jul 2026 under docket FTC-2026-0859 with comments closing 31 Jul 2026, and no final statement or Commission vote has been announced as of this run (source: https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems, Jul 2026)
   - 2026-09-25: open, the FTC press release index for Aug and Sep 2026 shows no final AI accuracy policy statement, the Federal Register lists only the 7 Jul 2026 proposed notice under this docket, and PYMNTS reported on 2 Sep 2026 that the FTC has not said whether or when it will finalize (source: https://www.pymnts.com/news/artificial-intelligence/2026/the-ftc-is-coming-for-ais-honesty-problem/, Sep 2026)
+  - 2026-10-02: open, the Federal Register still lists only the 7 Jul 2026 proposed notice for this docket and no final statement was found on ftc.gov or in news search
   - 2026-12-07: open, Searches show only the 1 Jul 2026 proposed statement (Federal Register, 7 Jul, docket FTC-2026-0859) and comment letters, with no sign of a final statement; I did not open the FTC press index, and the window runs to Mar 2027.
 
 ### trust-2026-08-03
@@ -60,6 +63,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the AITE results pages exist but carry only placeholder rows ("Example Model 1", submitted 1 May 2026) across all three use cases (quantum dot control, genome variant curation, public safety visual event recognition), with no real submitting organizations, models or scores posted and the site last updated 24 Jul 2026 (source: https://pages.nist.gov/ai-technology-evaluation/ai_component_results/, Jul 2026)
   - 2026-09-25: open, the AITE results pages still carry only the "Example Model 1" placeholder row (submitted 1 May 2026) for all three use cases and remain last updated 24 Jul 2026, so no real results have been published although NIST said first evaluations would start in Aug 2026 (source: https://pages.nist.gov/ai-technology-evaluation/ai_component_results/, Jul 2026)
+  - 2026-10-02: open, the AITE results page still shows only placeholder rows and 'Last updated on Jul 24, 2026', so no real results are published (source: https://pages.nist.gov/ai-technology-evaluation/ai_component_results/, Jul 2026)
   - 2026-12-07: open, I did not re-check the NIST AITE results pages this run, so the Sep 2026 placeholder-only status is unchanged as far as I know; the window runs to Jun 2027.
 
 ### trust-2026-08-04
@@ -70,6 +74,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the bill is H.R. 9917, introduced 23 Jul 2026, referred to House Homeland Security the same day and to the Subcommittee on Cybersecurity and Infrastructure Protection on 24 Jul 2026, with no hearing, markup or other committee consideration recorded in the official bill status as of this run (source: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml, Aug 2026)
   - 2026-09-25: open, the official bill status (record updated 16 Sep 2026) still shows only introduction and referral to the Homeland Security subcommittee on 24 Jul 2026, with no hearing or markup, while kill-switch activity in Sep 2026 moved to a failed Senate push and a California executive order instead (source: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml, Sep 2026)
+  - 2026-10-02: open, govinfo BILLSTATUS for H.R. 9917 shows only introduction (23 Jul 2026) and subcommittee referral (24 Jul 2026), no hearing or markup
   - 2026-12-07: open, I did not re-check the House bill status this run, so the last known state is introduction and referral only; the window runs to Jun 2027.
 
 ### trust-2026-08-07
@@ -88,6 +93,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+  - 2026-10-02: open, Anthropic's page (updated 1 Sep 2026) still describes the detection API as a private preview for eligible organizations with expansion planned, and secondary coverage reports no public checking tool (source: https://www.anthropic.com/news/claude-text-watermark, Sep 2026)
  - 2026-12-07: open, Claude help center article 16266773 still describes watermark detection as an eligibility-limited private preview, with no date for wider access and expansion 'over time'; the window runs to Jun 2027.
 
 ### trust-2026-09-02
@@ -97,12 +103,38 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+  - 2026-10-02: open, searched for any AIUC audit, certification or policy naming OpenAI, Anthropic, Google, Meta, xAI or Mistral and found only the 15 Sep 2026 Series A release, with certified customers still application-layer
  - 2026-12-07: open, SiliconANGLE (15 Sep 2026) says AIUC raised $40M to begin auditing frontier models but names no frontier lab, and later coverage found (Sierra certification on 17 Sep 2026) is application-layer only; the window runs to Jun 2027.
 
 ### trust-2026-09-03
 - Claim: Sen. John Kennedy's AI Emergency Button Act (S. 5417) records any further Senate action beyond its 16 Sep 2026 referral to Commerce (a committee hearing or markup, a renewed unanimous consent request, or its text filed as an amendment to another bill such as the NDAA), shown on govinfo/congress.gov bill status or by two reputable outlets, before the 119th Congress ends. Baseline 2026-09-25: govinfo record (updated 17 Sep 2026) shows only introduction and referral on 16 Sep 2026.
 - Horizon: 0–12 months (logged 2026-09, resolve by 2027-01)
 - Source: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5417.xml, Sep 2026
+- Status: open
+- Grades:
+  - none yet
+  - 2026-10-02: open, govinfo BILLSTATUS for S. 5417 (record updated 1 Oct 2026) shows only introduction and referral to Commerce on 16 Sep 2026; the Senate floor request was blocked by Sen. Rand Paul (objection, not a further recorded action) and no NDAA amendment was found
+
+### trust-2026-10-01
+- Claim: At least one of xAI, Mistral AI, Midjourney or HeyGen (the four providers an independent review found without a public detection tool) publicly launches a free, public tool that lets users check whether content was created or altered by that provider's own system, documented on the provider's site or reported by two reputable outlets.
+- Horizon: 0–12 months (logged 2026-10, resolve by 2027-01)
+- Source: http://www.kqed.org/news/12095398/new-california-law-requires-ai-companies-to-publish-detection-tools-are-they-complying, Aug 2026
+- Status: open
+- Grades:
+  - none yet
+
+### trust-2026-10-02
+- Claim: The US Court of Appeals for the Ninth Circuit issues an opinion or order deciding xAI's appeal of the denied preliminary injunction against California's AI training data transparency law (X.AI LLC v. Bonta, No. 26-1591).
+- Horizon: 0–12 months (logged 2026-10, resolve by 2027-03)
+- Source: https://www.caidp.org/cases/training-data-transparency/, Sep 2026
+- Status: open
+- Grades:
+  - none yet
+
+### trust-2026-10-03
+- Claim: NVIDIA makes Sentry (the BlueField-4 agent watchdog) available as a shippable product or software release, shown by a nvidia.com or GitHub release, or by Dell, HPE or Cisco announcing a Sentry-enabled system with a ship date.
+- Horizon: 0–12 months (logged 2026-10, resolve by 2027-03)
+- Source: https://www.storagereview.com/news/nvidia-open-agent-safety-platform-openshell-sentry-bluefield-4, Sep 2026
 - Status: open
 - Grades:
   - none yet
@@ -185,3 +217,12 @@ Format: see ledger/README.md. Append-only.
 - Status: confirmed
 - Grades:
   - 2026-09-25: confirmed, but as a retrodiction: Google DeepMind documented SynthID watermarking of text generated in the Gemini app and web experience on 14 May 2024 and restated Gemini text marking when signing the Article 50 Code of Practice in Jul 2026, so the claim's premise that only image-level marking was in place was wrong at logging (OpenAI still documents no ChatGPT text marking) (source: https://deepmind.google/discover/blog/watermarking-ai-generated-text-and-video-with-synthid/, May 2024)
+
+### trust-2026-08-07
+- Claim: The UK AI Security Institute publicly reports, through any channel (incident report, blog, evaluation policy, or published control standard), that real-time monitoring able to block out-of-scope agent actions mid-evaluation is in place, or discloses a further evaluation containment incident.
+- Horizon: 0-12 months (logged 2026-08, resolve by 2027-02)
+- Source: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing, Aug 2026
+- Status: confirmed
+- Grades:
+  - 2026-09-25: open, the AISI blog shows no post after the 4 Aug 2026 incident report except a 27 Aug 2026 compute-allocation tool, and the incident report still describes real-time monitoring as being introduced rather than in place, with no further containment incident disclosed (source: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing, Aug 2026)
+  - 2026-10-02: confirmed, AISI's 1 Oct 2026 post says it has made the committed changes including a synchronous LLM-based monitor that reviews agent activity as an evaluation runs and 'can block suspicious actions before they happen', and also disables internet access for agentic cyber evaluations (source: https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities, Oct 2026)
