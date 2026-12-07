@@ -23,7 +23,7 @@ from pathlib import Path
 from . import METHOD_VERSION, calibration, ledger as L, steps
 from .backend import Backend, Budget, StepFailed
 from .config import Config
-from .run import all_runs
+from .run import all_runs, folder_of
 
 
 def slug(model: str) -> str:
@@ -35,7 +35,7 @@ def latest_dives(cfg: Config) -> dict[str, dict]:
     found: dict[str, dict] = {}
     for state in reversed(all_runs(cfg)):
         for theme in state["themes"]:
-            folder = cfg.output_dir / state["run_date"] / theme
+            folder = cfg.output_dir / folder_of(state) / theme
             if theme not in found and (folder / "scenario.md").exists():
                 found[theme] = {
                     "run": state["run_date"], "folder": folder,
@@ -64,7 +64,7 @@ def grading_digest(cfg: Config, since: str) -> tuple[str, dict[str, int]]:
         if state["run_date"] <= since:
             continue
         for theme in state["themes"]:
-            path = cfg.output_dir / state["run_date"] / theme / "grading.json"
+            path = cfg.output_dir / folder_of(state) / theme / "grading.json"
             if not path.exists():
                 continue
             result = json.loads(path.read_text(encoding="utf-8"))
@@ -87,7 +87,7 @@ def bets_digest(cfg: Config, since: str) -> str:
         if state["run_date"] <= since:
             continue
         for theme in state["themes"]:
-            path = cfg.output_dir / state["run_date"] / theme / "bets.json"
+            path = cfg.output_dir / folder_of(state) / theme / "bets.json"
             if path.exists():
                 data = json.loads(path.read_text(encoding="utf-8"))
                 lines += [f"- {cid} (by {b['resolve_by']}): {b['claim']}"

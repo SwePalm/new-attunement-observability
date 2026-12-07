@@ -10,7 +10,7 @@ from . import METHOD_VERSION, ledger as L
 from .backend import Router, StepFailed
 from .close import close, cycles, lane, latest_dives
 from .config import load_config
-from .run import CHAIN, all_runs, execute, plan, unfinished_run
+from .run import CHAIN, all_runs, execute, folder_of, plan, unfinished_run
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -50,8 +50,8 @@ def main(argv: list[str] | None = None) -> None:
         if args.dry_run:
             return show_plan(cfg, state)
         if state["status"] == "complete":
-            raise SystemExit(f"The run of {state['run_date']} is already complete. There is one run "
-                             "folder per day: use --date YYYY-MM-DD to start another.")
+            raise SystemExit(f"The run in output/{folder_of(state)} is already complete. "
+                             "Leave out --date to start a new one.")
         need_key(cfg)
         if args.budget:
             cfg = replace(cfg, per_run_usd=args.budget)
@@ -69,7 +69,7 @@ def main(argv: list[str] | None = None) -> None:
     elif args.command == "next":
         state = plan(cfg)
         kind = "continue" if unfinished_run(cfg) else "done" if state["status"] == "complete" else "new"
-        print(f"{state['run_date']} {kind}")
+        print(f"{folder_of(state)} {kind}")
     elif args.command == "doctor":
         doctor(cfg, router, live=args.live)
 
@@ -80,8 +80,8 @@ def need_key(cfg) -> None:
 
 
 def show_plan(cfg, state: dict) -> None:
-    run_dir = cfg.output_dir / state["run_date"]
-    print(f"Run {state['run_date']}, cohort {state['cohort']} ({state['status']})")
+    run_dir = cfg.output_dir / folder_of(state)
+    print(f"Run {folder_of(state)}, cohort {state['cohort']} ({state['status']})")
     print(f"Budget: ${cfg.per_run_usd:.2f}, already spent ${state.get('spent_usd', 0):.2f}\n")
     calls = 0
     for theme in state["themes"]:
@@ -97,7 +97,7 @@ def status(cfg) -> None:
     runs = all_runs(cfg)
     print(f"Method v{METHOD_VERSION}. {len(runs)} run(s), {len(cycles(cfg))} cycle close(s).\n")
     for state in runs[-6:]:
-        print(f"  {state['run_date']}  {state['cohort']:20} {state['status']:9} ${state['spent_usd']:.2f}"
+        print(f"  {folder_of(state):12}  {state['cohort']:20} {state['status']:9} ${state['spent_usd']:.2f}"
               + (f"  blocked: {', '.join(state['blocked'])}" if state["blocked"] else ""))
     dives = latest_dives(cfg)
     print(f"\nThemes with a v3 scenario: {len(dives)} of {len(cfg.themes)}")
@@ -108,7 +108,7 @@ def status(cfg) -> None:
     print(f"Live open claims in the ledger: {live}")
     next_state = plan(cfg)
     verb = "Continue" if unfinished_run(cfg) else "Next"
-    print(f"\n{verb}: run {next_state['run_date']}, cohort {next_state['cohort']}")
+    print(f"\n{verb}: run {folder_of(next_state)}, cohort {next_state['cohort']}")
 
 
 def doctor(cfg, router, *, live: bool) -> None:
