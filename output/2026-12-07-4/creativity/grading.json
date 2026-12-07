@@ -1,0 +1,143 @@
+{
+  "theme": "creativity",
+  "date": "2026-12-07",
+  "grades": [
+    {
+      "id": "creativity-2026-07-01",
+      "grade": "open",
+      "note": "Searched for $100M+ rights-holder/platform deals through Dec 2026 and found only undisclosed-value deals (UMG-ElevenLabs Sep 2026) and the Dec 2025 Disney-OpenAI deal, which predates the claim.",
+      "logged": "2026-07"
+    },
+    {
+      "id": "creativity-2026-07-02",
+      "grade": "open",
+      "note": "Searched for new Copyright Office or court guidance on AI-assisted authorship and found none; the Ross Third Circuit ruling concerns fair use, not authorship, and the Allen v. Perlmutter docket could not be checked.",
+      "logged": "2026-07"
+    },
+    {
+      "id": "creativity-2026-07-03",
+      "grade": "open",
+      "note": "Searched for a collective licensing body for individual creators with a named major AI lab customer and found only commentary and existing schemes (CCC, CLA) with no such customer; deals remain bilateral.",
+      "logged": "2026-07"
+    },
+    {
+      "id": "creativity-2026-08-01",
+      "grade": "open",
+      "note": "Searched for AI Office or national authority proceedings, findings or fines under Article 50 up to 7 Dec 2026 and found only guidance and compliance commentary.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-03",
+      "grade": "open",
+      "note": "Spotify's 11 Aug 2026 newsroom post excludes AI Personas from editorial and algorithmic recommendations by default, but that is keyed to a photorealistic AI identity rather than to fully AI-generated tracks, so I did not count it; no chart exclusion or royalty tier from the four named services was found.",
+      "source_url": "https://newsroom.spotify.com/tag/ai-persona/",
+      "source_date": "Aug 2026",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-04",
+      "grade": "open",
+      "note": "No interim report from the DSIT labelling taskforce turned up; government statements promised it 'in autumn' and the resolve-by of Dec 2026 has not passed.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-05",
+      "grade": "open",
+      "note": "No Billboard or Official Charts Company AI eligibility rules found; Billboard says AI music can chart and will be labelled, while only IFPI-run charts and ARIA (Aug 2026) have adopted rules.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-06",
+      "grade": "open",
+      "note": "Search of copyright.gov/ai results shows Part 3 still listed as the May 2025 pre-publication version, with no final version found.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-07",
+      "grade": "open",
+      "note": "No reported Suno appeal to the OLG Munchen; GEMA's AI page lists none and a 11 Nov 2026 article still called the judgment not final, but filings can go unannounced and the resolve-by is Jan 2027.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-08",
+      "grade": "open",
+      "note": "GEMA's AI page (opened) names no licence with Suno, Udio, Stability AI or ElevenLabs, only Klangio as a PLAI customer, and no news of such a deal surfaced.",
+      "source_url": "https://www.gema.de/de/aktuelles/ki-und-musik",
+      "source_date": "Dec 2026",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-09",
+      "grade": "confirmed",
+      "note": "Spotify's support page says AI Persona badges are rolling out in the app and that Spotify-applied 'Likely AI Persona' review has begun, and the newsroom post set mid-September; however no named badged profile or independent press report was found, so this rests on Spotify's own description.",
+      "source_url": "https://support.spotify.com/us/artists/article/ai-personas/",
+      "source_date": "Dec 2026",
+      "timing": "forward, pre-announced",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-08-11",
+      "grade": "open",
+      "note": "Searched for a disclosed rate, percentage or payment pool in label AI deals and found none; Warner (Sep 2026) and others stay qualitative.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "creativity-2026-09-01",
+      "grade": "open",
+      "note": "No signed Google agreement with Disney, NBCUniversal, WBD, Paramount or Sony Pictures was found; coverage shows courting only and NBCU saying it is not in active talks.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "creativity-2026-09-02",
+      "grade": "open",
+      "note": "No UMG or Sony licence or settlement with Suno found; a Nov 2026 report shows the Sony-led Suno litigation continuing with discovery from DistroKid.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "creativity-2026-09-03",
+      "grade": "open",
+      "note": "No settlement, licence, content-policy agreement or dismissal in UMG v. DistroKid found; DistroKid disputes the claims and the case is described as pending.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "creativity-2026-10-01",
+      "grade": "confirmed",
+      "note": "Third Circuit panel affirmed on 29 Sep 2026, and MediaPost reported Ross sought an extension to 3 Nov and then a new hearing, MLex reported Ross urging full-court review, and a secondary site reports the en banc petition was denied 2 Dec 2026; I could not open the docket or those articles (HTTP 403), so this rests on search-result headlines and snippets from two outlets.",
+      "source_url": "https://www.mediapost.com/publications/article/419205/",
+      "source_date": "Nov 2026",
+      "timing": "forward, pre-announced",
+      "logged": "2026-10"
+    },
+    {
+      "id": "creativity-2026-10-02",
+      "grade": "open",
+      "note": "Suno said at v6 launch (9 Sep 2026) that opt-in artist experiences are next, but searches found no launch, named artist or date as of Dec 2026.",
+      "logged": "2026-10"
+    },
+    {
+      "id": "creativity-2026-10-03",
+      "grade": "open",
+      "note": "Deezer reports 42M+ AI tracks detected and excluded from recommendations and the July 2026 takedown policy, but no count or percentage of tracks actually removed under it was found.",
+      "logged": "2026-10"
+    }
+  ],
+  "events": [
+    {
+      "event": "Third Circuit affirmed Thomson Reuters v. Ross on 29 Sep 2026 and Ross sought en banc rehearing (reported denied 2 Dec 2026)",
+      "claim_ids": [
+        "creativity-2026-10-01"
+      ]
+    },
+    {
+      "event": "Spotify's Aug 2026 AI Persona badge announcement and gradual in-app rollout",
+      "claim_ids": [
+        "creativity-2026-08-09",
+        "creativity-2026-08-03"
+      ]
+    }
+  ],
+  "surprises": [
+    "creativity-2026-08-03 stayed open even though Spotify excludes AI Personas from recommendations by default, because the rule is keyed to a photorealistic AI identity and not to fully AI-generated tracks, which the claim literally requires.",
+    "creativity-2026-10-01 was confirmed through a procedural step (an en banc petition) that I could not check on the docket, so it rests on secondary reports."
+  ]
+}

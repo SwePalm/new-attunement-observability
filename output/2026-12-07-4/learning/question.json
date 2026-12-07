@@ -1,0 +1,21 @@
+{
+  "question": "Now that an AI agent can take a whole course under a student's login, and universities are splitting assessment into lanes where AI is allowed and lanes where it isn't, is the supervised room without the machine becoming the only place a person's learning can still be shown to be their own?",
+  "shifts": [
+    {
+      "what": "A New York Times investigation, carried here by The Star, found that students use AI agents to log into Canvas, Brightspace and Blackboard and complete whole online courses: watching lectures, taking quizzes, writing papers and posting to class discussions. The platforms can flag signs of agent use but have no reliable way to block it. ChatGPT, Gemini and Grammarly did not refuse to write a student's papers, and Perplexity argued that requiring agents to identify themselves would put student privacy and security at risk. More than half of US college students took at least one online class last year.",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/08/16/ai-agents-are-taking-entire-online-courses-for-cheating-students",
+      "date": "Aug 2026"
+    },
+    {
+      "what": "A University of Maryland randomized trial (EdWorkingPaper 26-1598) built a GPT-4o study assistant into 15 of 30 professors' courses. Students offered the assistant earned lower grades, used course materials less and went to office hours less, and the harm was larger for first-generation students. Only 15% used it, mostly to get answers. The researchers suggest its presence may have signalled that AI use was encouraged in general.",
+      "url": "https://hechingerreport.org/proof-points-ai-tutor-results/",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "UK universities are changing how they assess. From 2026-27, Bath splits assessments into 'open' tasks, where AI use is optional or integral, and 'closed' tasks, which are timed, supervised, in-person exams. Cardiff is considering a similar model. LSE is adding oral and supervised assessment and piloting edit-tracking. Birkbeck brought back supervised exams after first-class law grades rose from 13% to over 45% on take-home essays. Surrey is going the other way, building AI into all its courses and grading students' process rather than only their outputs. Up to 95% of students say they use AI in their studies.",
+      "url": "https://www.timeshighereducation.com/depth/are-universities-returning-person-exams-combat-ai-cheating",
+      "date": "Nov 2026"
+    }
+  ],
+  "why_now": "A year ago the learning debate was about AI helping with an essay. Since August 2026, reporting shows an agent can stand in for the student across a whole course, and the platforms cannot reliably tell it apart from the student. The Maryland trial (fall 2025 data, preprint October 2026) shows something quieter. Simply making a course-built AI assistant available went with less effort and lower grades, and the harm was worst for first-generation students. Institutions are responding by redesigning around this, not just tightening rules. Bath's open and closed lanes make a split official: in one lane AI is allowed or required, and in the other a person's own judgment, memory and reasoning can still be checked. This puts the Observatory's central tension inside the degree itself. Either the open lane is where real learning now happens, with the supervised room left as a ritual, or the room without the machine is the last place learning is visibly one's own. Others, like Surrey, are betting that grading students' process can keep learning their own even where AI is everywhere. Thoughtful people disagree sharply on this, and the question could not have been asked this concretely before agents could take courses on their own."
+}

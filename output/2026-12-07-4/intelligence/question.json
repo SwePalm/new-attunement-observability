@@ -1,0 +1,26 @@
+{
+  "question": "Now that employers are starting to score people on how much they use AI, and a large trial finds students given an AI tutor mostly ask it for answers rather than feedback, is the ability to reason without AI becoming something a person must protect on their own time, or a measure that no longer tells us who is actually competent?",
+  "shifts": [
+    {
+      "what": "A randomized trial at the University of Maryland (2,379 undergraduates, 30 instructors) found that students offered a course-integrated AI tutor got lower final grades (about 0.37 SD) and used course materials much less. About 74% of their requests asked for information, explanations or solutions. Fewer than 1% asked for feedback on their own attempts. Only about 15% used the tutor at all, so this is the effect of being offered it. The lead author says it does not show that purpose-built tutors can't help.",
+      "url": "https://edsi.umd.edu/news/students-offered-ai-tutor-got-lower-grades-and-disengaged-course-materials-university-maryland",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "Fortune reports that AI use is now part of year-end performance reviews. At Mimecast, custom AI agents send managers regular reports on each employee's AI use and 'token efficiency', about half of staff have AI growth goals, and higher AI certifications unlock bigger token allowances. The same newsletter says more than half of US companies are exploring AI for pay decisions (citing Bloomberg). The firm credits value created, not time saved, but what it actually monitors is how much people use AI.",
+      "url": "https://fortune.com/2026/12/07/first-companies-paid-workers-more-for-using-ai-now-its-showing-up-in-performance-reviews/",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "Salesforce called 2026 the first agentic holiday season. During Cyber Week, about 1 in 5 shoppers started inside an AI tool, 31% tried a personal agent to research gifts and compare prices, and AI and agents influenced $77.5B of global online sales, roughly one dollar in four. These are vendor figures from Salesforce's own research. Even so, everyday comparing and choosing is clearly moving to agents.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "An arXiv preprint (cs.HC) says the usual tests of AI help only measure performance while the tool is there. It proposes separating that 'Tool-Removal Cost' from the 'Epistemic Transfer Effect', meaning what earlier AI-assisted use does to a person's later judgment without help. Its message: where independent judgment matters, measure both, because current evaluations mostly measure only the first.",
+      "url": "https://arxiv.org/abs/2608.08882",
+      "date": "Aug 2026"
+    }
+  ],
+  "why_now": "A year ago, whether AI weakens thinking was mostly a hunch drawn from correlational surveys. This autumn, three things changed at once. A large randomized trial showed that when learners are handed AI, they mostly use it to get answers rather than to check their own work, and do worse. Employers began measuring and rewarding how much people use AI, with agents reporting each person's usage to their manager. And everyday comparing and choosing began moving to agents at scale. At the same time, researchers point out that almost nothing measures what a person can still judge once the tool is gone. So the institutions that shape people's lives are now counting how much we think with AI, and nothing is counting how well we think without it. That makes unaided reasoning an open question. One thoughtful person will say it is the core of a mind of one's own and needs deliberate protection, especially since employers now push the other way. Another will say that insisting on unassisted performance is like testing mental arithmetic in the age of calculators, and that competence now means judging well with the tool. The evidence doesn't settle it yet. That is why it is the question to track."
+}

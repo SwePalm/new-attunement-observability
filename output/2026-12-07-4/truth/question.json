@@ -1,0 +1,26 @@
+{
+  "question": "Now that checking what is true is mostly done for us by machines (they label the fake, write the correction and summarise the source), what is still worth a person checking for themselves?",
+  "shifts": [
+    {
+      "what": "Reuters Institute data reported by Nieman Lab: 38% of people across six countries used generative AI to get information in the past week, up from 24% in 2025 and 11% in 2024. Among people who used it for factual questions, 75% trusted the answers. But 64% said they used it because it was faster and easier, and only 21% because it was more reliable than other sources.",
+      "url": "https://www.niemanlab.org/2026/11/ai-is-becoming-an-information-gateway-audiences-still-dont-want-it-making-their-news/",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "R Street looked at seven months of X Community Notes data. AI-written notes went from 0.2% to 12.7% of monthly notes. Human raters marked them 'helpful' at about twice the rate of human-written notes (18.0% vs 8.9%). Machines now draft the crowd's corrections, and the crowd mostly approves them.",
+      "url": "https://www.rstreet.org/research/ai-writers-on-community-notes-an-evaluation-of-seven-months-of-data/",
+      "date": "Jun 2026"
+    },
+    {
+      "what": "A Full Fact and University of Westminster study found that confirmed or suspected AI content made up 24% of Full Fact's fact checks, up from 8% a year earlier. Most of the harm was cumulative erosion of trust rather than immediate damage. In about a third of cases, the strongest evidence of where a piece came from was a machine watermark such as SynthID, not human investigation.",
+      "url": "https://fullfact.org/technology/fact-checking-reveals-the-true-scale-of-ai-fakery/",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "The EU AI Act's Article 50 transparency rules became enforceable on 2 August 2026. Systems already on the market had until 2 December 2026 to add machine-readable marking, with C2PA as the main standard. From now on, telling real from synthetic is formally assigned to metadata and labels.",
+      "url": "https://lyceum.technology/magazine/article-50-ai-act-marking-outputs-with-c2pa/",
+      "date": "Sep 2026"
+    }
+  ],
+  "why_now": "Over the past six months, the work of judging what is true has passed to machines at every step at once. People now get answers from AI, and they trust them because it's convenient more than because it's reliable. When fakes appear, watermarks and C2PA labels (now required by EU law) increasingly decide whether they're real. Corrections are now often AI-drafted notes that human raters approve more readily than notes written by other people. A year ago, each of these could be read as a tool helping human judgment. Now they form a full chain that a person can rely on from start to finish without ever weighing the evidence themselves. The Full Fact finding, that the main harm is a slow wearing-down of trust rather than a single dramatic lie, suggests the loss is in the habit of judging, not any one verdict. Thoughtful people will split on this. Some will say the right answer is 'almost nothing': let the better-calibrated machines handle it and save attention for other things. Others will say some practice of checking for yourself must be kept on purpose, or the ability to notice when the chain is wrong will be lost. The question asks which, and where the line falls."
+}

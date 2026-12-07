@@ -1,0 +1,26 @@
+{
+  "question": "Now that ordinary-looking glasses can watch a scene and speak up when something in it changes, does handing them the work of noticing free our attention for what matters, or slowly wear away the habit of looking for ourselves?",
+  "shifts": [
+    {
+      "what": "The Financial Times reported that Meta is testing a 'super sensing' mode on prototype glasses. It records audio continuously and takes a photo every few seconds so the wearer can later ask the AI what they saw or heard, or have it recall their day. Executives reportedly don't want the recording LED to light while it runs. Meta could add it to existing glasses through a software update.",
+      "url": "https://www.macrumors.com/2026/07/09/meta-super-sensing-glasses-record-everything/",
+      "date": "Jul 2026"
+    },
+    {
+      "what": "At Galaxy Unpacked, Samsung and Google showed their first Gemini glasses, made with Warby Parker and Gentle Monster. They have no display and use the camera as the AI's eyes: they name nearby buildings and landmarks, read and translate signs, capture and summarise whiteboards, and give turn-by-turn directions.",
+      "url": "https://www.sammobile.com/news/samsungs-ai-smart-glasses-things-you-can-do/",
+      "date": "Jul 2026"
+    },
+    {
+      "what": "At Meta Connect, Meta's new glasses line split in two. One branch is Ray-Ban Meta Gen 3, which has a camera. The other is the $349 Ray-Ban Meta Audio, which has no camera at all. Meta also showed Muse Charm, a keychain device that is 'always available to talk to'. The market is now openly divided over whether a wearable should see.",
+      "url": "https://www.engadget.com/2267230/everything-announced-at-meta-connect-2026/",
+      "date": "Sep 2026"
+    },
+    {
+      "what": "Google's December 2 post introduced Gemini 4 Live, which 'can analyze a live camera or screen feed and speak up when the scene changes'. The Samsung-built glasses were due on shelves December 10. For now, the proactive mode is a developer preview that is off by default, runs at up to one frame per second, and is being tested by Aira for blind and low-vision users.",
+      "url": "https://vr.org/articles/gemini-4-live-proactive-video-android-xr-glasses-2026",
+      "date": "Dec 2026"
+    }
+  ],
+  "why_now": "Until this year, AI perception ran on request: you looked, then you asked. In the second half of 2026 that order started to flip. Meta is testing glasses that quietly record your day so you can look back through it later. Google has shipped a model that watches a live feed and decides on its own when something is worth mentioning. Glasses built to carry these features are going on sale in ordinary frames. Meta is also selling camera-free glasses, a sign that the industry itself is unsure whether a wearable should see. So the question is no longer about remembering or recognising things after the fact. It is about noticing in the first place: whether something else decides what in the scene is worth your attention, and what happens to your own attention once that becomes normal. Honest people will disagree. The same feature is a real gain in independence for a blind user, and for a sighted person on a walk it might be a gentle way of not having to look. Nobody can measure that loss yet. A year ago none of these products existed to ask about."
+}
