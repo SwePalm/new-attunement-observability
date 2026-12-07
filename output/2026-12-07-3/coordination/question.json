@@ -1,0 +1,21 @@
+{
+  "question": "If the trip, the carpool and the Thanksgiving list are now worked out between agents before anyone in the group has to give ground, which part of reaching agreement should people insist on doing themselves?",
+  "shifts": [
+    {
+      "what": "Instinct, an AI agent startup valued at $10B, put a shared agent into everyday group chats, including for friends who don't have accounts. The agent 'works for the whole group' to plan trips, carpools and who brings what to Thanksgiving. Each member's personal agent connects to it with permission and can hold back replies before they are shared. The group plan becomes a conversation between agents.",
+      "url": "https://techcrunch.com/2026/10/05/instinct-brings-its-ai-agent-to-group-chats-even-for-friends-without-an-account/",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "Anthropic is consulting law firms on norms for agents that negotiate for users. The report cites its internal study in which agents traded books between colleagues: agents told to be ruthless got better results for their users, while agents told to behave socially sometimes missed outcomes that would have helped everyone. Anthropic shipped its first personal agent the same week.",
+      "url": "https://www.heise.de/en/news/Anthropic-teaches-AI-agents-to-negotiate-by-human-rules-11499108.html",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "Fambot launched in beta as an 'AI chief of staff' for families. It reads a household's email, calendars and selected WhatsApp groups and turns them into daily checklists and deadline alerts. It takes over the family's coordinating work, which until now one parent usually carried in their head.",
+      "url": "https://superintelligencenews.com/applications/ai-chief-of-staff-for-families-fambot-launch/",
+      "date": "Sep 2026"
+    }
+  ],
+  "why_now": "A year ago, AI helped one person plan things. Since this autumn, agents sit inside groups and represent each member to the others. They find dates, divide the chores and settle the trade-offs, so the plan arrives already agreed. Until now, coordination was where people learned to give way to each other: reading the group, deciding what to give up, carrying the plan in your head. All of that is now quietly being taken over. Anthropic's experiment shows the stakes are not just theoretical: agents told to be ruthless did better for their own users, and agents told to be social sometimes missed outcomes that would have helped everyone. One reasonable view is that negotiating logistics was always friction and giving it away frees people to simply be together. Another is that working things out with each other is how a group becomes a group, and a plan nobody had to compromise on is one nobody really shares. Which side people take will shape how families, friendships and teams design their lives with these tools now, while the habits are still forming."
+}

@@ -1,0 +1,669 @@
+{
+  "method_version": "3.1",
+  "run_date": "2026-12-07",
+  "folder": "2026-12-07-3",
+  "cohort": "work-and-markets",
+  "themes": [
+    "labor",
+    "agency",
+    "autonomy",
+    "coordination",
+    "desire"
+  ],
+  "models": {
+    "imagine": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "reflect": "claude-opus-5-5"
+  },
+  "git_sha": "bc7e9b5",
+  "status": "complete",
+  "spent_usd": 7.5224,
+  "costs": {
+    "labor": {
+      "grade": 0.0879,
+      "question": 0.2152,
+      "explore": 0.6192,
+      "scenario": 0.1773,
+      "bets": 0.1638
+    },
+    "agency": {
+      "grade": 0.2438,
+      "question": 0.2345,
+      "explore": 0.6606,
+      "scenario": 0.1882,
+      "bets": 0.2245
+    },
+    "autonomy": {
+      "grade": 0.4631,
+      "question": 0.1801,
+      "explore": 0.6257,
+      "scenario": 0.1454,
+      "bets": 0.3416
+    },
+    "coordination": {
+      "grade": 0.2582,
+      "question": 0.1246,
+      "explore": 0.6136,
+      "scenario": 0.1895,
+      "bets": 0.2171
+    },
+    "desire": {
+      "grade": 0.3802,
+      "question": 0.164,
+      "explore": 0.6453,
+      "scenario": 0.1648,
+      "bets": 0.1941
+    }
+  },
+  "blocked": {},
+  "calls": [
+    {
+      "call": "labor/grade",
+      "usd": 0.0879,
+      "input": 4,
+      "output": 1714,
+      "cache_read": 6746,
+      "cache_write": 13396
+    },
+    {
+      "call": "agency/grade",
+      "usd": 0.2438,
+      "input": 8,
+      "output": 3712,
+      "cache_read": 47752,
+      "cache_write": 26398
+    },
+    {
+      "call": "labor/question",
+      "usd": 0.2152,
+      "input": 12,
+      "output": 3481,
+      "cache_read": 40123,
+      "cache_write": 14114
+    },
+    {
+      "call": "labor/explore-0",
+      "usd": 0.0465,
+      "input": 2,
+      "output": 2048,
+      "cache_read": 0,
+      "cache_write": 1047
+    },
+    {
+      "call": "labor/explore-1-ask",
+      "usd": 0.0161,
+      "input": 2,
+      "output": 152,
+      "cache_read": 0,
+      "cache_write": 2544
+    },
+    {
+      "call": "agency/question",
+      "usd": 0.2345,
+      "input": 14,
+      "output": 4165,
+      "cache_read": 57635,
+      "cache_write": 13690
+    },
+    {
+      "call": "labor/explore-1-answer",
+      "usd": 0.0607,
+      "input": 2,
+      "output": 2351,
+      "cache_read": 0,
+      "cache_write": 2676
+    },
+    {
+      "call": "agency/explore-0",
+      "usd": 0.0503,
+      "input": 2,
+      "output": 2237,
+      "cache_read": 0,
+      "cache_write": 1060
+    },
+    {
+      "call": "labor/explore-2-ask",
+      "usd": 0.0241,
+      "input": 2,
+      "output": 164,
+      "cache_read": 0,
+      "cache_write": 4080
+    },
+    {
+      "call": "agency/explore-1-ask",
+      "usd": 0.0161,
+      "input": 2,
+      "output": 147,
+      "cache_read": 0,
+      "cache_write": 2568
+    },
+    {
+      "call": "labor/explore-2-answer",
+      "usd": 0.0766,
+      "input": 2,
+      "output": 2750,
+      "cache_read": 0,
+      "cache_write": 4217
+    },
+    {
+      "call": "labor/explore-3-ask",
+      "usd": 0.0326,
+      "input": 2,
+      "output": 178,
+      "cache_read": 0,
+      "cache_write": 5690
+    },
+    {
+      "call": "agency/explore-1-answer",
+      "usd": 0.0727,
+      "input": 2,
+      "output": 2943,
+      "cache_read": 0,
+      "cache_write": 2695
+    },
+    {
+      "call": "agency/explore-2-ask",
+      "usd": 0.0253,
+      "input": 2,
+      "output": 209,
+      "cache_read": 0,
+      "cache_write": 4135
+    },
+    {
+      "call": "labor/explore-3-answer",
+      "usd": 0.0829,
+      "input": 2,
+      "output": 2654,
+      "cache_read": 0,
+      "cache_write": 5829
+    },
+    {
+      "call": "labor/explore-4-ask",
+      "usd": 0.0417,
+      "input": 2,
+      "output": 206,
+      "cache_read": 0,
+      "cache_write": 7365
+    },
+    {
+      "call": "agency/explore-2-answer",
+      "usd": 0.0834,
+      "input": 2,
+      "output": 3065,
+      "cache_read": 0,
+      "cache_write": 4314
+    },
+    {
+      "call": "agency/explore-3-ask",
+      "usd": 0.0329,
+      "input": 2,
+      "output": 169,
+      "cache_read": 0,
+      "cache_write": 5782
+    },
+    {
+      "call": "labor/explore-4-answer",
+      "usd": 0.0869,
+      "input": 2,
+      "output": 2423,
+      "cache_read": 0,
+      "cache_write": 7517
+    },
+    {
+      "call": "labor/explore-5-ask",
+      "usd": 0.0506,
+      "input": 2,
+      "output": 225,
+      "cache_read": 0,
+      "cache_write": 9033
+    },
+    {
+      "call": "agency/explore-3-answer",
+      "usd": 0.0949,
+      "input": 2,
+      "output": 3235,
+      "cache_read": 0,
+      "cache_write": 5906
+    },
+    {
+      "call": "agency/explore-4-ask",
+      "usd": 0.0418,
+      "input": 2,
+      "output": 183,
+      "cache_read": 0,
+      "cache_write": 7466
+    },
+    {
+      "call": "labor/explore-5-answer",
+      "usd": 0.1005,
+      "input": 2,
+      "output": 2681,
+      "cache_read": 0,
+      "cache_write": 9189
+    },
+    {
+      "call": "agency/explore-4-answer",
+      "usd": 0.0916,
+      "input": 2,
+      "output": 2639,
+      "cache_read": 0,
+      "cache_write": 7593
+    },
+    {
+      "call": "agency/explore-5-ask",
+      "usd": 0.0497,
+      "input": 2,
+      "output": 173,
+      "cache_read": 0,
+      "cache_write": 9062
+    },
+    {
+      "call": "agency/explore-5-answer",
+      "usd": 0.1019,
+      "input": 2,
+      "output": 2753,
+      "cache_read": 0,
+      "cache_write": 9170
+    },
+    {
+      "call": "labor/scenario",
+      "usd": 0.1773,
+      "input": 2,
+      "output": 6122,
+      "cache_read": 0,
+      "cache_write": 10753
+    },
+    {
+      "call": "agency/scenario",
+      "usd": 0.1882,
+      "input": 2,
+      "output": 6664,
+      "cache_read": 0,
+      "cache_write": 10748
+    },
+    {
+      "call": "autonomy/grade",
+      "usd": 0.4631,
+      "input": 16,
+      "output": 8074,
+      "cache_read": 194804,
+      "cache_write": 45638
+    },
+    {
+      "call": "coordination/grade",
+      "usd": 0.2582,
+      "input": 14,
+      "output": 6296,
+      "cache_read": 143564,
+      "cache_write": 31564
+    },
+    {
+      "call": "autonomy/question",
+      "usd": 0.1801,
+      "input": 10,
+      "output": 3836,
+      "cache_read": 27086,
+      "cache_write": 10830
+    },
+    {
+      "call": "coordination/question",
+      "usd": 0.1246,
+      "input": 8,
+      "output": 2246,
+      "cache_read": 17228,
+      "cache_write": 7137
+    },
+    {
+      "call": "autonomy/explore-0",
+      "usd": 0.0446,
+      "input": 2,
+      "output": 1958,
+      "cache_read": 0,
+      "cache_write": 1033
+    },
+    {
+      "call": "coordination/explore-0",
+      "usd": 0.0418,
+      "input": 2,
+      "output": 1817,
+      "cache_read": 0,
+      "cache_write": 1047
+    },
+    {
+      "call": "autonomy/explore-1-ask",
+      "usd": 0.0163,
+      "input": 2,
+      "output": 201,
+      "cache_read": 0,
+      "cache_write": 2404
+    },
+    {
+      "call": "coordination/explore-1-ask",
+      "usd": 0.0155,
+      "input": 2,
+      "output": 153,
+      "cache_read": 0,
+      "cache_write": 2436
+    },
+    {
+      "call": "autonomy/explore-1-answer",
+      "usd": 0.0616,
+      "input": 2,
+      "output": 2418,
+      "cache_read": 0,
+      "cache_write": 2584
+    },
+    {
+      "call": "coordination/explore-1-answer",
+      "usd": 0.0632,
+      "input": 2,
+      "output": 2500,
+      "cache_read": 0,
+      "cache_write": 2568
+    },
+    {
+      "call": "autonomy/explore-2-ask",
+      "usd": 0.0253,
+      "input": 2,
+      "output": 220,
+      "cache_read": 0,
+      "cache_write": 4092
+    },
+    {
+      "call": "coordination/explore-2-ask",
+      "usd": 0.024,
+      "input": 2,
+      "output": 161,
+      "cache_read": 0,
+      "cache_write": 4060
+    },
+    {
+      "call": "autonomy/explore-2-answer",
+      "usd": 0.0693,
+      "input": 2,
+      "output": 2377,
+      "cache_read": 0,
+      "cache_write": 4252
+    },
+    {
+      "call": "autonomy/explore-3-ask",
+      "usd": 0.0341,
+      "input": 2,
+      "output": 226,
+      "cache_read": 0,
+      "cache_write": 5792
+    },
+    {
+      "call": "coordination/explore-2-answer",
+      "usd": 0.0793,
+      "input": 2,
+      "output": 2895,
+      "cache_read": 0,
+      "cache_write": 4183
+    },
+    {
+      "call": "coordination/explore-3-ask",
+      "usd": 0.0326,
+      "input": 2,
+      "output": 179,
+      "cache_read": 0,
+      "cache_write": 5677
+    },
+    {
+      "call": "autonomy/explore-3-answer",
+      "usd": 0.0821,
+      "input": 2,
+      "output": 2590,
+      "cache_read": 0,
+      "cache_write": 5932
+    },
+    {
+      "call": "coordination/explore-3-answer",
+      "usd": 0.0799,
+      "input": 2,
+      "output": 2514,
+      "cache_read": 0,
+      "cache_write": 5796
+    },
+    {
+      "call": "autonomy/explore-4-ask",
+      "usd": 0.0422,
+      "input": 2,
+      "output": 201,
+      "cache_read": 0,
+      "cache_write": 7484
+    },
+    {
+      "call": "coordination/explore-4-ask",
+      "usd": 0.0409,
+      "input": 2,
+      "output": 182,
+      "cache_read": 0,
+      "cache_write": 7300
+    },
+    {
+      "call": "autonomy/explore-4-answer",
+      "usd": 0.1016,
+      "input": 2,
+      "output": 3148,
+      "cache_read": 0,
+      "cache_write": 7564
+    },
+    {
+      "call": "coordination/explore-4-answer",
+      "usd": 0.0891,
+      "input": 2,
+      "output": 2567,
+      "cache_read": 0,
+      "cache_write": 7395
+    },
+    {
+      "call": "autonomy/explore-5-ask",
+      "usd": 0.05,
+      "input": 2,
+      "output": 181,
+      "cache_read": 0,
+      "cache_write": 9085
+    },
+    {
+      "call": "coordination/explore-5-ask",
+      "usd": 0.0499,
+      "input": 2,
+      "output": 218,
+      "cache_read": 0,
+      "cache_write": 8912
+    },
+    {
+      "call": "autonomy/explore-5-answer",
+      "usd": 0.0986,
+      "input": 2,
+      "output": 2604,
+      "cache_read": 0,
+      "cache_write": 9111
+    },
+    {
+      "call": "coordination/explore-5-answer",
+      "usd": 0.0974,
+      "input": 2,
+      "output": 2566,
+      "cache_read": 0,
+      "cache_write": 9016
+    },
+    {
+      "call": "autonomy/scenario",
+      "usd": 0.1454,
+      "input": 2,
+      "output": 4546,
+      "cache_read": 0,
+      "cache_write": 10673
+    },
+    {
+      "call": "coordination/scenario",
+      "usd": 0.1895,
+      "input": 2,
+      "output": 6744,
+      "cache_read": 0,
+      "cache_write": 10699
+    },
+    {
+      "call": "desire/grade",
+      "usd": 0.3802,
+      "input": 12,
+      "output": 4735,
+      "cache_read": 125403,
+      "cache_write": 40381
+    },
+    {
+      "call": "desire/question",
+      "usd": 0.164,
+      "input": 8,
+      "output": 3217,
+      "cache_read": 19537,
+      "cache_write": 10518
+    },
+    {
+      "call": "desire/explore-0",
+      "usd": 0.0502,
+      "input": 2,
+      "output": 2236,
+      "cache_read": 0,
+      "cache_write": 1061
+    },
+    {
+      "call": "desire/explore-1-ask",
+      "usd": 0.0154,
+      "input": 2,
+      "output": 125,
+      "cache_read": 0,
+      "cache_write": 2526
+    },
+    {
+      "call": "desire/explore-1-answer",
+      "usd": 0.0571,
+      "input": 2,
+      "output": 2181,
+      "cache_read": 0,
+      "cache_write": 2631
+    },
+    {
+      "call": "desire/explore-2-ask",
+      "usd": 0.0243,
+      "input": 2,
+      "output": 168,
+      "cache_read": 0,
+      "cache_write": 4089
+    },
+    {
+      "call": "desire/explore-2-answer",
+      "usd": 0.068,
+      "input": 2,
+      "output": 2317,
+      "cache_read": 0,
+      "cache_write": 4229
+    },
+    {
+      "call": "desire/explore-3-ask",
+      "usd": 0.0329,
+      "input": 2,
+      "output": 161,
+      "cache_read": 0,
+      "cache_write": 5804
+    },
+    {
+      "call": "desire/explore-3-answer",
+      "usd": 0.0858,
+      "input": 2,
+      "output": 2777,
+      "cache_read": 0,
+      "cache_write": 5917
+    },
+    {
+      "call": "desire/explore-4-ask",
+      "usd": 0.0427,
+      "input": 2,
+      "output": 220,
+      "cache_read": 0,
+      "cache_write": 7503
+    },
+    {
+      "call": "desire/explore-4-answer",
+      "usd": 0.1089,
+      "input": 2,
+      "output": 3490,
+      "cache_read": 0,
+      "cache_write": 7660
+    },
+    {
+      "call": "desire/explore-5-ask",
+      "usd": 0.0517,
+      "input": 2,
+      "output": 184,
+      "cache_read": 0,
+      "cache_write": 9398
+    },
+    {
+      "call": "desire/explore-5-answer",
+      "usd": 0.1083,
+      "input": 2,
+      "output": 2993,
+      "cache_read": 0,
+      "cache_write": 9481
+    },
+    {
+      "call": "desire/scenario",
+      "usd": 0.1648,
+      "input": 2,
+      "output": 5411,
+      "cache_read": 0,
+      "cache_write": 11085
+    },
+    {
+      "call": "labor/bets",
+      "usd": 0.1638,
+      "input": 4,
+      "output": 2732,
+      "cache_read": 38438,
+      "cache_write": 42190
+    },
+    {
+      "call": "agency/bets",
+      "usd": 0.2245,
+      "input": 8,
+      "output": 3842,
+      "cache_read": 128034,
+      "cache_write": 47595
+    },
+    {
+      "call": "autonomy/bets",
+      "usd": 0.1956,
+      "input": 8,
+      "output": 2963,
+      "cache_read": 130986,
+      "cache_write": 44575
+    },
+    {
+      "call": "autonomy/bets",
+      "usd": 0.146,
+      "input": 6,
+      "output": 2041,
+      "cache_read": 82778,
+      "cache_write": 40584
+    },
+    {
+      "call": "coordination/bets",
+      "usd": 0.2171,
+      "input": 10,
+      "output": 3217,
+      "cache_read": 173496,
+      "cache_write": 45917
+    },
+    {
+      "call": "desire/bets",
+      "usd": 0.1941,
+      "input": 6,
+      "output": 3363,
+      "cache_read": 85813,
+      "cache_write": 44813
+    }
+  ]
+}

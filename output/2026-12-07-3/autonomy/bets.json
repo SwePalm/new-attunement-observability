@@ -1,0 +1,36 @@
+{
+  "ids": [
+    "autonomy-2026-12-01",
+    "autonomy-2026-12-02",
+    "autonomy-2026-12-03"
+  ],
+  "bets": [
+    {
+      "claim": "UCAS (or the Russell Group) announces that, for entry from 2028 or earlier, university personal statements or an equivalent applicant writing task must be completed in a supervised or in-person setting, published on ucas.com or reported by BBC, Guardian or Times Higher Education, by 2027-09.",
+      "tests": "The generation split: whether institutional gatekeepers move to supervised unaided writing while workplaces keep measuring approval speed. Failure to happen counts against the scenario's Imogen strand.",
+      "resolve_by": "2027-09",
+      "baseline": "For the 2027 cycle UCAS requires only a declaration that the statement was not copied (AI included), plus similarity checks. No supervised or in-person writing requirement is reported. Page dated 13 May 2026.",
+      "baseline_url": "https://www.lawyer-monthly.com/2026/05/ucas-ai-personal-statements-fraud-risk-2027-university-applications/",
+      "baseline_date": "May 2026",
+      "pre_announced": false
+    },
+    {
+      "claim": "The Employment Tribunal or Employment Appeal Tribunal publishes on gov.uk a decision (dated after 7 Dec 2026) in which a worker was disciplined or dismissed by their employer for sending, or approving, unchecked AI-agent or AI-drafted communications to a third party, and the decision addresses the worker's responsibility as approver, by 2027-09.",
+      "tests": "Whether the 'author of record' allocation of blame (human approver as crumple zone) reaches tribunals as an employment dispute. Employment tribunals are named as the strain point in the scenario.",
+      "resolve_by": "2027-09",
+      "baseline": "The main AI-related appellate decision found is Hancox v Sutherland [2026] EAT 139, about a litigant in person's AI-assisted filings, which puts responsibility on whoever submits. It is not about an employee disciplined for approving AI output to a third party. No such published decision was found. Commentary dated 11 Nov 2026.",
+      "baseline_url": "https://www.littler.com/news-analysis/asap/lessons-uk-employment-appeal-tribunal-responsible-use-generative-ai",
+      "baseline_date": "Nov 2026",
+      "pre_announced": false
+    },
+    {
+      "claim": "Unison, GMB, Unite, USDAW, CWU, Prospect or the TUC publishes a model agreement, model clause or bargaining guide that names categories of external commitments (such as price, contract, renewal or apology) which AI agents may not draft for batch approval, or that bars discipline of workers for errors in AI-drafted messages they approved, by 2027-04.",
+      "tests": "Collective bargaining as the first non-state hardening mechanism (scope letters for frontline staff), per CAL-003. Tests whether unions get ahead of the 'liability flows downhill' default. Short window, so it can be graded within four months. Failure to appear by April would count mildly against the scenario's claim that unions can win scope letters.",
+      "resolve_by": "2027-04",
+      "baseline": "Existing model union AI language found (AFGE model contract language, Berkeley Labor Center inventory, AFT toolkit May 2026) covers bans on AI performance reviews, human review of AI-generated editorial content and joint committees. None scopes agent-drafted external commitments or protects approvers from discipline, and none is from the listed UK unions. The search snippet listing was checked on 7 Dec 2026. The TUC page returned HTTP 403, so the TUC baseline is unverified by direct opening.",
+      "baseline_url": "https://laborcenter.berkeley.edu/negotiating-tech/governance-of-workplace-technology-applications/work-task-technologies-and-applications/technology-system-oversight-and-accountability",
+      "baseline_date": "Dec 2026",
+      "pre_announced": false
+    }
+  ]
+}
