@@ -1,0 +1,41 @@
+# Optional: let GitHub do the weekly run for you.
+#
+# To switch it on:
+#   1. Copy this file to .github/workflows/weekly.yml
+#   2. In the repo on github.com: Settings > Secrets and variables > Actions,
+#      add a secret named ANTHROPIC_API_KEY with your key.
+#   3. Settings > Actions > General > Workflow permissions: allow
+#      "Read and write" and "Allow GitHub Actions to create pull requests".
+#
+# Leave the schedule commented out until you have done a few runs by hand
+# and know what one costs. Until then, start it from the Actions tab.
+name: Weekly observatory run
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 5 * * 1"   # Mondays 05:00 UTC
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "observatory"
+          git config user.email "observatory@users.noreply.github.com"
+          ./automation/weekly.sh

@@ -1,0 +1,26 @@
+{
+  "method_version": "3.0",
+  "run_date": "2026-12-06",
+  "cohort": "custom",
+  "themes": [
+    "labor"
+  ],
+  "models": {
+    "imagine": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "reflect": "claude-opus-5-5"
+  },
+  "git_sha": "bc6f1b3",
+  "status": "paused",
+  "spent_usd": 5.0745,
+  "costs": {
+    "labor": {
+      "grade": 0.1875,
+      "question": 0.2622,
+      "explore": 4.6248
+    }
+  },
+  "blocked": {
+    "labor/explore": "claude-opus-5-5: Reached maximum budget ($0.8254921)"
+  }
+}

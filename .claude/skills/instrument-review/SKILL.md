@@ -1,52 +1,51 @@
 ---
 name: instrument-review
-description: Once per 4-month cycle, human-gated review of the method itself. Reads calibration and grading history, proposes skill diffs in proposals/. Never applies changes.
+description: Review the observatory's method itself and propose changes to its prompts or rules. Use when the user asks for an instrument review or a method review, wants to change a prompt, or at the end of a cycle when the calibration memo keeps pointing at the same step. Proposes; never applies.
 ---
 
-# instrument-review
+# Instrument review
 
-## Purpose
+The observatory learns at three speeds, and they are kept apart on purpose:
 
-The only sanctioned path for the pipeline to change its own skills.
-Keeps learning compounding while preventing silent drift: the pipeline
-proposes diffs, a human merges, METHOD_VERSION gates comparability.
+- the ledger changes every run, automatically;
+- the calibration memo changes at every cycle close, within bounds enforced
+  in `observatory/calibration.py`;
+- the instrument (the files in `prompts/`, the code in `observatory/`, the
+  cohorts) changes only here, rarely, and only when the user merges it.
 
-Telescope principle: recalibrate nightly (CALIBRATION.md), regrind the
-mirror rarely and deliberately (this skill).
+The reason is comparability. A scorecard means something only next to other
+scorecards produced the same way. If prompts drift a little every run, the
+observatory can no longer tell a change in the world from a change in itself.
 
-## Cadence
+## What to read
 
-Once per 4-month coverage cycle (three times a year), at the end of the cycle,
-or earlier when >= 3 active calibration heuristics point at the same skill.
-Manual invocation only. Never part of a run.
+- `ledger/CALIBRATION.md`, active and retired heuristics and the watch list
+- the last cycles' `output/cycle-*/delta-report.md` and `calibration.md`
+- `RUN.md` of the runs in between, especially anything blocked
+- a sample of `exploration.md` and `scenario.md` files across themes. Look
+  for the pipeline's attractors: lenses that recur, scenarios that resolve to
+  the same scarce thing or the same closing move, questions that restate
+  last cycle's.
+- the current `prompts/`
 
-## Input
+## What to produce
 
-- ledger/CALIBRATION.md (active and retired heuristics)
-- the last 4-month cycle of output/*/01-grading/ (scorecards and surprises)
-- the last 4-month cycle of SELECTION.md files and scenario-eval subscores
-- PROGRESS.md "Flag for human review" sections from the same runs
-- current skills in .claude/skills/
+One file, `proposals/YYYY-MM-instrument-review.md`, with at most five
+proposed changes. For each:
 
-## Output, proposals/YYYY-MM-instrument-review.md
+- the file and the exact text, as a before and after block;
+- the evidence: calibration heuristic ids, claim ids, or named run artifacts.
+  A change without at least two concrete instances behind it is not ready;
+- what should measurably improve, and how a later review would tell;
+- what the change might bias. Every instruction added to an imagination
+  prompt (`question`, `explore-*`, `scenario`) narrows what the model can
+  imagine, so the bar there is highest. Removing guidance is usually the
+  better fix than adding it.
 
-For each proposed change (0–5 maximum):
+End with a recommendation: merge all, some or none. "None" is a normal
+outcome.
 
-- Target skill and the exact text to change, as a before/after diff block.
-- Evidence: the calibration heuristic IDs and graded claim IDs motivating it.
-- Expected effect: which measurable signal should improve (grading accuracy,
- citation-gate failure rate, eval subscores, selection quality).
-- Drift risk: what this change could bias, and how a future review would
- detect that.
-
-End with a recommendation: merge all / merge some / merge none.
-"Merge none" is a legitimate and common outcome.
-
-## Rules
-
-- NEVER edit skill files directly. Proposals only.
-- A change without >= 2 supporting graded instances is not proposable.
-- Removing a constraint requires stronger evidence than adding one.
-- If a human merges any proposal: bump METHOD_VERSION in CLAUDE.md and note
- in the proposal file that scorecard comparability resets at the version
- boundary.
+Do not edit `prompts/` or `observatory/` in the same piece of work. If the
+user merges a proposal, the change is then made on a branch together with a
+bump of `METHOD_VERSION` in `observatory/__init__.py`, and the proposal file
+gets a line saying that scorecards before and after are not comparable.
