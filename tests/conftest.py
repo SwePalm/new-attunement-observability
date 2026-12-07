@@ -18,12 +18,14 @@ class FakeBackend:
     def __init__(self, cost=0.10):
         self.cost = cost
         self.calls = []            # (kind, model, web, prompt)
+        self.efforts = {}          # kind -> efforts it was called with
         self.fail_on = None        # substring of a prompt that should fail once
         self.bad_grades_once = False
 
     async def ask(self, *, prompt, model, web=False, schema=None, max_usd=None, effort=None):
         kind = self.kind(prompt)
         self.calls.append((kind, model, web, prompt))
+        self.efforts.setdefault(kind, set()).add(effort)
         if self.fail_on and self.fail_on in prompt:
             self.fail_on = None
             raise StepFailed("simulated failure", self.cost)
@@ -62,7 +64,8 @@ class FakeBackend:
         if schema and data is None:
             raise AssertionError(f"schema requested for unexpected prompt kind {kind}")
         return Reply(text=text, data=data,
-                     cost_usd=self.cost, model=model, auth="ANTHROPIC_API_KEY")
+                     cost_usd=self.cost, model=model, auth="ANTHROPIC_API_KEY",
+                     tokens={"input": 1000, "output": 500, "cache_read": 0, "cache_write": 0})
 
     @staticmethod
     def kind(prompt):

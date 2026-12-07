@@ -32,6 +32,7 @@ class Reply:
     cost_usd: float
     model: str
     auth: str = ""
+    tokens: dict | None = None      # input, output, cache_read, cache_write
 
 
 class Backend(Protocol):
@@ -144,7 +145,11 @@ class AgentBackend:
             data = json_from_text(text)
         if schema and data is None:
             raise StepFailed(f"{model}: no structured answer came back", cost)
-        return Reply(text=text, data=data, cost_usd=cost, model=model, auth=auth)
+        usage = result.usage or {}
+        tokens = {"input": usage.get("input_tokens", 0), "output": usage.get("output_tokens", 0),
+                  "cache_read": usage.get("cache_read_input_tokens", 0),
+                  "cache_write": usage.get("cache_creation_input_tokens", 0)}
+        return Reply(text=text, data=data, cost_usd=cost, model=model, auth=auth, tokens=tokens)
 
 
 class OpenRouterBackend:

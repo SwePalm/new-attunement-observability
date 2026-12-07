@@ -94,7 +94,11 @@ async def execute(cfg: Config, backend: Backend, state: dict, *, log=print) -> d
         steps.write_json(run_dir / "run.json", state)
         steps.write(run_dir / "RUN.md", summary(cfg, state, run_dir))
 
-    def on_cost(label: str, usd: float) -> None:
+    def on_cost(label: str, usd: float, reply=None) -> None:
+        # One line per model call, so a surprising bill can be traced to the
+        # call that caused it and to input versus output tokens.
+        state.setdefault("calls", []).append(
+            {"call": label, "usd": round(usd, 4), **((reply.tokens or {}) if reply else {})})
         theme, _, step = label.partition("/")
         step = step.split("-")[0]
         per_theme = state["costs"].setdefault(theme, {})
@@ -181,6 +185,20 @@ def summary(cfg: Config, state: dict, run_dir: Path) -> str:
         marks = ["done" if (run_dir / theme / f).exists() else "" for f in CHAIN]
         cost = sum(state["costs"].get(theme, {}).values())
         lines.append(f"| {theme} | " + " | ".join(marks) + f" | ${cost:.2f} |")
+    if state.get("calls"):
+        lines += ["", "## Where the money went", "",
+                  "| step | calls | cost | tokens in | tokens out |", "|---|---|---|---|---|"]
+        steps_seen: dict[str, list] = {}
+        for call in state["calls"]:
+            name = call["call"].partition("/")[2]
+            name = "explore, asking" if name.endswith("-ask") else \
+                   "explore, answering" if name.startswith("explore") else name
+            row = steps_seen.setdefault(name, [0, 0.0, 0, 0])
+            row[0] += 1
+            row[1] += call["usd"]
+            row[2] += call.get("input", 0) + call.get("cache_read", 0) + call.get("cache_write", 0)
+            row[3] += call.get("output", 0)
+        lines += [f"| {n} | {r[0]} | ${r[1]:.2f} | {r[2]:,} | {r[3]:,} |" for n, r in steps_seen.items()]
     if state["blocked"]:
         lines += ["", "## Blocked", ""]
         lines += [f"- **{where}**: {why}" for where, why in state["blocked"].items()]

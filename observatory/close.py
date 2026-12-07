@@ -129,7 +129,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
         steps.write_json(out / "cycle.json", state)
 
     ctx = steps.Ctx(cfg=cfg, backend=backend, budget=budget, run_date=state["close_date"],
-                    on_cost=lambda label, usd: save())
+                    on_cost=lambda label, usd, reply=None: save())
     dives = latest_dives(cfg)
     state["themes_covered"] = len(dives)
     state["sources"] = {t: d["run"] for t, d in dives.items()}
@@ -160,7 +160,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
         memo_path = cfg.ledger_dir / "CALIBRATION.md"
         reply = await ctx.ask("cycle/calibrate", ctx.prompt(
             "calibrate", memo=memo_path.read_text(encoding="utf-8"), grading=grading,
-            max_active=calibration.MAX_ACTIVE), role="reflect", schema=calibration.SCHEMA)
+            max_active=calibration.MAX_ACTIVE), role="reflect", effort="reflect", schema=calibration.SCHEMA)
         changes = calibration.apply(memo_path, reply.data, state["close_date"], all_claim_ids(cfg))
         steps.write(out / "calibration.md", f"# Calibration pass, {state['close_date']}\n\n"
                     + "\n".join(f"- {c}" for c in changes))
@@ -177,7 +177,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
         reply = await ctx.ask("cycle/delta", ctx.prompt(
             "delta", grading=grading, bets=bets_digest(cfg, state["since"]),
             calibration=steps.active_heuristics(memo), previous=read_previous("delta-report.md")),
-            role="reflect")
+            role="reflect", effort="reflect")
         steps.write(out / "delta-report.md", reply.text)
 
     if not (out / "delta-report.md").exists():
@@ -192,7 +192,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
 
         async def do_framework(model: str) -> None:
             reply = await ctx.ask(f"cycle/framework-{slug(model)}", ctx.prompt(
-                "framework", count=len(dives), scenarios=text), model=model)
+                "framework", count=len(dives), scenarios=text), model=model, effort="reflect")
             steps.write(out / "frameworks" / f"{slug(model)}.md", reply.text)
 
         todo = [m for m in cfg.framework_models if not (out / "frameworks" / f"{slug(m)}.md").exists()]
@@ -205,7 +205,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
                 f"FRAMEWORK BY MODEL: {p.stem}\n\n{p.read_text(encoding='utf-8').strip()}" for p in written)
             reply = await ctx.ask("cycle/meta", ctx.prompt(
                 "meta", count=len(written), themes=len(dives), frameworks=joined,
-                previous=read_previous("meta.md")), role="reflect")
+                previous=read_previous("meta.md")), role="reflect", effort="reflect")
             steps.write(out / "meta.md", reply.text)
 
         if len(written) >= 2 and not (out / "meta.md").exists():
@@ -213,7 +213,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
 
         async def do_outlook() -> None:
             reply = await ctx.ask("cycle/outlook", ctx.prompt(
-                "outlook", count=len(dives), scenarios=text, words="2,500 to 3,500"), role="reflect")
+                "outlook", count=len(dives), scenarios=text, words="2,500 to 3,500"), role="reflect", effort="reflect")
             steps.write(out / "outlook.md", reply.text)
 
         if not (out / "outlook.md").exists():
