@@ -1,0 +1,127 @@
+{
+  "theme": "governance",
+  "date": "2026-12-07",
+  "grades": [
+    {
+      "id": "governance-2026-07-02",
+      "grade": "open",
+      "note": "Checked via searches: no comprehensive federal AI statute surfaced in early Dec 2026 coverage (Warner bill blocked by Cruz on unanimous consent in Sept, Cruz bill still draft), and the 2027-09 resolve-by is far off.",
+      "logged": "2026-07"
+    },
+    {
+      "id": "governance-2026-07-03",
+      "grade": "open",
+      "note": "Nothing new found in this pass of a third-party jurisdiction adopting a package delaying AI obligations; count stays at zero of three with resolve-by 2027-09 ahead.",
+      "logged": "2026-07"
+    },
+    {
+      "id": "governance-2026-08-01",
+      "grade": "confirmed",
+      "note": "The Article 111(4) grace period for pre-2 Aug 2026 generative systems ended on 2 Dec 2026 as written in the Omnibus; Goodwin (Aug 2026) and a CSA note (Sep 2026) show no further relief, and Dec 2026 coverage found no deferral, though I did not open an Official Journal or Commission page dated after 2 Dec.",
+      "timing": "forward, pre-announced",
+      "source_url": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force",
+      "source_date": "Aug 2026",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-08-02",
+      "grade": "open",
+      "note": "Searches this pass found no named Article 50 proceeding, information request or fine, and the first enforceable pre-2 Dec obligations only just matured; resolve-by 2027-03 ahead.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-08-03",
+      "grade": "open",
+      "note": "No affirmative DOJ complaint against a state found in searches this pass; justice.gov was not re-opened; resolve-by 2027-06 ahead.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-08-04",
+      "grade": "open",
+      "note": "No injunction or delaying amendment found for Illinois' 1 Jan 2027 date in searches; ilga.gov not re-opened; effective date still ahead.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-08-06",
+      "grade": "open",
+      "note": "No TikTok minors Art. 28(1) decision or commitments surfaced in searches this pass; Commission page not re-opened; resolve-by 2027-06 ahead.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-08-07",
+      "grade": "open",
+      "note": "No California AG AI Transparency Act action found in searches this pass; oag.ca.gov not re-opened; resolve-by 2027-06 ahead.",
+      "logged": "2026-08"
+    },
+    {
+      "id": "governance-2026-09-01",
+      "grade": "open",
+      "note": "Coverage through Sept–Oct showed Cruz still drafting and blocking the Warner bill; I found no report of an S. number for a Cruz/Thune/Klobuchar duty-of-care bill, and resolve-by 2027-03 is ahead.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "governance-2026-09-02",
+      "grade": "open",
+      "note": "No DSA request for information or proceedings against OpenAI turned up in searches this pass; Commission news page not re-opened; resolve-by 2027-06 ahead.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "governance-2026-09-03",
+      "grade": "open",
+      "note": "No California bill on emergency shutdown or onsite verification found; the 2027-28 session has only just begun (bill introduction starts December) and resolve-by 2027-03 is ahead.",
+      "logged": "2026-09"
+    },
+    {
+      "id": "governance-2026-10-01",
+      "grade": "open",
+      "note": "Searches found only the six original signers (Google, Anthropic, Meta, OpenAI, xAI, Nvidia) and no confirmed new adherent such as Microsoft, Amazon or Apple; resolve-by is 2026-12, still running.",
+      "logged": "2026-10"
+    },
+    {
+      "id": "governance-2026-10-02",
+      "grade": "confirmed",
+      "note": "Trump announced on Truth Social on 4 Oct 2026 that DNI Jay Clayton is the AI czar leading the Super Intelligence Force, naming Ferguson, Kupor and Michael as members; he had announced an intent to appoint a czar and AI Force on 19-21 Sep.",
+      "timing": "forward, pre-announced",
+      "source_url": "https://www.wusf.org/2026-10-04/trump-names-national-intelligence-chief-jay-clayton-as-new-ai-czar",
+      "source_date": "Oct 2026",
+      "logged": "2026-10"
+    },
+    {
+      "id": "governance-2026-10-03",
+      "grade": "open",
+      "note": "Reports say the first SI Dialogue session planned for Shenzhen on 18-19 Nov did not take place and no readout or named-agency channel text was published (The Diplomat, Nov 2026, seen only via search snippet because the page returned 403); a possible restart at the 18-19 Dec G20 keeps the December window open.",
+      "logged": "2026-10"
+    },
+    {
+      "id": "governance-2026-10-04",
+      "grade": "open",
+      "note": "Press coverage lists only Democratic sponsors (Warner, Schatz, Kim) on the bill, reported as S. 5576, and Cruz blocked it on 29 Sep; congress.gov was not opened, so a late Republican cosponsor cannot be ruled out and December is still running.",
+      "logged": "2026-10"
+    }
+  ],
+  "events": [
+    {
+      "event": "EU Omnibus grace period for Article 50(2) marking ended 2 Dec 2026 with no further deferral found",
+      "claim_ids": [
+        "governance-2026-08-01"
+      ]
+    },
+    {
+      "event": "Trump named Jay Clayton AI czar and Super Intelligence Force members on Truth Social, 4 Oct 2026",
+      "claim_ids": [
+        "governance-2026-10-02"
+      ]
+    },
+    {
+      "event": "Planned Shenzhen SI Dialogue session (18-19 Nov) reportedly did not take place",
+      "claim_ids": [
+        "governance-2026-10-03"
+      ]
+    }
+  ],
+  "surprises": [
+    "The Nov US-China SI Dialogue session announced by Bessent reportedly never happened, despite a firm date and venue.",
+    "Cruz blocked the Warner/Schatz/Kim bill on the Senate floor, which makes a Republican cosponsor less likely.",
+    "The AI czar turned out to be the sitting DNI (Jay Clayton) rather than a new outside appointee."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "question": "When a judge can sign a ruling a machine helped reason, and a patient can keep rewording a chatbot until it overrules their doctor, should authority belong to the person who answers for a judgment or to whatever actually did the judging?",
+  "shifts": [
+    {
+      "what": "Princeton POLARIS Lab's 'The Invisible Clerk' (3 Dec 2026) screened about 160,000 US court opinions filed in 2026 and estimated about 2–3% contain AI-assisted writing (3.22% at state supreme courts). About a third of flagged passages apply law to facts; one judge wrote 95 flagged opinions between July and November. The authors note the detector cannot prove AI use.",
+      "url": "https://mlq.ai/news/princeton-study-finds-ai-assisted-writing-in-about-2-of-us-court-opinions/",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "In Phillips v. Parlade (D. Nev., 12 Aug 2026), the court accepted as true the claim that a state judge 'relied wholly on artificial intelligence' to rule, and still dismissed the suit on absolute judicial immunity: issuing the ruling was a protected judicial act. It did not decide whether judges may use AI this way.",
+      "url": "https://devthrottle.com/ai-library/milestones/2026-phillips-v-parlade-judicial-immunity",
+      "date": "Aug 2026"
+    },
+    {
+      "what": "The judiciary of England and Wales' position statement (9 Oct 2026) says 'AI tools must not determine the outcome of a case', AI must not replace judicial reasoning or the weighing of evidence, and 'the judicial office holder remains fully accountable.'",
+      "url": "https://www.judiciary.uk/guidance-and-resources/position-statement-on-the-judicial-use-of-artificial-intelligence-ai/",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "A Talker Research survey for MD Live (fielded June–July, published 29 Oct 2026): about 1 in 7 Americans trust AI chatbots as much as a doctor; 60% of AI health users would believe AI advice that contradicted their provider; 63% have followed it without checking with a provider; 53% have reworded a question because they disliked the answer. Industry-commissioned, so treat exact figures with some caution.",
+      "url": "https://talker.news/2026/10/29/trust-robots-over-doctors-many-ai-users-already-do/",
+      "date": "Oct 2026"
+    }
+  ],
+  "why_now": "Over the last six months, authority has started to come apart into two pieces that used to arrive together: who does the reasoning and who answers for it. Courts are writing down that a human must stay in charge (England and Wales formally in October). Yet machine-drafted reasoning is already showing up in signed US opinions, and a Nevada federal court has held that even a ruling allegedly produced entirely by AI is still a protected judicial act. On the other side, people now give a chatbot more authority than their doctor, but treat it as an answer they can steer, rewording until they get the reply they want. A year ago this was hypothetical; now there is evidence for both halves. That leaves two ways to keep authority human: tie it to accountability, where someone's name and responsibility stay attached, or tie it to actually doing the judging, which takes more effort. Thoughtful people will disagree on which matters, and the choice decides what gets lost without anyone noticing: the judging itself behind a human signature, or our willingness to accept a verdict we didn't get to reword."
+}

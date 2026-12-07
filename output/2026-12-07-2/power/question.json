@@ -1,0 +1,26 @@
+{
+  "question": "Now that courts and lawmakers are starting to treat an AI agent's actions as the user's own, does handing your choices to one give a person more power against platforms, or move that power to whoever builds the agent and whoever lets it in?",
+  "shifts": [
+    {
+      "what": "The Ninth Circuit lifted Amazon's injunction against Perplexity's Comet shopping agent. It reasoned that the user, not Perplexity, was the one accessing Amazon. It is the first federal appeals ruling on whether agents acting for users can get into platforms, though the court said the ruling is narrow and the case continues.",
+      "url": "https://www.pymnts.com/amazon/2026/appeals-court-overturns-ban-on-perplexity-ai-shopping-agents-on-amazon/",
+      "date": "Aug 2026"
+    },
+    {
+      "what": "Senator Warner introduced the AI AGENT Act (S.5051). Users could appoint 'custodial user agents' as their authorized representatives on large platforms. Platforms would have to grant access on fair, reasonable and nondiscriminatory terms. Agent providers would register with the FTC, and users could revoke the delegation. The bill was still in committee when checked.",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5051is/html/BILLS-119s5051is.htm",
+      "date": "Jul 2026"
+    },
+    {
+      "what": "Platforms are splitting on who gets to act for the consumer. Amazon has walled off its site and cut off Meta's Muse agent. eBay, United and Kohl's restrict agents, and JPMorgan and Schwab block them from accounts. Walmart and Sephora let agents in. Best Buy treats agent purchases 'as if you performed them yourself,' and Jassy wants the right 'value exchange' before partnering with third-party agents.",
+      "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "At the Bridgetown AI safety summit, UN Secretary-General Guterres called AI 'the biggest transfer of power in the history of humankind.' He said that power is moving from governments and public institutions to a small group of companies and individuals.",
+      "url": "https://news.un.org/en/story/2026/11/1168861",
+      "date": "Nov 2026"
+    }
+  ],
+  "why_now": "A year ago, an AI agent that bought, booked and managed accounts for you was mostly a demo. In the second half of 2026 it became a live fight over power. An appeals court treated Comet's access to Amazon as the user's own access. A Senate bill would make agents legal 'authorized representatives' with guaranteed platform access. Retailers, airlines and banks are now picking which agents they let in. One reading is that agents give people new bargaining power against platforms that profit from their attention and friction. The other is that each choice handed to an agent sends that person's agency through a few agent builders and gatekeepers, which is the concentration Guterres warned about, while the law records the result as the person's own act. The question is open. Two careful people could look at the same agent and see either a tool that gives people power or a quiet way of taking it from them. Also, the bill and the Comet case haven't settled what an agent owes the person it acts for."
+}
