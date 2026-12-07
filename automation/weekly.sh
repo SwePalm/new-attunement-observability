@@ -20,7 +20,14 @@ if [ -n "$(git status --porcelain)" ]; then
 fi
 
 git fetch --quiet origin
-OPEN=$(git branch -r --no-merged origin/main | grep -o 'observatory-[0-9][0-9-]*' | head -1 || true)
+# An open run is an unmerged observatory-<folder> branch that holds a v3 run
+# file. Older branches from method v2 have no run.json and are ignored.
+OPEN=""
+for B in $(git branch -r --no-merged origin/main | grep -o 'observatory-[0-9][0-9-]*' || true); do
+  if git cat-file -e "origin/$B:output/${B#observatory-}/run.json" 2>/dev/null; then
+    OPEN="$B"; break
+  fi
+done
 
 if [ -n "$OPEN" ]; then
   git checkout --quiet "$OPEN"
