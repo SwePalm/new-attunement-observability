@@ -99,7 +99,7 @@ class Ctx:
     backend: Backend
     budget: Budget
     run_date: str
-    on_cost: callable = lambda label, usd: None
+    on_cost: callable = lambda label, usd, reply=None: None
 
     def prompt(self, name: str, **values) -> str:
         """Load prompts/<name>.md and fill its {placeholders}.
@@ -110,6 +110,7 @@ class Ctx:
         text = (self.cfg.prompts_dir / f"{name}.md").read_text(encoding="utf-8")
         values.setdefault("lens", (self.cfg.prompts_dir / "lens.md").read_text(encoding="utf-8").strip())
         values.setdefault("date", self.run_date)
+        values.setdefault("words", self.cfg.answer_words)
         missing = set(re.findall(r"\{([a-z_]+)\}", text)) - set(values)
         if missing:
             raise ValueError(f"prompts/{name}.md needs values for: {sorted(missing)}")
@@ -118,19 +119,19 @@ class Ctx:
         return text.strip()
 
     async def ask(self, label: str, prompt: str, *, role: str = "imagine", model: str | None = None,
-                  web: bool = False, schema: dict | None = None) -> Reply:
+                  web: bool = False, schema: dict | None = None, effort: str | None = None) -> Reply:
         """One model call, with the budget checked before and charged after."""
         allowance = self.budget.allowance()
         try:
             reply = await self.backend.ask(
                 prompt=prompt, model=model or self.cfg.models[role], web=web, schema=schema,
-                max_usd=allowance, effort="high" if role != "research" else None)
+                max_usd=allowance, effort=self.cfg.effort.get(effort) if effort else None)
         except StepFailed as failure:
             self.budget.add(failure.cost_usd)
             self.on_cost(label, failure.cost_usd)
             raise
         self.budget.add(reply.cost_usd)
-        self.on_cost(label, reply.cost_usd)
+        self.on_cost(label, reply.cost_usd, reply)
         # House style is applied here, once, whichever provider answered.
         reply.text, reply.data = clean(reply.text), clean_data(reply.data)
         return reply
@@ -250,7 +251,7 @@ async def question(ctx: Ctx, theme: str, out: Path) -> dict:
         QUESTION_SCHEMA,
         lambda d: [] if d.get("question", "").strip() and d.get("shifts")
         else ["a question and at least one sourced shift are required"],
-        web=True)
+        web=True, effort="answer")
     write_json(out / "question.json", data)
     lines = [f"# {data['question'].strip()}", "", f"*{theme.capitalize()}, {ctx.run_date}*", "",
              "## What shifted", ""]
@@ -311,7 +312,7 @@ async def explore(ctx: Ctx, theme: str, out: Path, opening_question: str,
     if not state["opening"]:
         reply = await ctx.ask(f"{theme}/explore-0",
                               ctx.prompt("explore-open", theme=name, question=opening_question),
-                              model=model)
+                              model=model, effort="answer")
         state["opening"] = reply.text
         write_json(state_path, state)
 
@@ -322,10 +323,10 @@ async def explore(ctx: Ctx, theme: str, out: Path, opening_question: str,
             used = ", ".join(l["lens"] for l in loops) or "none yet"
             prompt = ctx.prompt("explore-ask", transcript=done, n=len(loops) + 1,
                                 total=total, lenses_used=used)
-            reply = await ctx.ask(f"{theme}/explore-{len(loops) + 1}-ask", prompt, model=model)
+            reply = await ctx.ask(f"{theme}/explore-{len(loops) + 1}-ask", prompt, model=model, effort="ask")
             m = _ASK.search(reply.text)
             if not m:  # one retry: the format is two lines, models rarely miss twice
-                reply = await ctx.ask(f"{theme}/explore-{len(loops) + 1}-ask", prompt, model=model)
+                reply = await ctx.ask(f"{theme}/explore-{len(loops) + 1}-ask", prompt, model=model, effort="ask")
                 m = _ASK.search(reply.text)
             if not m:
                 raise StepFailed(f"{theme}: the asker did not return LENS and QUESTION lines")
@@ -338,7 +339,7 @@ async def explore(ctx: Ctx, theme: str, out: Path, opening_question: str,
             f"{theme}/explore-{len(loops)}-answer",
             ctx.prompt("explore-answer", transcript=so_far, loop_lens=current["lens"],
                        loop_question=current["question"]),
-            model=model)
+            model=model, effort="answer")
         current["answer"] = reply.text
         write_json(state_path, state)
 
@@ -355,7 +356,7 @@ async def scenario(ctx: Ctx, theme: str, out: Path, exploration: str,
         f"{theme}/scenario",
         ctx.prompt("scenario", theme=theme.capitalize(), transcript=exploration,
                    total=ctx.cfg.exploration_loops),
-        model=model)
+        model=model, effort="scenario")
     if not reply.text.lstrip().startswith("#"):
         raise StepFailed(f"{theme}: the scenario did not start with a title")
     write(out / "scenario.md", reply.text)

@@ -26,6 +26,12 @@ def load_state(run_dir: Path) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
+def folder_of(state: dict) -> str:
+    """The run's folder name under output/. Usually the date; a second run on
+    the same day gets a suffix (2026-12-07-2) while run_date stays the true date."""
+    return state.get("folder", state["run_date"])
+
+
 def all_runs(cfg: Config) -> list[dict]:
     """Every v3 run on disk, oldest first."""
     states = [load_state(p.parent) for p in sorted(cfg.output_dir.glob("*/run.json"))]
@@ -62,10 +68,17 @@ def plan(cfg: Config, *, cohort: str | None = None, themes: list[str] | None = N
     pending = unfinished_run(cfg)
     if pending and not (cohort or themes or run_date):
         return pending
-    run_date = run_date or date.today().isoformat()
-    existing = load_state(cfg.output_dir / run_date)
-    if existing:
-        return existing
+    if run_date:                        # an explicit date names one specific run
+        folder = run_date
+        existing = load_state(cfg.output_dir / folder)
+        if existing:
+            return existing
+    else:                               # otherwise: today, in the first free folder
+        run_date = folder = date.today().isoformat()
+        n = 1
+        while (cfg.output_dir / folder).exists():
+            n += 1
+            folder = f"{run_date}-{n}"
     if themes:
         unknown = [t for t in themes if t not in cfg.themes]
         if unknown:
@@ -77,14 +90,15 @@ def plan(cfg: Config, *, cohort: str | None = None, themes: list[str] | None = N
             raise SystemExit(f"Unknown cohort '{cohort_name}'. Choose from: {', '.join(cfg.cohorts)}")
         themes = cfg.cohorts[cohort_name]
     return {
-        "method_version": METHOD_VERSION, "run_date": run_date, "cohort": cohort_name,
+        "method_version": METHOD_VERSION, "run_date": run_date, "folder": folder,
+        "cohort": cohort_name,
         "themes": list(themes), "models": dict(cfg.models), "git_sha": git_sha(cfg.root),
         "status": "running", "spent_usd": 0.0, "costs": {}, "blocked": {},
     }
 
 
 async def execute(cfg: Config, backend: Backend, state: dict, *, log=print) -> dict:
-    run_dir = cfg.output_dir / state["run_date"]
+    run_dir = cfg.output_dir / folder_of(state)
     run_dir.mkdir(parents=True, exist_ok=True)
     budget = Budget(cfg.per_run_usd, cfg.per_call_usd, state.get("spent_usd", 0.0))
     state["status"], state["blocked"] = "running", {}
@@ -94,7 +108,11 @@ async def execute(cfg: Config, backend: Backend, state: dict, *, log=print) -> d
         steps.write_json(run_dir / "run.json", state)
         steps.write(run_dir / "RUN.md", summary(cfg, state, run_dir))
 
-    def on_cost(label: str, usd: float) -> None:
+    def on_cost(label: str, usd: float, reply=None) -> None:
+        # One line per model call, so a surprising bill can be traced to the
+        # call that caused it and to input versus output tokens.
+        state.setdefault("calls", []).append(
+            {"call": label, "usd": round(usd, 4), **((reply.tokens or {}) if reply else {})})
         theme, _, step = label.partition("/")
         step = step.split("-")[0]
         per_theme = state["costs"].setdefault(theme, {})
@@ -144,7 +162,7 @@ async def execute(cfg: Config, backend: Backend, state: dict, *, log=print) -> d
                 text = (out / "exploration.md").read_text(encoding="utf-8")
                 await guarded(theme, "scenario", lambda: steps.scenario(ctx, theme, out, text))
 
-    log(f"Run {state['run_date']}, cohort {state['cohort']}: {', '.join(state['themes'])}")
+    log(f"Run {folder_of(state)}, cohort {state['cohort']}: {', '.join(state['themes'])}")
     await asyncio.gather(*(theme_chain(t) for t in state["themes"]))
 
     # Bets go one theme at a time, so each sees the claims the last one logged.
@@ -168,7 +186,7 @@ async def execute(cfg: Config, backend: Backend, state: dict, *, log=print) -> d
 def summary(cfg: Config, state: dict, run_dir: Path) -> str:
     """RUN.md: the page to read when reviewing a run."""
     lines = [
-        f"# Run {state['run_date']}", "",
+        f"# Run {folder_of(state)}", "",
         f"- Method version: {state['method_version']} (git {state['git_sha']})",
         f"- Cohort: {state['cohort']}",
         f"- Models: " + ", ".join(f"{k} = {v}" for k, v in state["models"].items()),
@@ -181,6 +199,20 @@ def summary(cfg: Config, state: dict, run_dir: Path) -> str:
         marks = ["done" if (run_dir / theme / f).exists() else "" for f in CHAIN]
         cost = sum(state["costs"].get(theme, {}).values())
         lines.append(f"| {theme} | " + " | ".join(marks) + f" | ${cost:.2f} |")
+    if state.get("calls"):
+        lines += ["", "## Where the money went", "",
+                  "| step | calls | cost | tokens in | tokens out |", "|---|---|---|---|---|"]
+        steps_seen: dict[str, list] = {}
+        for call in state["calls"]:
+            name = call["call"].partition("/")[2]
+            name = "explore, asking" if name.endswith("-ask") else \
+                   "explore, answering" if name.startswith("explore") else name
+            row = steps_seen.setdefault(name, [0, 0.0, 0, 0])
+            row[0] += 1
+            row[1] += call["usd"]
+            row[2] += call.get("input", 0) + call.get("cache_read", 0) + call.get("cache_write", 0)
+            row[3] += call.get("output", 0)
+        lines += [f"| {n} | {r[0]} | ${r[1]:.2f} | {r[2]:,} | {r[3]:,} |" for n, r in steps_seen.items()]
     if state["blocked"]:
         lines += ["", "## Blocked", ""]
         lines += [f"- **{where}**: {why}" for where, why in state["blocked"].items()]

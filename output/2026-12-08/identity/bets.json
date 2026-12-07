@@ -1,0 +1,36 @@
+{
+  "ids": [
+    "identity-2026-12-01",
+    "identity-2026-12-02",
+    "identity-2026-12-03"
+  ],
+  "bets": [
+    {
+      "claim": "The Danish Folketing passes bill L 49 (Copyright Act amendment giving individuals rights over realistic digital imitations of their face, voice and movements) in a final vote by 31 March 2027.",
+      "tests": "Whether likeness and voice rights are hardening in law, which is the replica-rule premise of Halden having its own name instead of Maren's voice. Failure to pass would count against it.",
+      "resolve_by": "2027-03",
+      "baseline": "L 49 was introduced on 8 Oct 2026 and the minister hopes it takes effect in January 2027. No source found confirming a final vote. Earlier target dates of 31 Mar 2026 and Jul 2026 both slipped.",
+      "baseline_url": "https://www.euronews.com/2026/10/08/denmark-introduces-a-bill-protecting-peoples-faces-and-voices-from-deepfakes",
+      "baseline_date": "Oct 2026",
+      "pre_announced": true
+    },
+    {
+      "claim": "The Judicial Conference Standing Committee on Rules approves a revised or re-proposed Federal Rule of Evidence 707 (machine-generated evidence), or sends it to the Judicial Conference for final approval, at its June 2027 meeting.",
+      "tests": "Whether courts will get a formal rule for machine-generated evidence. The scenario's drift depends on old rules meeting new records without a new rule. A shelved 707 supports the scenario, and approval counts against it.",
+      "resolve_by": "2027-06",
+      "baseline": "At its 3-4 Jun 2026 meeting the Standing Committee decided 'not to recommend action on Rule 707 at this time' and sent it back for revision and further study. No revised draft has been approved.",
+      "baseline_url": "https://www.proskauer.com/blog/machine-generated-evidence-challenges-the-federal-rules-inside-the-contested-proposed-federal-rule-of-evidence-707",
+      "baseline_date": "Jul 2026",
+      "pre_announced": false
+    },
+    {
+      "claim": "A bill is introduced in at least one US state legislature's 2027 session that sets a maximum retention period or mandatory expiry for AI-derived inferences or profiles about minors held by a chatbot, household-agent or parenting app. Deletion on request does not count. Introduction must be shown on the legislature's official bill page, dated 1 Jan to 31 Mar 2027.",
+      "tests": "Whether lawmakers are moving toward the 'portrait that is allowed to expire' choice, and specifically toward the children's-defaults fork, rather than leaving it to terms of service. Nobody introducing such a bill would count against the scenario's 'decision still open' framing.",
+      "resolve_by": "2027-03",
+      "baseline": "Searches on 7 Dec 2026 found no such bill. California SB 1119 and AB 2023 define 'persistent conversational memory' and the GUARD Act (S. 4199) defines 'inferences', but none shows an inference-expiry rule. Absence is not exhaustively verified, so the grader should check LegiScan for 2027 bills.",
+      "baseline_url": "https://apcp.assembly.ca.gov/media/1143",
+      "baseline_date": "Dec 2026",
+      "pre_announced": false
+    }
+  ]
+}

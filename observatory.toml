@@ -11,6 +11,14 @@ research = "claude-sonnet-5-5"
 # "reflect" writes the calibration memo, delta report, framework and outlook.
 reflect = "claude-opus-5-5"
 
+[effort]
+# How hard the model thinks before it answers: low, medium or high. Thinking
+# is billed as output, the expensive side, so this is a real cost lever.
+answer = "medium"     # the opening and the five exploration answers
+ask = "low"           # the five two-line questions between them
+scenario = "high"     # one call per theme, worth the extra thought
+reflect = "high"      # calibration, delta, frameworks, outlook: a few calls per cycle
+
 [budget]
 # Hard stop for one weekly run, in US dollars. The run pauses cleanly when it
 # is reached and continues where it stopped the next time you start it.
@@ -27,6 +35,10 @@ parallel = 2
 # The exploration is five question-and-answer loops. This is the method,
 # so changing it means a new METHOD_VERSION.
 exploration_loops = 5
+# Target length of each exploration answer, in words. Without a target the
+# first trial produced answers of 4,000 to 7,600 words, which is where the
+# money went: every later call also has to read all of it again.
+answer_words = 700
 # How many bets each scenario must commit to.
 bets_per_theme = 3
 

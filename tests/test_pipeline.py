@@ -50,6 +50,16 @@ def test_models_follow_their_roles(cfg, fake):
         assert model == wanted, kind
 
 
+def test_effort_and_length_are_settings_and_every_call_is_logged(cfg, fake):
+    state = run(cfg, fake, themes=["labor"])
+    assert fake.efforts["ask"] == {"low"} and fake.efforts["answer"] == {"medium"}
+    assert fake.efforts["scenario"] == {"high"} and fake.efforts["grade"] == {None}
+    answer_prompt = next(c[3] for c in fake.calls if c[0] == "answer")
+    assert "about 700 words" in answer_prompt
+    assert len(state["calls"]) == len(fake.calls) and state["calls"][0]["output"] == 500
+    assert "Where the money went" in (cfg.output_dir / "2026-12-07" / "RUN.md").read_text()
+
+
 def test_running_again_does_nothing(cfg, fake):
     run(cfg, fake)
     calls, ledger = len(fake.calls), (cfg.ledger_dir / "labor.md").read_text()
@@ -144,3 +154,15 @@ def test_calibration_bounds_live_in_code(cfg):
 
 def test_house_style_is_enforced_by_code():
     assert clean("one — two—three") == "one, two, three"
+
+
+def test_a_second_run_on_the_same_day_gets_its_own_folder(cfg, fake):
+    first = plan(cfg, themes=["labor"])
+    asyncio.run(execute(cfg, fake, first, log=lambda *_: None))
+    second = plan(cfg, themes=["trust"])
+    assert second["run_date"] == first["run_date"] and second["folder"] == first["run_date"] + "-2"
+    asyncio.run(execute(cfg, fake, second, log=lambda *_: None))
+    assert (cfg.output_dir / second["folder"] / "trust" / "bets.md").exists()
+    assert f"- {first['run_date']}:" in (cfg.ledger_dir / "trust.md").read_text()   # true date in the ledger
+    from observatory.close import latest_dives
+    assert set(latest_dives(cfg)) == {"labor", "trust"}

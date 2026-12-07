@@ -30,6 +30,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
  - 2026-08-04: open, the AI Omnibus is now in force and the Commission's own framework page lists 2 December 2027 as the Annex III application date, with no further deferral adopted or proposed as of this run (source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai, Aug 2026)
  - 2026-09-25: open, the Commission's AI framework page (last updated 3 Aug 2026) still lists 2 December 2027 as the Annex III application date and practitioner coverage dated 23 Sep 2026 reports no proposed or adopted deferral beyond it, so the date is holding but cannot resolve before Dec 2027 (source: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai, Aug 2026)
+ - 2026-12-07: open, Law-firm coverage of the Digital Omnibus (Council final approval 29 Jun 2026) still gives 2 Dec 2027 for Annex III and I found no further deferral proposal, but the resolve-by month (Jan 2028) is in the future; I did not re-open the Commission page.
 
 ### trust-2026-07-02
 - Claim: At least one enforcement action or formal warning is issued under the AI Act's Aug 2026 transparency obligations against a named deployer within 12 months of entry into force.
@@ -39,6 +40,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
  - 2026-08-04: open, the Article 50 transparency obligations became applicable only on 2 August 2026 (two days before this run), with enforcement assigned to national market surveillance authorities, the AI Office and the EDPS and fines up to 15M EUR or 3% of turnover, so no action could yet have issued (source: https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en, Aug 2026)
  - 2026-09-25: open, searched English and Spanish (AESIA) coverage for any Article 50 warning or enforcement action against a named deployer and found none; practitioner analysis dated 17 Sep 2026 describes enforcement as resting with national market surveillance authorities with no cases yet reported (source: https://www.claytonutz.com/insights/2026/september/no-hiding-in-plain-text-the-eu-ai-acts-transparency-rules-are-now-in-force, Sep 2026)
+ - 2026-12-07: open, Searched for a first Article 50 enforcement action or warning against a named deployer and found only guidance (Commission guidelines of 20 Jul 2026) and commentary that enforcement sits with national authorities, with nothing reported; the window runs to Sep 2027.
 
 ### trust-2026-08-01
 - Claim: The FTC issues a final policy statement on AI accuracy under docket FTC-2026-0859, as distinct from the proposed statement put out for comment on 1 Jul 2026.
@@ -48,6 +50,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the statement remains proposed only: published in the Federal Register on 7 Jul 2026 under docket FTC-2026-0859 with comments closing 31 Jul 2026, and no final statement or Commission vote has been announced as of this run (source: https://www.federalregister.gov/documents/2026/07/07/2026-13628/policy-statement-concerning-the-suppression-of-accuracy-in-artificial-intelligence-systems, Jul 2026)
   - 2026-09-25: open, the FTC press release index for Aug and Sep 2026 shows no final AI accuracy policy statement, the Federal Register lists only the 7 Jul 2026 proposed notice under this docket, and PYMNTS reported on 2 Sep 2026 that the FTC has not said whether or when it will finalize (source: https://www.pymnts.com/news/artificial-intelligence/2026/the-ftc-is-coming-for-ais-honesty-problem/, Sep 2026)
+  - 2026-12-07: open, Searches show only the 1 Jul 2026 proposed statement (Federal Register, 7 Jul, docket FTC-2026-0859) and comment letters, with no sign of a final statement; I did not open the FTC press index, and the window runs to Mar 2027.
 
 ### trust-2026-08-03
 - Claim: NIST publishes the first public AITE (Artificial Intelligence Technology Evaluation) results, leaderboard or scoring report.
@@ -57,6 +60,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the AITE results pages exist but carry only placeholder rows ("Example Model 1", submitted 1 May 2026) across all three use cases (quantum dot control, genome variant curation, public safety visual event recognition), with no real submitting organizations, models or scores posted and the site last updated 24 Jul 2026 (source: https://pages.nist.gov/ai-technology-evaluation/ai_component_results/, Jul 2026)
   - 2026-09-25: open, the AITE results pages still carry only the "Example Model 1" placeholder row (submitted 1 May 2026) for all three use cases and remain last updated 24 Jul 2026, so no real results have been published although NIST said first evaluations would start in Aug 2026 (source: https://pages.nist.gov/ai-technology-evaluation/ai_component_results/, Jul 2026)
+  - 2026-12-07: open, I did not re-check the NIST AITE results pages this run, so the Sep 2026 placeholder-only status is unchanged as far as I know; the window runs to Jun 2027.
 
 ### trust-2026-08-04
 - Claim: The AI Kill Switch Act (Reps. Ted Lieu and Nathaniel Moran, introduced 23 Jul 2026) receives a House committee hearing or markup.
@@ -66,6 +70,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - 2026-08-13: open, the bill is H.R. 9917, introduced 23 Jul 2026, referred to House Homeland Security the same day and to the Subcommittee on Cybersecurity and Infrastructure Protection on 24 Jul 2026, with no hearing, markup or other committee consideration recorded in the official bill status as of this run (source: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml, Aug 2026)
   - 2026-09-25: open, the official bill status (record updated 16 Sep 2026) still shows only introduction and referral to the Homeland Security subcommittee on 24 Jul 2026, with no hearing or markup, while kill-switch activity in Sep 2026 moved to a failed Senate push and a California executive order instead (source: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml, Sep 2026)
+  - 2026-12-07: open, I did not re-check the House bill status this run, so the last known state is introduction and referral only; the window runs to Jun 2027.
 
 ### trust-2026-08-07
 - Claim: The UK AI Security Institute publicly reports, through any channel (incident report, blog, evaluation policy, or published control standard), that real-time monitoring able to block out-of-scope agent actions mid-evaluation is in place, or discloses a further evaluation containment incident.
@@ -74,6 +79,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - 2026-09-25: open, the AISI blog shows no post after the 4 Aug 2026 incident report except a 27 Aug 2026 compute-allocation tool, and the incident report still describes real-time monitoring as being introduced rather than in place, with no further containment incident disclosed (source: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing, Aug 2026)
+  - 2026-12-07: open, I did not re-check the AISI blog this run, so I have no evidence of in-place monitoring or a new containment incident; the window runs to Feb 2027.
 
 ### trust-2026-09-01
 - Claim: Anthropic makes its Claude text-watermark detection capability available beyond the eligibility-vetted private preview (general availability, self-serve API access without eligibility review, or a free public checking tool), documented on anthropic.com or the Claude help center. Baseline 2026-09-25: private preview only for regulators, law enforcement, media, fact-checkers, researchers, educational bodies, EU civil society and compliance enterprises; broader availability planned with no date.
@@ -82,6 +88,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, Claude help center article 16266773 still describes watermark detection as an eligibility-limited private preview, with no date for wider access and expansion 'over time'; the window runs to Jun 2027.
 
 ### trust-2026-09-02
 - Claim: AIUC (Artificial Intelligence Underwriting Company) publicly announces an audit, AIUC-1 (or successor) certification, or insurance policy covering a model or system from OpenAI, Anthropic, Google/Google DeepMind, Meta, SpaceXAI/xAI or Mistral, through a press release or two reputable outlets. Baseline 2026-09-25: certified customers are application-layer only (Cursor, ElevenLabs, Harvey, KPMG, Lovable, UiPath, Fin); the 15 Sep 2026 Series A release names no frontier lab.
@@ -90,6 +97,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, SiliconANGLE (15 Sep 2026) says AIUC raised $40M to begin auditing frontier models but names no frontier lab, and later coverage found (Sierra certification on 17 Sep 2026) is application-layer only; the window runs to Jun 2027.
 
 ### trust-2026-09-03
 - Claim: Sen. John Kennedy's AI Emergency Button Act (S. 5417) records any further Senate action beyond its 16 Sep 2026 referral to Commerce (a committee hearing or markup, a renewed unanimous consent request, or its text filed as an amendment to another bill such as the NDAA), shown on govinfo/congress.gov bill status or by two reputable outlets, before the 119th Congress ends. Baseline 2026-09-25: govinfo record (updated 17 Sep 2026) shows only introduction and referral on 16 Sep 2026.
@@ -98,6 +106,34 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, Coverage shows Sen. Rand Paul blocked Kennedy's unanimous consent request on 16 Sep 2026, which is before the baseline, and one source says Congress.gov shows no later action; I did not open Congress.gov, and the window runs to Jan 2027.
+
+### trust-2026-12-01
+- Claim: The Council of the EU and European Parliament announce a provisional trilogue agreement on the digital euro regulation (2023/0207(COD)), with the text retaining an offline digital euro option, by 30 Jun 2027.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://www.consilium.europa.eu/en/policies/digital-euro/timeline/, Dec 2026
+- Origin: scenario output/2026-12-07/trust/scenario.md, pre-announced
+- Baseline: as of 2026-12-07, Council negotiating position adopted Dec 2025. ECON adopted its position 43-14 on 23 Jun 2026, backing online and offline use and opening trilogues. No provisional agreement found as of the search (the Council timeline page was not opened, so unverified). EU leaders' stated goal was legislation by end-2026.
+- Status: open
+- Grades:
+
+### trust-2026-12-02
+- Claim: The IETF Web Bot Auth working group adopts the Cloudflare-authored registry and Signature Agent card draft as a working-group document, shown on datatracker.ietf.org as draft-ietf-webbotauth-registry or an equivalently renamed successor, by 31 Mar 2027.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-03)
+- Source: https://datatracker.ietf.org/doc/draft-meunier-webbotauth-registry/, Oct 2026
+- Origin: scenario output/2026-12-07/trust/scenario.md
+- Baseline: as of 2026-12-07, The only version found is the individual submission draft-meunier-webbotauth-registry-04, dated Oct 2026. No draft-ietf-webbotauth-registry was found. The page's date and the draft's adoption status were not independently confirmed by opening the datatracker page.
+- Status: open
+- Grades:
+
+### trust-2026-12-03
+- Claim: The Council and European Parliament reach a provisional agreement on the euro banknotes and coins legal tender regulation (2023/0208(COD)), including an obligation to accept cash, by 30 Jun 2027.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1749417, Dec 2025
+- Origin: scenario output/2026-12-07/trust/scenario.md
+- Baseline: as of 2026-12-07, Commission proposal 28 Jun 2023. Council negotiating position adopted 19 Dec 2025. ECON report by rapporteur Navarrete Rojas exists. No provisional agreement found in search. The procedure page was not opened, so current stage is unverified.
+- Status: open
+- Grades:
 
 ## Resolved claims
 
