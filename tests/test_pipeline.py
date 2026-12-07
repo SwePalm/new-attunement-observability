@@ -12,7 +12,7 @@ THEMES = ["labor", "trust"]
 
 
 def run(cfg, fake, **kw):
-    state = plan(cfg, themes=kw.pop("themes", THEMES), run_date=kw.pop("date", "2026-12-07"))
+    state = plan(cfg, themes=kw.pop("themes", THEMES), run_date=kw.pop("date", "2031-03-03"))
     return asyncio.run(execute(cfg, fake, state, log=lambda *_: None))
 
 
@@ -21,14 +21,14 @@ def test_a_full_run_produces_every_artifact(cfg, fake):
     state = run(cfg, fake)
     assert state["status"] == "complete" and not state["blocked"]
     for theme in THEMES:
-        folder = cfg.output_dir / "2026-12-07" / theme
+        folder = cfg.output_dir / "2031-03-03" / theme
         assert all((folder / f).exists() for f in CHAIN)
         book = L.load(cfg.ledger_dir / f"{theme}.md")
         # one claim resolved, three new bets logged
         assert len(book.live) == live_before[theme] - 1 + cfg.bets_per_theme
         text = (folder / "exploration.md").read_text()
         assert text.count("## Loop ") == 5 and "lens number 5" in text
-    assert "—" not in "".join(p.read_text() for p in (cfg.output_dir / "2026-12-07").rglob("*.md"))
+    assert "—" not in "".join(p.read_text() for p in (cfg.output_dir / "2031-03-03").rglob("*.md"))
     kinds = [c[0] for c in fake.calls]
     assert kinds.count("ask") == 10 and kinds.count("answer") == 10 and kinds.count("open") == 2
     assert abs(state["spent_usd"] - 0.10 * len(fake.calls)) < 1e-6
@@ -57,7 +57,7 @@ def test_effort_and_length_are_settings_and_every_call_is_logged(cfg, fake):
     answer_prompt = next(c[3] for c in fake.calls if c[0] == "answer")
     assert "about 700 words" in answer_prompt
     assert len(state["calls"]) == len(fake.calls) and state["calls"][0]["output"] == 500
-    assert "Where the money went" in (cfg.output_dir / "2026-12-07" / "RUN.md").read_text()
+    assert "Where the money went" in (cfg.output_dir / "2031-03-03" / "RUN.md").read_text()
 
 
 def test_running_again_does_nothing(cfg, fake):
@@ -74,8 +74,8 @@ def test_a_failed_step_blocks_one_theme_and_resumes(cfg, fake):
     assert state["status"] == "paused" and len(state["blocked"]) == 1
     blocked_theme = next(iter(state["blocked"])).split("/")[0]
     other = next(t for t in THEMES if t != blocked_theme)
-    assert (cfg.output_dir / "2026-12-07" / other / "bets.md").exists()
-    saved = json.loads((cfg.output_dir / "2026-12-07" / blocked_theme / "exploration.json").read_text())
+    assert (cfg.output_dir / "2031-03-03" / other / "bets.md").exists()
+    saved = json.loads((cfg.output_dir / "2031-03-03" / blocked_theme / "exploration.json").read_text())
     assert len(saved["loops"]) == 2 and "answer" not in saved["loops"][1]
 
     before = len(fake.calls)
@@ -102,10 +102,10 @@ def test_bad_grades_get_one_correction_round(cfg, fake):
 
 
 def test_cohorts_rotate(cfg, fake):
-    first = plan(cfg, run_date="2026-12-07")
+    first = plan(cfg, run_date="2031-03-03")
     assert first["cohort"] == "rules-and-power"
     asyncio.run(execute(cfg, fake, first, log=lambda *_: None))
-    assert plan(cfg, run_date="2026-12-14")["cohort"] == "work-and-markets"
+    assert plan(cfg, run_date="2031-03-10")["cohort"] == "work-and-markets"
 
 
 def test_close_and_lane(cfg, fake):
@@ -125,31 +125,63 @@ def test_close_and_lane(cfg, fake):
 
     report = asyncio.run(lane(cfg, fake, "openrouter/some/model", log=lambda *_: None))
     assert sorted(report["done"]) == THEMES
-    assert (cfg.output_dir / "2026-12-07" / "labor" / "lanes" / "openrouter-some-model" / "scenario.md").exists()
+    assert (cfg.output_dir / "2031-03-03" / "labor" / "lanes" / "openrouter-some-model" / "scenario.md").exists()
     assert all(c[1] == "openrouter/some/model" for c in fake.calls[-24:])
 
 
-def test_calibration_bounds_live_in_code(cfg):
-    memo = cfg.ledger_dir / "CALIBRATION.md"
-    known = {"labor-2026-08-03", "labor-2026-08-05"}
+MEMO = """# Calibration memo
+
+## Active heuristics
+
+### CAL-001
+- Heuristic: First bias.
+- Evidence: a-1 (falsified), a-2 (falsified)
+- Logged: 2030-10
+- Expires: 2031-06 (extend +3 months on re-confirmation)
+
+### CAL-002
+- Heuristic: Second bias, about to lapse.
+- Evidence: a-1 (confirmed), a-2 (confirmed)
+- Logged: 2030-10
+- Expires: 2031-01 (extend +3 months on re-confirmation)
+
+### CAL-003
+- Heuristic: Third bias.
+- Evidence: a-1 (confirmed), a-2 (confirmed)
+- Logged: 2030-12
+- Expires: 2031-04 (extend +3 months on re-confirmation)
+
+## Watch list
+
+- an older note
+
+## Retired heuristics
+
+None.
+"""
+
+
+def test_calibration_bounds_live_in_code(tmp_path):
+    memo = tmp_path / "CALIBRATION.md"
+    memo.write_text(MEMO)
+    known = {"a-1", "a-2"}
     log = calibration.apply(memo, {
-        "reconfirm": [{"id": "CAL-009", "note": "again"}, {"id": "CAL-999", "note": "?"}],
+        "reconfirm": [{"id": "CAL-003", "note": "again"}, {"id": "CAL-999", "note": "?"}],
         "add": [{"heuristic": "Invented evidence.", "evidence": "x", "claim_ids": ["fake-1", "fake-2"]},
-                {"heuristic": "Real evidence.", "evidence": "labor-2026-08-03, labor-2026-08-05",
-                 "claim_ids": sorted(known)}],
-        "retire": [{"id": "CAL-001", "reason": "seeds are retired"}],
+                {"heuristic": "Real evidence.", "evidence": "a-1, a-2", "claim_ids": sorted(known)}],
+        "retire": [{"id": "CAL-001", "reason": "no longer true"}],
         "watch": ["a pattern"],
-    }, "2027-03-01", known)
+    }, "2031-03-01", known)
     text = memo.read_text()
     joined = " | ".join(log)
-    assert "retired CAL-001" in joined and "added CAL-010" in joined and "unknown CAL-999" in joined
+    assert "retired CAL-001" in joined and "added CAL-004" in joined and "unknown CAL-999" in joined
     assert "fewer than two real claim ids" in joined
-    # CAL-008 expired 2027-01 and was not reconfirmed, so code retires it without being asked
-    assert "retired CAL-008: expired 2027-01" in joined
+    # CAL-002 expired 2031-01 and was not reconfirmed, so code retires it without being asked
+    assert "retired CAL-002: expired 2031-01" in joined
     active = text.split("## Active heuristics")[1].split("## Watch list")[0]
-    assert active.count("### CAL-") <= calibration.MAX_ACTIVE and "CAL-001" not in active
-    assert "- Expires: 2027-06" in active.split("### CAL-009")[1].split("###")[0]
-    assert "None." not in text.split("## Retired heuristics")[1]
+    assert active.count("### CAL-") == 2 and "CAL-001" not in active
+    assert "- Expires: 2031-06" in active.split("### CAL-003")[1].split("###")[0]
+    assert "None." not in text.split("## Retired heuristics")[1] and "an older note" in text
 
 
 def test_house_style_is_enforced_by_code():

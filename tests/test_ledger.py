@@ -38,7 +38,7 @@ def test_grading_only_appends_and_moves(cfg):
     grades[0] = {"id": live[0].id, "grade": "falsified", "note": "the opposite happened",
                  "source_url": "https://example.org/x", "source_date": "Dec 2026"}
     assert L.validate_grades({c.id for c in live}, grades) == []
-    tally = L.apply_grades(book, grades, "2026-12-07")
+    tally = L.apply_grades(book, grades, "2031-03-03")
     L.save(book)
     after = path.read_text(encoding="utf-8")
 
@@ -52,7 +52,7 @@ def test_grading_only_appends_and_moves(cfg):
     claims_before = sorted(ln for ln in before.split("\n") if ln.startswith("- Claim:"))
     claims_after = sorted(ln for ln in after.split("\n") if ln.startswith("- Claim:"))
     assert claims_before == claims_after
-    assert sum("2026-12-07:" in ln for ln in added) == len(live)
+    assert sum("2031-03-03:" in ln for ln in added) == len(live)
 
     reloaded = L.load(path)
     assert reloaded.find(live[0].id) in reloaded.resolved
@@ -63,11 +63,11 @@ def test_grading_twice_on_one_date_changes_nothing(cfg):
     path = cfg.ledger_dir / "trust.md"
     book = L.load(path)
     grades = [{"id": c.id, "grade": "open", "note": "nothing new"} for c in book.live]
-    L.apply_grades(book, grades, "2026-12-07")
+    L.apply_grades(book, grades, "2031-03-03")
     L.save(book)
     once = path.read_text(encoding="utf-8")
     again = L.load(path)
-    L.apply_grades(again, grades, "2026-12-07")
+    L.apply_grades(again, grades, "2031-03-03")
     L.save(again)
     assert path.read_text(encoding="utf-8") == once
 
@@ -91,23 +91,23 @@ def test_seed_claims_are_not_live():
 def test_new_claims_get_the_next_id_and_survive_a_reload(cfg):
     path = cfg.ledger_dir / "labor.md"
     book = L.load(path)
-    bet = {"claim": "Actor does thing by date.", "tests": "t", "resolve_by": "2027-03",
+    bet = {"claim": "Actor does thing by date.", "tests": "t", "resolve_by": "2031-05",
            "baseline": "not yet", "baseline_url": "https://example.org", "baseline_date": "Dec 2026",
            "pre_announced": True}
-    assert L.validate_bets([bet], "2026-12-07", 1) == []
-    ids = L.append_claims(book, "labor", [bet], "2026-12-07", "scenario output/x/labor/scenario.md")
+    assert L.validate_bets([bet], "2031-03-03", 1) == []
+    ids = L.append_claims(book, "labor", [bet], "2031-03-03", "scenario output/x/labor/scenario.md")
     L.save(book)
-    assert ids == ["labor-2026-12-01"]
+    assert ids == ["labor-2031-03-01"]
     again = L.load(path)
-    claim = again.find("labor-2026-12-01")
-    assert claim in again.live and claim.resolve_by == "2027-03" and "pre-announced" in claim.fields["Origin"]
-    assert L.append_claims(again, "labor", [bet], "2026-12-07", "x") == []   # resumed run: no duplicate
+    claim = again.find("labor-2031-03-01")
+    assert claim in again.live and claim.resolve_by == "2031-05" and "pre-announced" in claim.fields["Origin"]
+    assert L.append_claims(again, "labor", [bet], "2031-03-03", "x") == []   # resumed run: no duplicate
 
 
 def test_bets_must_be_gradeable():
     bad = {"claim": "Something", "tests": "t", "resolve_by": "soon", "baseline": "b",
            "baseline_url": "see news", "baseline_date": "Dec 2026", "pre_announced": False}
-    text = " | ".join(L.validate_bets([bad], "2026-12-07", 3))
+    text = " | ".join(L.validate_bets([bad], "2031-03-03", 3))
     assert "exactly 3" in text and "YYYY-MM" in text and "link you opened" in text
-    late = dict(bad, resolve_by="2028-01", baseline_url="https://e.org")
-    assert any("within 4 months" in p for p in L.validate_bets([late] * 3, "2026-12-07", 3))
+    late = dict(bad, resolve_by="2032-06", baseline_url="https://e.org")
+    assert any("within 4 months" in p for p in L.validate_bets([late] * 3, "2031-03-03", 3))
