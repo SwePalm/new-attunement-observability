@@ -1,4 +1,9 @@
-"""A scripted stand-in for the model, so the whole pipeline can run for free."""
+"""A scripted stand-in for the model, so the whole pipeline can run for free.
+
+Tests run on a copy of the real ledger, which grows every week. They use run
+dates far in the future (2031) so nothing in them depends on what the real
+ledger happens to contain today.
+"""
 
 import re
 import shutil
@@ -53,8 +58,14 @@ class FakeBackend:
         elif kind == "bets":
             n = int(re.search(r"find (\d+) of them", prompt).group(1))
             theme = re.search(r"Theme: (\w+)", prompt).group(1)
+            today = re.search(r"Today: (\d{4})-(\d{2})", prompt)
+            months = int(today.group(1)) * 12 + int(today.group(2)) - 1      # bets resolve 1-3 months out
+
+            def later(n):
+                return f"{(months + n) // 12}-{(months + n) % 12 + 1:02d}"
+
             data = {"bets": [{"claim": f"Actor {theme} {i} does an observable thing by a date.",
-                              "tests": "the core mechanism", "resolve_by": f"2027-0{i + 2}",
+                              "tests": "the core mechanism", "resolve_by": later(i + 1),
                               "baseline": "not yet done", "baseline_url": "https://example.org/b",
                               "baseline_date": "Dec 2026", "pre_announced": False} for i in range(n)]}
         elif kind == "calibrate":
