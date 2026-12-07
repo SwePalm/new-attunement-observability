@@ -1,5 +1,9 @@
 # Attunement Themes
 
+The 22 themes are fixed. They carry history from the v1 observatory
+(github.com/SwePalm/ai-attunement-observability); do not merge, split or
+rename them.
+
 1. Agency
 2. Trust
 3. Perception
@@ -22,16 +26,14 @@
 20. Security
 21. Belonging
 22. Meaning
-## Cohorts (METHOD_VERSION 2.2)
 
-Each run covers one cohort. Cohorts are fixed so that every theme is graded and
-swept every four weeks. Themes that repeatedly logged duplicate claims about the
-same events sit in the same cohort, so one run's dedupe pass sees them together.
+## Cohorts (METHOD_VERSION 3.0)
 
-Cohort A, institutions and markets (11):
-agency, alignment, authority, autonomy, coordination, desire, governance,
-labor, power, responsibility, security
+Four weekly cohorts, defined in `observatory.toml`, which is the file the
+program reads. One cohort per run, so every theme gets the full chain once
+every four weeks.
 
-Cohort B, people and perception (11):
-belonging, creativity, dependency, identity, intelligence, learning, meaning,
-memory, perception, trust, truth
+- rules-and-power: governance, authority, power, responsibility, security, alignment
+- work-and-markets: labor, agency, autonomy, coordination, desire
+- mind-and-knowledge: intelligence, learning, memory, perception, truth, creativity
+- self-and-others: identity, belonging, meaning, trust, dependency

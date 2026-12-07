@@ -1,0 +1,59 @@
+# Attunement Observatory, method v3 settings.
+# Everything you are likely to tune lives in this one file.
+
+[models]
+# "imagine" does the work that matters most: the question, the five-loop
+# exploration and the scenario. Keep it on the strongest model you can afford.
+imagine = "claude-opus-5-5"
+# "research" grades old claims and checks new bets against the web.
+# It is volume work with strict rules, so a cheaper model is the default.
+research = "claude-sonnet-5-5"
+# "reflect" writes the calibration memo, delta report, framework and outlook.
+reflect = "claude-opus-5-5"
+
+[effort]
+# How hard the model thinks before it answers: low, medium or high. Thinking
+# is billed as output, the expensive side, so this is a real cost lever.
+answer = "medium"     # the opening and the five exploration answers
+ask = "low"           # the five two-line questions between them
+scenario = "high"     # one call per theme, worth the extra thought
+reflect = "high"      # calibration, delta, frameworks, outlook: a few calls per cycle
+
+[budget]
+# Hard stop for one weekly run, in US dollars. The run pauses cleanly when it
+# is reached and continues where it stopped the next time you start it.
+per_run_usd = 25.0
+# Ceiling for any single model call, so one runaway step cannot eat the run.
+per_call_usd = 4.0
+# Hard stop for one cycle close (calibration, delta, frameworks, outlook).
+per_close_usd = 15.0
+
+[run]
+# How many themes are worked on at the same time. A new API organisation has
+# low rate limits, so start low; raise it if runs are slow and never throttled.
+parallel = 2
+# The exploration is five question-and-answer loops. This is the method,
+# so changing it means a new METHOD_VERSION.
+exploration_loops = 5
+# Target length of each exploration answer, in words. Without a target the
+# first trial produced answers of 4,000 to 7,600 words, which is where the
+# money went: every later call also has to read all of it again.
+answer_words = 700
+# How many bets each scenario must commit to.
+bets_per_theme = 3
+
+[framework]
+# Each model listed here writes its own five-wave framework from the same
+# 22 scenarios, and the meta-analysis compares them. Ids starting with
+# "openrouter/" go through OpenRouter (needs OPENROUTER_API_KEY in .env).
+models = ["claude-opus-5-5", "claude-sonnet-5-5"]
+
+# Four fixed weekly cohorts. One cohort per run, so every theme gets the full
+# chain (grade, question, exploration, scenario, bets) once every four weeks.
+# The 22 themes are fixed and carry history back to the v1 observatory:
+# move a theme between cohorts if you like, but do not rename, merge or split.
+[cohorts]
+rules-and-power = ["governance", "authority", "power", "responsibility", "security", "alignment"]
+work-and-markets = ["labor", "agency", "autonomy", "coordination", "desire"]
+mind-and-knowledge = ["intelligence", "learning", "memory", "perception", "truth", "creativity"]
+self-and-others = ["identity", "belonging", "meaning", "trust", "dependency"]

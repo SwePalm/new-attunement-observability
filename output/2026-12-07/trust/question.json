@@ -1,0 +1,26 @@
+{
+  "question": "When your AI agent carries a signed, verifiable mandate proving it acts on your behalf, is approving that mandate still an act of trust on your part, or only a way of accepting liability for judgments you never made?",
+  "shifts": [
+    {
+      "what": "NIST published ten proposed design tenets for agent identity (non-binding). They cryptographically link each agent to the person who started it, let that person sign mandates that downstream parties can verify, send high-risk actions to a human with 'safeguards against consent fatigue', and keep tamper-evident logs for attribution. The human's part in a trust chain is being redefined as a signature plus an audit trail.",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "United Airlines blocked unauthorized personal AI agents from completing bookings. It cited exposed credentials, unintended purchases and miles redemptions, and rules that need a person to confirm things such as bag contents. Reporting notes that Amazon and eBay also block shopper agents. Companies are refusing to accept a customer's delegation until it comes with authorization and accountability they can check.",
+      "url": "https://skift.com/2026/11/11/united-airlines-moves-to-block-personal-ai-agents-from-booking-flights/",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "HKU's 'Know Your Agent' report (released Nov 3, covered Nov 30): 76% of surveyed organizations ran into agent trust, security or compliance problems in the past year, and 88% want common trustworthiness standards. It describes 'Agent Trust Capital' as a verified track record that lets businesses delegate more. The quote 'No KYA, no agent economy' presents trust as infrastructure.",
+      "url": "https://phys.org/news/2026-11-agent-gap-ai-agents-economy.html",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "Reuters Institute's Generative AI and News Report 2026, fielded in nine countries: weekly use of AI for information rose to 38%. About three-quarters of users trust AI's answers and advice, but 64% use it because it is faster and easier, and only 21% because they think it is more reliable. Ordinary people's trust in AI rests on convenience, not on checking.",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure",
+      "date": "Oct 2026"
+    }
+  ],
+  "why_now": "Since October 2026, trust has been split into two different things. Between institutions, it is being rebuilt as cryptography: agent identities, signed mandates, delegation chains that can only narrow, and append-only logs. Companies like United now refuse a customer's agent until that kind of proof exists. For individuals, the Reuters data show trust in AI resting on convenience rather than on reasons people have weighed. The two meet at one moment: a person approving a mandate. NIST itself names 'consent fatigue' as a risk there. A year ago there was no standard way for a person to authorize an agent and have strangers verify it, so the question could not have been asked. Now it is concrete. The infrastructure can prove that you delegated, but it cannot show that you judged anything. Thoughtful people will disagree on what follows. Some will say that well-scoped, revocable authorization is a modern form of trust, as signing a power of attorney is. Others will say that once trust is reduced to a verifiable signature, the human ability to size up whom to rely on is outsourced along with the task, and the person keeps only the liability."
+}

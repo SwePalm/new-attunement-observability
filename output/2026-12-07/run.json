@@ -1,0 +1,26 @@
+{
+  "method_version": "3.0",
+  "run_date": "2026-12-07",
+  "cohort": "custom",
+  "themes": [
+    "trust"
+  ],
+  "models": {
+    "imagine": "claude-opus-5-5",
+    "research": "claude-sonnet-5-5",
+    "reflect": "claude-opus-5-5"
+  },
+  "git_sha": "c8e993e",
+  "status": "complete",
+  "spent_usd": 4.5935,
+  "costs": {
+    "trust": {
+      "grade": 0.1422,
+      "question": 0.2648,
+      "explore": 3.6192,
+      "scenario": 0.3798,
+      "bets": 0.1876
+    }
+  },
+  "blocked": {}
+}
