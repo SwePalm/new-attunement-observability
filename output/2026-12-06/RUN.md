@@ -3,18 +3,20 @@
 - Method version: 3.0 (git bc6f1b3)
 - Cohort: custom
 - Models: imagine = claude-opus-5-5, research = claude-sonnet-5-5, reflect = claude-opus-5-5
-- Status: paused
-- Spent: $5.07 of $5.00 (SDK estimate)
+- Status: complete
+- Spent: $6.04 of $25.00 (SDK estimate)
 
 | theme | grade | question | explore | scenario | bets | cost |
 |---|---|---|---|---|---|---|
-| labor | done | done |  |  |  | $5.07 |
+| labor | done | done | done | done | done | $6.04 |
 
-## Blocked
+## Where the money went
 
-- **labor/explore**: claude-opus-5-5: Reached maximum budget ($0.8254921)
-
-Run `python -m observatory run` again to retry the blocked steps.
+| step | calls | cost | tokens in | tokens out |
+|---|---|---|---|---|
+| explore, answering | 1 | $0.37 | 57,219 | 3,774 |
+| scenario | 1 | $0.44 | 59,139 | 6,791 |
+| bets | 1 | $0.17 | 82,426 | 2,462 |
 
 ## Scorecard
 
