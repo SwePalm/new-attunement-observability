@@ -1,0 +1,26 @@
+{
+  "question": "Now that a weekly injection can quiet cravings and an assistant that remembers your private conversations can both pick the ads you see and complete the purchase, which of your wants are still worth the friction of feeling, weighing and acting on yourself?",
+  "shifts": [
+    {
+      "what": "Holiday 2026 is the first season in which shopping agents can complete payments, not just make suggestions. OpenAI launched a ChatGPT wallet that lets agents check out at retailers. Google is rolling out agent checkout in AI Mode and Gemini. Walmart lets shoppers give an agent a spending cap of $50, $100 or $200. In an Okta survey, 31% of consumers said they would let an agent buy without reviewing the purchase first, and among early adopters that rose to 62%.",
+      "url": "https://digiday.com/marketing/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "Salesforce reports that AI and agents influenced about one in four online dollars of Cyber Week sales ($77.5B of $352.4B). One in five shoppers started inside an AI tool. Shoppers using AI spent 27% more, and nearly a third of visits to brand websites came from non-human traffic. This is vendor data, and other analyses put fully agent-completed purchases under 1%, so the bigger shift is AI shaping what people want before checkout, not autonomous buying.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "ChatGPT ads expanded to the UK, Mexico, Brazil, Japan and South Korea on August 11, 2026. The privacy policy now says ad personalization can draw on users' saved memories and past chats. According to this secondary account, it is on by default in the US and opt-in in the EU and UK. OpenAI's own help page confirms that past chats and memory can inform ads when personalization is on.",
+      "url": "https://memx.app/blog/chatgpt-uses-your-memory-for-ads/",
+      "date": "Aug 2026"
+    },
+    {
+      "what": "Clinical writing now describes GLP-1 drugs as quieting 'food noise' by damping the reward circuitry that drives both seeking and eating, which goes beyond appetite alone. Long-term effects and what happens after people stop taking the drugs are still unclear, and the drugs' wider effects on motivation are not well understood.",
+      "url": "https://www.psychiatrictimes.com/view/food-noise-and-glp-1-drugs-what-research-reveals-about-motivation-and-appetitive-drive",
+      "date": "Oct 2026"
+    }
+  ],
+  "why_now": "A year ago, wanting something still ran through the person: you felt the pull, held it for a while, chose, and paid. In the last six months that chain has started coming apart at both ends. At the front, millions of people are using a drug that turns down the pull itself. Many of them experience that as relief and a stronger sense of control, not as a loss. At the back, agents can now finish the purchase within a spending cap, and the assistant guiding the search now runs ads chosen from what you have told it in confidence. This lands hardest in the space between those ends, where a want is noticed, kept or let go. That space is getting shorter and is increasingly mediated by systems that profit from it. The question is sharp because the evidence points both ways. People welcome having unwanted wants quieted, and AI-assisted shoppers spend more. Yet only a minority trust agents to buy unseen. One thoughtful person will say that most wanting is noise and handing it off frees attention. Another will say that the friction of wanting is how you find out who you are. The question asks people to draw that line themselves now, while the systems are still deciding where it falls."
+}

@@ -1,0 +1,26 @@
+{
+  "question": "When an always-on agent has already decided what you notice, what gets offered to you and what gets drafted, is your tap on \"approve\" still your decision?",
+  "shifts": [
+    {
+      "what": "Anthropic opened a research preview of Claude Duet on 21 Oct 2026. It checks connected accounts in the background, messages the user first with a morning brief, picks out priorities and drafts replies without asking, and waits for approval only before it sends, spends, signs or deletes.",
+      "url": "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "On 22 Oct, Walmart announced 'Agent Profiles' for third-party shopping agents such as Meta's Muse. Users choose between approving every purchase or setting a spending limit, and Walmart compares it to adding an authorized user to a credit card. Amazon blocks outside agents and pushes its own. Per the same article, OpenAI launched its always-on agents, called dots, in September.",
+      "url": "https://techxplore.com/news/2026-10-walmart-ai-agents-anthropic.html",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "ChatGPT Wallet launched on 13 Nov. A dot finds the items, and the user confirms each purchase with Face ID or a fingerprint using a payment token that works for one transaction only. Spending limits and category controls are planned for later.",
+      "url": "https://www.cnbc.com/2026/11/13/openai-chatgpt-wallet-dot-purchases.html",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "The European Commission proposed the Digital Fairness Act on 11 Nov 2026. Article 26 would have consumers pick one of three settings for agents that conclude contracts: confirm every contract, confirm only above limits they set, or no confirmations. Paid placements and other conflicts of interest would always need confirmation. Details come from a secondary summary, not the official text; the proposal is not yet law and probably won't apply before 2028.",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-digital-fairness-act-ai-agents-20261124/",
+      "date": "Nov 2026"
+    }
+  ],
+  "why_now": "In about six weeks this autumn, the big AI labs, a major retailer, the card networks and the EU all settled on the same safeguard for self-determination: the human approves at the moment of action. But the same products moved the actual choosing earlier. The agent watches your accounts, decides what deserves your attention, compares the options and drafts the action before you are asked anything. So the approval tap is becoming the official proof that a person decided, just as the judgment behind it moves somewhere else. A year ago agents mostly waited to be asked, and this question would have been hypothetical; now it is shipping to paying users and being written into proposed law. Thoughtful people split on it. One view is that approving a well-chosen proposal is a sensible way to delegate, like signing what a trusted assistant prepared. The other is that a habit of tapping 'yes' to a curated menu wears down the judging and choosing the tap is supposed to show."
+}

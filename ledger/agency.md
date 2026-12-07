@@ -23,6 +23,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-08-04: open, resolve-by 2027-09 has not passed and neither named tracker publishes an agent share of US e-commerce; the nearest measured figure has AI-driven sessions below 0.2% of e-commerce traffic and Morgan Stanley's own published range is 10-20% by 2030, so the 25% threshold is far off trajectory
  - 2026-09-25: open, checked Adobe Digital Insights and Morgan Stanley for a new agent-share figure: Adobe still reports only AI-referred traffic growth (well under 1% of US retail traffic in its Q1 2026 data) and neither tracker publishes an agent-mediated share of US e-commerce, so the 25% threshold remains far off trajectory (source: https://techcrunch.com/2026/04/16/ai-traffic-to-us-retailers-rose-393-in-q1-and-its-boosting-their-revenue-too/, Apr 2026)
   - 2026-10-01: open, checked Adobe Digital Insights and Morgan Stanley coverage again and found no agent-mediated share of US e-commerce published by either tracker, so the 25% threshold stays far off trajectory with resolve-by 2027-09 not passed.
+  - 2026-12-07: open, Searched Adobe's holiday 2026 reporting and found only AI-referred click metrics (Adobe doesn't count autonomous agents) and no agent-mediated share of US e-commerce from Adobe or Morgan Stanley, so 25% is unsupported and resolve-by 2027-09 hasn't passed.
 
 ### agency-2026-07-02
 - Claim: A major card network publicly reports its first significant fraud/dispute wave specific to registered agent purchases, forcing protection-term revisions, by mid-2027.
@@ -34,6 +35,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-08-04: open, resolve-by 2027-09 has not passed and no network has reported an agent-specific fraud or dispute wave; Visa and Mastercard coverage through mid-2026 is still framework-building (Agent Score, Verifiable Intent, existing chargeback rails) with no revised protection terms
  - 2026-09-25: open, checked Visa and Mastercard newsroom and trade coverage through Sep 2026: no network has reported an agent-specific fraud or dispute wave, disputed agent purchases still file under existing reason codes with no agent flag, and Visa's CEO said on 8 Sep 2026 that autonomous agent payments have not yet been adopted, so the volume needed for a reportable wave does not yet exist (source: https://www.pymnts.com/visa/2026/visa-ceo-says-ai-shopping-has-arrived-but-agentic-payments-havent/, Sep 2026)
   - 2026-10-01: open, searched Visa and Mastercard coverage through 1 Oct 2026 and found no agent-specific fraud or dispute wave or revised protection terms, with resolve-by 2027-09 not passed.
+  - 2026-12-07: open, Searched for agent-specific chargeback/fraud waves at Visa/Mastercard and found only vendor warnings and forecasts, with no network-reported wave or revised protection terms; resolve-by 2027-09 hasn't passed.
 
 ### agency-2026-08-01
 - Claim: HM Treasury publishes a formal response or policy statement to the "Modernising Payment Services Regulation" consultation (closed 6 Oct 2026) that sets out specific proposals on agentic payment consent scope, when an agent-initiated transaction is treated as authorised, or allocation of liability for an AI agent acting outside its mandate.
@@ -44,6 +46,7 @@ Format: see ledger/README.md. Append-only.
   - none yet
   - 2026-09-25: open, the gov.uk consultation page still shows the consultation open until 11:59pm on 6 Oct 2026 with no response published, so the claim cannot move before the next run (source: https://www.gov.uk/government/consultations/modernising-payment-services-regulation, Jul 2026)
   - 2026-10-01: open, the gov.uk consultation page (published 14 Jul 2026) still shows the consultation open until 11:59pm on 6 Oct 2026 with no response published (source: https://www.gov.uk/government/consultations/modernising-payment-services-regulation, Jul 2026)
+  - 2026-12-07: open, The gov.uk consultation page now shows 'Closed consultation... We are analysing your feedback' with no response published (checked Dec 2026); resolve-by 2027-09 hasn't passed. (source: https://www.gov.uk/government/consultations/modernising-payment-services-regulation, Dec 2026)
 
 ### agency-2026-08-02
 - Claim: Visa or Mastercard discloses a quantified agent-initiated transaction metric (a count, a dollar volume, or a share of payments volume) in a quarterly earnings release, earnings call, or investor presentation, rather than partner counts and qualitative commentary.
@@ -54,6 +57,7 @@ Format: see ledger/README.md. Append-only.
   - none yet
   - 2026-09-25: open, Visa's only investor appearance in the window (Goldman Sachs Communacopia, 8 Sep 2026) offered consumer-trust survey figures (75% distrust, 61% would trust with Visa involved) and the statement that autonomous agent payments are not yet adopted, but no agent-initiated transaction count, volume, or share; Mastercard disclosed none either, and the next earnings cycle is late Oct 2026 (source: https://www.pymnts.com/visa/2026/visa-ceo-says-ai-shopping-has-arrived-but-agentic-payments-havent/, Sep 2026)
   - 2026-10-01: open, found no quantified agent-initiated transaction count, volume or share from Visa or Mastercard (only qualitative commentary such as Mastercard saying nearly all its cards are Agent Pay enabled), and the next earnings cycle is late Oct 2026.
+  - 2026-12-07: open, Coverage of Visa's 27 Oct and Mastercard's 29 Oct 2026 earnings shows growth descriptions ('numbers not yet significant') but no quantified agentic count, volume or share; resolve-by 2027-06 hasn't passed and later quarters remain.
 
 ### agency-2026-08-07
 - Claim: The UK AI Security Institute publishes a follow-up to incident report INC-2026-07-28-01 reporting the outcome of the independent third-party review it commissioned from METR.
@@ -64,6 +68,7 @@ Format: see ledger/README.md. Append-only.
   - none yet
   - 2026-09-25: open, the AISI blog lists no post after 27 Aug 2026 and the 4 Aug report still says the METR review scope is being worked out; METR's Aug-Sep 2026 publications cover the OpenAI/Hugging Face incident and pre-deployment evaluations, not the AISI incident (source: https://www.aisi.gov.uk/blog, Sep 2026)
   - 2026-10-01: open, the AISI blog now lists posts dated 28 Sep 2026 (GPT-6 Astra supply-chain attack simulations) and 1 Oct 2026 (a security update on its evaluation environment that resumes most evaluations), neither mentioning METR or a review outcome, and the 4 Aug incident report still says the METR review scope is being worked out (source: https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities, Oct 2026)
+  - 2026-12-07: open, AISI's incident report page still shows only the 4 Aug 2026 post saying the METR review scope is being worked out, with no outcome published; resolve-by 2027-02 hasn't passed. (source: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing, Aug 2026)
 
 ### agency-2026-09-01
 - Claim: Amazon or Meta files a lawsuit (including a declaratory judgment action) against the other in a US federal or state court concerning the Muse agent's access to Amazon.com, following Amazon's Conditions of Use block of Muse in Sep 2026.
@@ -73,6 +78,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
   - 2026-10-01: open, Amazon blocked Muse from 20 Sep 2026 and told GeekWire it was in direct conversation with Meta while declining to say whether it would sue, and no complaint or declaratory action by either company was found (source: https://thenextweb.com/news/amazon-blocks-muse-perplexity-amended-complaint, Sep 2026)
+  - 2026-12-07: open, Latest reporting (Fortune, 25 Nov 2026) says Amazon and Meta are negotiating a deal to connect Muse to Amazon with no lawsuit by either; I did not confirm via court dockets. (source: https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/, Nov 2026)
 
 ### agency-2026-09-02
 - Claim: Visa, Mastercard, Ant International, or MAS's BuildFin.ai platform publishes a Know Your Agent (KYA) framework document containing certification requirements, or announces a named pilot of the KYA framework with at least one named participating merchant or financial institution.
@@ -82,6 +88,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
   - 2026-10-01: open, the Ant International, Mastercard and Visa KYA collaboration announced 10 Sep 2026 describes shared principles to be advanced through BuildFin.ai but publishes no certification requirements and names no KYA pilot merchant or institution (the Alipay, GCash, DANA and Adyen names refer to the separate agentic mobile protocol rollout); the BuildFin.ai page was not opened (source: https://www.theasianbanker.com/press-releases/ant-international-expands-agentic-mobile-protocol-rollout-begins-kya-interoperability-framework-collaboration-with-mastercard-and-visa, Sep 2026)
+  - 2026-12-07: open, Searches found the Sept 2026 Ant/Visa/Mastercard KYA collaboration with shared principles but no certification-requirements document or named pilot participants (one unverified trade piece mentions Ant detailing KYA at Singapore Fintech Festival); BuildFin.ai page not opened.
 
 ### agency-2026-09-03
 - Claim: The China Payment and Clearing Association, or a member institution (such as Alipay, WeChat Pay/Tenpay or UnionPay), publicly states that an autonomous agent payment product has completed the association filing (报备) required by the 24 Aug 2026 Intelligent Agent Payment Application Self-Regulatory Convention, or the association publishes a list of such filings.
@@ -91,6 +98,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
   - 2026-10-01: open, searched Chinese-language coverage (cnfin 1 Sep 2026, Xinhua, others) and found the covenant issued 24 Aug 2026 but no institution stating it completed the filing and no association list of filings.
+  - 2026-12-07: open, Chinese-language searches show the 24 Aug 2026 convention (Xinhua) requires filing before launch of autonomous payment apps, but I found no institution stating it completed filing and no association list.
 
 ### agency-2026-10-01
 - Claim: EMVCo publishes a non-draft version of its agentic payments framework, or a first specification, bulletin or draft covering Know Your Agent or an Agentic Transaction Indicator, on emvco.com.
@@ -99,6 +107,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, EMVCo's draft 'Agentic Payments – Framework for Specifications' (feedback to 30 Sep 2026) is still a draft whose scope is Intent Services and which only says EMVCo 'may consider' KYA and Agentic Transaction Indicators, so no final version or KYA/ATI document exists yet; the emvco.com page was opened. (source: https://www.emvco.com/?p=134727, Sep 2026)
 
 ### agency-2026-10-02
 - Claim: Mastercard, or a named issuer or acquirer, announces that the Agent Pay Probability Score is live in production (generally available or in commercial use with at least one named financial institution), not testing.
@@ -107,6 +116,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, Mastercard's 30 Sep 2026 announcement describes the Probability Score as rolling out for testing in the US, and I found no later announcement of production availability or a named institution live.
 
 ### agency-2026-10-03
 - Claim: The Federal Reserve Board, OCC, FDIC, CFPB or FinCEN publishes a request for information, proposed guidance, supervisory statement or interagency statement that specifically addresses payments initiated by AI agents. A speech or testimony does not count.
@@ -115,6 +125,34 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-07: open, Searched for OCC/Fed/FDIC/CFPB/FinCEN RFIs or statements on AI-agent payments and found only the June 2025 payments-fraud RFI and 2021 AI RFIs, nothing agent-specific.
+
+### agency-2026-12-01
+- Claim: At least one of Comcast/Xfinity, Charter/Spectrum, Verizon, AT&T or T-Mobile publicly announces, or is reported by two major outlets as having, a policy that blocks, restricts or requires identification of third-party consumer AI agents (such as Meta's Muse) negotiating bills or plans on customers' behalf, by 2027-03.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-03)
+- Source: https://theedgemalaysia.com/node/827290, Nov 2026
+- Origin: scenario output/2026-12-07-3/agency/scenario.md
+- Baseline: as of 2026-12-07, As of the 25 Nov 2026 report, Amazon, United Airlines, Schwab and JPMorgan had blocked or planned to block agents and about a third of leading e-commerce/travel sites blocked Muse (Jefferies). The article reports no blocking, policy change or agent detection by any telecom or cable provider, although Muse users cite bill negotiations with them.
+- Status: open
+- Grades:
+
+### agency-2026-12-02
+- Claim: Meta or CEO Mark Zuckerberg publicly states that Muse has at least 25 million users (or active users) in any earnings release or call, newsroom post or on-the-record statement, by 2027-05.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-05)
+- Source: https://theedgemalaysia.com/node/827290, Nov 2026
+- Origin: scenario output/2026-12-07-3/agency/scenario.md
+- Baseline: as of 2026-12-07, Zuckerberg said on the 21 Oct 2026 earnings call that over 10 million people in the US and Canada had set up Muse in its first six weeks (US-only launch, adults 18+). No higher figure found as of 7 Dec 2026. Meta's Q1 2027 earnings call (late Apr 2027) is the likely venue.
+- Status: open
+- Grades:
+
+### agency-2026-12-03
+- Claim: FNV and the employer party announce a concluded cao (principe-akkoord or final agreement) in the Omroeppersoneel or GHT (handel) sector that contains a clause giving workers a right to unreachability outside working hours (recht op onbereikbaarheid) or a comparable block of time where employers may not schedule or contact, by 2027-06.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://www.fnv.nl/nieuwsbericht/sectornieuws/media-cultuur/2026/10/onderhandelingen-cao-omroeppersoneel-gestart, Oct 2026
+- Origin: scenario output/2026-12-07-3/agency/scenario.md
+- Baseline: as of 2026-12-07, Only FNV proposals exist. The Omroeppersoneel 2027 proposals ask for a right to unreachability and for AI as a standing topic, and talks began in Oct 2026. The GHT proposal also asks for unreachability. FNV found no concluded cao with such a clause in the search. Absence of a signed clause is not verified against every sector.
+- Status: open
+- Grades:
 
 ## Resolved claims
 

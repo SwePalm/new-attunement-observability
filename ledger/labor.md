@@ -33,6 +33,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-09-25: open, the August report (released 3 Sep 2026) lifts the year-to-date AI-cited total only to 116,175 after AI fell to 3,462 cuts in August, its lowest month since December 2025, so about 33,800 more are needed in September to December against a sharply slowing monthly run rate (source: https://www.challengergray.com/wp-content/uploads/2026/09/Challenger-Report-August-2026.pdf, Sep 2026)
  - 2026-10-01: open, the Challenger September report (released 1 Oct 2026) lifts the year-to-date AI-cited total to 120,136 (about 21% of all cuts) after AI was the fifth-most cited reason in September at 3,961 cuts, so about 29,900 more are needed in October to December against a recent run rate near 4,000 a month (source: https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026.pdf, Oct 2026)
  - 2026-12-06: open, Challenger's November report puts year-to-date AI-cited cuts at 142,393 (October was 1,265, November 20,992), so about 7,600 more are needed in December to pass 150,000 and the claim has not resolved (full-year figure comes in January 2027).
+ - 2026-12-07: open, Coverage of Challenger's November report (Dec 2026) confirms 142,393 AI-cited cuts year to date, so about 7,600 more in December are needed and the full-year figure comes in January 2027.
 
 ### labor-2026-07-02
 - Claim: US entry-level postings remain at least 25% below the early-2023 baseline through mid-2027 (no recovery), per S&P Global or equivalent tracking.
@@ -44,6 +45,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-09-25: open, no entry-level series reading against the early-2023 baseline was published in the interval; Indeed's 24 Sep 2026 snapshot shows its overall postings index posting its first positive year-over-year reading in almost four years, a mild counter-signal, while Indeed's latest level breakdown (Jul 2026) still had entry-level postings down 6.3% from January 2025 (source: https://hiringlab.indeed.com/2026/09/24/us-labor-market-snapshot-september-2026/, Sep 2026)
  - 2026-10-01: open, no new entry-level series reading against the early-2023 baseline was found in the interval (a September 2026 PwC-based summary says ordinary entry-level postings fell 10% since 2019, a different baseline), and the 25%-below-2023 test cannot resolve before 2027-09
  - 2026-12-06: open, No new entry-level series measured against the early-2023 baseline was found, and the mid-2027 test cannot resolve before 2027-09.
+ - 2026-12-07: open, No new entry-level series measured against the early-2023 baseline was found, and the mid-2027 test cannot resolve before 2027-09.
 
 ### labor-2026-07-03
 - Claim: At least five additional major US collective bargaining agreements add AI notice-and-bargain provisions by mid-2027.
@@ -55,6 +57,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-09-25: open, a second qualifying agreement landed: about 1,900 Blizzard Entertainment workers ratified a first contract with Microsoft on 9 Sep 2026 requiring that the impacts of any AI implementation materially affecting union work be bargained before implementation, taking the count since logging to two of five, with NYSNA's Brooklyn Methodist contract (about 1,600 nurses, ratified 28 Aug 2026) carrying AI safeguards whose notice-and-bargain mechanics are not public (source: https://kotaku.com/blizzard-workers-union-contract-microsoft-2000732422, Sep 2026)
  - 2026-10-01: open, no new qualifying major US agreement found in the interval; the CBS News 24/7 WGAE contract (about 60 workers, Apr 2026) and MissionWired (about 136 workers, May 2026) both predate this window or are not major, so the count stays at two of five (UUP/SUNY, Blizzard) (source: https://nabetcwa.org/news/missionwired-members-ratify-first-contract-and-win-ai-protections, May 2026)
  - 2026-12-06: open, No new qualifying major US agreement was found in this pass; the count stays at two of five and the deadline is 2027-09.
+ - 2026-12-07: open, No new qualifying major US agreement was found, and the deadline is 2027-09.
 
 ### labor-2026-07-04
 - Claim: At least one company that replaced support staff with AI agents publicly reverses course (rehires or reinstates human support at scale) by mid-2027.
@@ -66,6 +69,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-09-25: open, no named company announced an at-scale public reinstatement of human support staff in the interval; September 2026 coverage continues to describe hybrid rollbacks and customer backlash in aggregate survey terms rather than a named public reversal, and Klarna's 2025 case still predates the window
  - 2026-10-01: open, no named company announced an at-scale public reinstatement of human support staff in the interval; searches returned only Klarna (2025) and Commonwealth Bank of Australia (2025), both predating the claim window
  - 2026-12-06: open, No named company's at-scale reinstatement of human support was found in this pass; the deadline is 2027-09.
+ - 2026-12-07: open, No named company's at-scale reinstatement of human support was found, and the deadline is 2027-09.
 
 ### labor-2026-08-01
 - Claim: At least one WARN notice filed with the Connecticut Department of Labor on or after 1 Oct 2026 discloses that the covered layoff is related to the employer's use of AI or other technological change, per the CT DOL WARN notice listing or CT DOL reporting.
@@ -77,6 +81,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, the Connecticut WARN AI-disclosure duty still takes effect 1 Oct 2026, six days after this run date, so no qualifying filing can exist yet; the CT DOL listing was not checked because the window has not opened
   - 2026-10-01: open, the duty took effect 1 Oct 2026 (Public Act 26-15) and the claim window opened yesterday; no CT DOL WARN listing dated on or after 1 Oct 2026 could be checked (WARN trackers show filings only through 28 Aug 2026, and the CT DOL listing page did not resolve), so this is unverified rather than negative
   - 2026-12-06: open, I did not obtain a CT DOL WARN listing dated on or after 1 Oct 2026 to check, so this is unverified rather than negative; the window runs to 2027-04.
+  - 2026-12-07: open, No CT DOL WARN listing dated on or after 1 Oct 2026 could be checked, so this is unverified rather than negative, and the window runs to 2027-04.
 
 ### labor-2026-08-02
 - Claim: Colorado's amended AI Act (SB 26-189) takes effect on 1 Jan 2027 with no further statutory postponement of that date enacted by the Colorado General Assembly.
@@ -88,6 +93,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, the General Assembly's bill record shows SB 26-189 signed 14 May 2026 with operative provisions effective 1 Jan 2027 and no later 2026 bill or special session altering that date (source: https://leg.colorado.gov/bills/sb26-189, Sep 2026)
   - 2026-10-01: open, no special session or later bill altering the 1 Jan 2027 effective date of SB 26-189 was found (the Colorado special-session coverage retrieved concerned the earlier 2025 delay), consistent with the 25 Sep check of the General Assembly bill record
   - 2026-12-06: open, Coverage found (May–July 2026) confirms signing on 14 May 2026 and a 1 Jan 2027 effective date, with no special session or further delay found, though the xAI litigation could affect enforcement; resolves by 2027-03.
+  - 2026-12-07: open, Nothing new found on a further delay of the 1 Jan 2027 date, and the effective date has not yet arrived.
 
 ### labor-2026-08-04
 - Claim: The European Commission opens non-communication infringement proceedings against at least ten EU member states for failure to transpose the Platform Work Directive (EU) 2024/2831 by its 2 Dec 2026 deadline.
@@ -99,6 +105,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, no infringement step is possible before the 2 Dec 2026 transposition deadline; secondary coverage through September 2026 describes most member states still at draft or consultation stage (Netherlands draft bill consultation closed 24 Aug 2026), consistent with the claim but not resolving it
   - 2026-10-01: open, no infringement step is possible before the 2 Dec 2026 deadline; Italy's cabinet approved a draft transposition decree on 24 Jul 2026, but secondary coverage still shows most member states short of enacted law
   - 2026-12-06: open, The 2 Dec 2026 deadline has passed, but the Commission's non-communication letters normally follow weeks to months later, and resolve-by is 2027-06; I found no infringement package yet.
+  - 2026-12-07: open, The 2 Dec 2026 deadline has just passed and the Commission's non-communication letters normally come weeks to months later, so no package is expected yet.
 
 ### labor-2026-08-06
 - Claim: Challenger, Gray & Christmas publishes a monthly figure for its "Technological Update (possibly AI)" category alongside its artificial intelligence figure in at least one monthly job-cut report covering August through December 2026.
@@ -110,6 +117,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, the August report's reasons table carries a "Technological Update (possibly AI)" row next to the AI row but with a blank August cell and a year-to-date figure of 12 (the Montefiore positions), so the category is still tracked but no monthly figure was published for August; September to December reports remain (source: https://www.challengergray.com/wp-content/uploads/2026/09/Challenger-Report-August-2026.pdf, Sep 2026)
   - 2026-10-01: open, the September report's Table 4 again prints a "Technological Update (possibly AI)" row with a blank September cell and a year-to-date figure of 12, so no monthly figure was published for September; October to December reports remain (source: https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026.pdf, Oct 2026)
   - 2026-12-06: open, I could not retrieve the October or November report tables (the Challenger blog summaries do not show the Technological Update row, and a third-party page returned 403), so whether a monthly figure was printed is unverified; the December report (due January 2027) remains.
+  - 2026-12-07: open, The November coverage I found gave headline and AI figures only, not the Technological Update row, so it is unverified and the December report is still due in January 2027.
 
 ### labor-2026-08-07
 - Claim: The New York State Nurses Association's 2026 class-action grievance against Montefiore Medical Center over the elimination of 12 utilization review nursing positions reaches a published arbitration decision, or a settlement or reinstatement announced by NYSNA or Montefiore.
@@ -121,6 +129,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, no arbitration decision, settlement or reinstatement found; NYSNA's press page for August to September 2026 lists merger testimony and a Brooklyn Methodist ratification but nothing on the Montefiore utilization review grievance, and the latest outlet coverage (Bloomberg Law, 17 Jul 2026) reports only the filing (source: https://www.nysna.org/press, Sep 2026)
   - 2026-10-01: open, no arbitration decision, settlement or reinstatement found; NYSNA's 4 Sep 2026 update says the layoffs took effect and the nurses are still challenging them, and no later announcement was located (source: https://www.nysna.org/newsletters/nysna-update-september-4-2026, Sep 2026)
   - 2026-12-06: open, Not rechecked this run beyond the earlier NYSNA 4 Sep 2026 update; no arbitration decision or settlement is known, and resolve-by is 2027-03.
+  - 2026-12-07: open, No arbitration decision or settlement is known, and resolve-by is 2027-03.
 
 ### labor-2026-08-08
 - Claim: Challenger, Gray & Christmas's full-year 2026 report records total announced hiring plans above the full-year 2025 total, sustaining the year-to-date 25% increase through year end.
@@ -132,6 +141,7 @@ Format: see ledger/README.md. Append-only.
   - 2026-09-25: open, year-to-date announced hiring through August is 119,825, up 37% on 2025, but the full-year 2025 total of 507,647 was dominated by September (117,313) and October (283,138), so 2026 needs about 388,000 announced hires in September to December against a 2026 monthly average near 15,000; the claim's year-to-date framing understates the bar (source: https://www.challengergray.com/wp-content/uploads/2026/09/Challenger-Report-August-2026.pdf, Sep 2026)
   - 2026-10-01: open, year-to-date announced hiring through September is 210,612, up 3% on 2025 (the seasonal surge was muted at 90,787 in September against 117,313 a year earlier), so 2026 needs about 297,100 more in October to December to pass the 2025 total of 507,647, where October 2025 alone was 283,138 (source: https://www.challengergray.com/wp-content/uploads/2026/10/Challenger-Report-September-2026.pdf, Oct 2026)
   - 2026-12-06: open, Challenger's October report shows year-to-date hiring plans of 655,304 (up 34% on 488,077 per the report text, headline says 26%), already above the 2025 full-year total of 507,647, but the full-year 2026 report has not been published (due January 2027) so this is not formally resolved, and the phrase 'sustaining 25%' is ambiguous.
+  - 2026-12-07: open, Year-to-date hiring plans already exceed the 2025 total per the October report, but the full-year report is not out until January 2027.
 
 ### labor-2026-09-02
 - Claim: Oracle's Form 10-Q for the quarter ending 30 Nov 2026 reports a total estimated cost for its 2026 Restructuring Plan (the plan Oracle ties to adopting and integrating AI across functions) above $2.8 billion, meaning a further supplement beyond the roughly $700 million added after 31 Aug 2026.
@@ -142,6 +152,7 @@ Format: see ledger/README.md. Append-only.
   - none yet
   - 2026-10-01: open, the 10-Q for the quarter ending 30 Nov 2026 is not due until about January 2027; no earlier Oracle restructuring supplement found
   - 2026-12-06: open, The 10-Q for the quarter ending 30 Nov 2026 is not due until about January 2027, so there is nothing to check yet.
+  - 2026-12-07: open, This waits on a single event with a known future date, the Oracle 10-Q for the quarter ending 30 Nov 2026, expected about January 2027.
 
 ### labor-2026-09-03
 - Claim: Germany's Federal Ministry of Labour and Social Affairs (BMAS) publishes a Referentenentwurf (ministry draft bill) transposing the Platform Work Directive (EU) 2024/2831 by 31 Dec 2026, on bmas.de or as reported by two reputable German outlets.
@@ -152,6 +163,7 @@ Format: see ledger/README.md. Append-only.
   - none yet
   - 2026-10-01: open, no BMAS Referentenentwurf found on bmas.de or in German outlets; a 3 Sep 2026 German trade piece states none had been published, and the Bundestag answer of 24 Apr 2026 says only that BMAS is preparing one (source: https://www.bundestag.de/presse/hib/kurzmeldungen-1167478, Apr 2026)
   - 2026-12-06: open, Searches turned up no BMAS Referentenentwurf (latest items are the April 2026 Bundestag answers saying one is in preparation); deadline 31 Dec 2026 not yet passed, and bmas.de was not directly checked.
+  - 2026-12-07: open, No BMAS Referentenentwurf was found and the 31 Dec 2026 deadline has not passed, but bmas.de was not directly opened.
 
 ### labor-2026-10-03
 - Claim: The first regional or pilot collective agreement of IG Metall's 2026 metal and electrical round, concluded by 31 Dec 2026, contains an explicit provision or side declaration on Künstliche Intelligenz (AI) in its text or in IG Metall's or Gesamtmetall's announcement of the deal.
@@ -161,6 +173,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
  - 2026-12-06: open, The pilot deal was reached 26 Nov 2026 (Baden-Württemberg/NRW) and IG Metall's press release and the DGB summary mention no KI/AI, but I did not read the agreement text or Gesamtmetall's announcement, so the claim is not resolved; resolve-by is 2027-01.
+ - 2026-12-07: open, Search of coverage of the 26 Nov 2026 pilot deal (Baden-Württemberg/NRW) found no KI provision, but I did not read the agreement text or Gesamtmetall's announcement, and the claim resolves by 2027-01.
 
 ### labor-2026-10-04
 - Claim: A business group, trade association or employer files a court challenge (state or federal) to California SB 947, SB 951 or AB 1883, as shown on a court docket or reported by two reputable outlets.
@@ -170,6 +183,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
  - 2026-12-06: open, A search for lawsuits against SB 947, SB 951 or AB 1883 found no court challenge or news report so far; the window runs to 2026-12 and has not closed.
+ - 2026-12-07: open, A search found no court challenge or news report of a suit against SB 947, SB 951 or AB 1883 so far, but the window runs through 2026-12 and has not closed.
 
 ### labor-2026-12-01
 - Claim: The PCAOB (Board or staff) publishes a new staff spotlight, staff guidance document or proposed standard amendment dated 7 Dec 2026 to 31 Mar 2027 that specifically addresses auditor supervision or review of output produced by generative-AI or agentic tools (e.g., reviewer reliance, documentation of review).
@@ -179,6 +193,7 @@ Format: see ledger/README.md. Append-only.
 - Baseline: as of 2026-12-06, As of Dec 2026 the only PCAOB staff spotlight specifically on generative AI is the July 2024 one; a search found no 2026 PCAOB generative-AI spotlight. Staff guidance in late 2025 covered electronic-information reliability under AS 1105 (secondary-source report).
 - Status: open
 - Grades:
+ - 2026-12-07: open, The window starts 7 Dec 2026, today, and no PCAOB document on supervising generative-AI output dated in the window has appeared, so it is not resolved.
 
 ### labor-2026-12-02
 - Claim: The PCAOB announces a settled or litigated disciplinary order against a registered audit firm or named auditor between 7 Dec 2026 and 30 Sep 2027 whose published findings cite deficient supervision, review or documentation of work produced with AI or automated tools.
@@ -188,6 +203,7 @@ Format: see ledger/README.md. Append-only.
 - Baseline: as of 2026-12-06, Bloomberg Government headlined on 10 Nov 2026 that the PCAOB created a specialty enforcement unit targeting AI misuse. I could read only the headline. I found no PCAOB order citing AI-related review failures.
 - Status: open
 - Grades:
+ - 2026-12-07: open, No PCAOB order citing AI-related review failures is known and the window runs to 2027-09.
 
 ### labor-2026-12-03
 - Claim: A Big Four firm (Deloitte, PwC, EY or KPMG) publicly announces a program that gives junior or associate audit staff access to senior reviewers' recorded AI-agent sessions or reasoning transcripts, or scored expectations recorded before agent output, as a training or review tool, by 30 Jun 2027.
@@ -195,6 +211,34 @@ Format: see ledger/README.md. Append-only.
 - Source: https://www.aol.com/articles/big-fours-ai-revolution-problem-111001677.html, 2026
 - Origin: scenario output/2026-12-06/labor/scenario.md
 - Baseline: as of 2026-12-06, Big Four firms are retraining juniors to supervise AI output (PwC, Deloitte, EY coverage from 2026). I found no announcement of a transcript-sharing or recorded-expectation program.
+- Status: open
+- Grades:
+ - 2026-12-07: open, No Big Four transcript-sharing or recorded-expectation program announcement was found and the deadline is 2027-06.
+
+### labor-2026-12-04
+- Claim: By June 2027, a named professional-indemnity insurer or MGA for architects and engineers (e.g. Beazley, Hiscox, Travelers, CNA, Berkley, AXA XL) publishes a proposal form, policy condition or endorsement that requires documented human review or sign-off of AI-generated design or calculation output as a condition of cover or a premium credit.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://www.brownejacobson.com/insights/the-word-february-2026/pi-insurers-questions-about-clients-ai-usage, Feb 2026
+- Origin: scenario output/2026-12-07-3/labor/scenario.md
+- Baseline: as of 2026-12-07, As of Dec 2026, broker and law-firm commentary (Browne Jacobson, DAC Beachcroft, Lockton) says insurers may ask whether a human reviews AI work product, but no insurer form, condition or endorsement imposing a verification requirement was found. Not checked in Swedish, German or other non-English sources.
+- Status: open
+- Grades:
+
+### labor-2026-12-05
+- Claim: By April 2027, a technical-worker union (Prospect, Unite, IG Metall, Sveriges Ingenjörer, Unionen or Engineers Australia's union arm) publishes a bargaining demand, model clause or campaign document asking for protected paid time to do work without AI tools (skills-maintenance or 'making' time) for non-supervisory technical roles.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-04)
+- Source: https://laborcenter.berkeley.edu/negotiating-tech/, Dec 2026
+- Origin: scenario output/2026-12-07-3/labor/scenario.md
+- Baseline: as of 2026-12-07, As of Dec 2026, no union document asking for AI-free work time was found. Existing AI bargaining clauses cover training, union involvement and working time (Eurofound; Berkeley Labor Center inventory). Not checked in Swedish or German sources.
+- Status: open
+- Grades:
+
+### labor-2026-12-06
+- Claim: By September 2027, a licensing or professional regulator in engineering, accounting, medicine or law (e.g. a US state engineering board, NCEES, ICAEW, a medical royal college or a state bar) adopts a binding rule that requires licence holders who use generative AI in reserved work to log a minimum amount of unassisted practice for renewal or signing authority.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-09)
+- Source: https://www.insurancebusinessmag.com/us/news/construction/ai-wont-sink-aande-firms--poor-governance-will-593872.aspx, Dec 2026
+- Origin: scenario output/2026-12-07-3/labor/scenario.md
+- Baseline: as of 2026-12-07, As of Dec 2026, searches found only guidance on disclosure, supervision and verification of AI use. They found no regulator rule requiring unassisted-practice hours, and insurer commentary stops at oversight questions.
 - Status: open
 - Grades:
 
