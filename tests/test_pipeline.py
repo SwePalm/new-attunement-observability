@@ -198,3 +198,16 @@ def test_a_second_run_on_the_same_day_gets_its_own_folder(cfg, fake):
     assert f"- {first['run_date']}:" in (cfg.ledger_dir / "trust.md").read_text()   # true date in the ledger
     from observatory.close import latest_dives
     assert set(latest_dives(cfg)) == {"labor", "trust"}
+
+
+def test_a_close_that_hit_its_budget_can_continue(cfg, fake):
+    from dataclasses import replace
+    run(cfg, fake)
+    fake.cost = 6.0                                  # 15 dollar cap: three calls
+    state = asyncio.run(close(cfg, fake, partial=True, log=lambda *_: None))
+    assert state["status"] == "paused" and "--budget" in " ".join(state["notes"])
+    out = cfg.output_dir / f"cycle-{state['close_date']}"
+    assert not (out / "outlook.md").exists()
+    fake.cost = 0.01
+    state = asyncio.run(close(replace(cfg, per_close_usd=40.0), fake, partial=True, log=lambda *_: None))
+    assert state["status"] == "complete" and (out / "outlook.md").exists() and (out / "meta.md").exists()

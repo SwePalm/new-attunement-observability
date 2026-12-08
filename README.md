@@ -86,11 +86,13 @@ on the budget, continue with a higher cap: `./automation/weekly.sh --budget 40`.
 ## Every four weeks
 
 ```bash
-python -m observatory close
+./automation/close.sh
 ```
 
-Writes `output/cycle-<date>/`: calibration, delta report, one framework per
-model in `[framework] models`, the meta-analysis, and the outlook.
+Runs `python -m observatory close` on its own branch and opens a pull
+request. It writes `output/cycle-<date>/`: calibration, delta report, one
+framework per model in `[framework] models`, the meta-analysis, and the
+outlook. Start reading with `outlook.md`.
 
 ## Comparing models
 
