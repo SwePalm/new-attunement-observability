@@ -44,6 +44,7 @@ Format: see ledger/README.md. Append-only.
  - 2026-08-04: open, adjacent but not on point: the Belgian APD investigated an AI conversational app (May 2026) covering free-text sensitive data, storage periods, transparency on internal processing and model retraining, but no DPA has yet framed an inquiry specifically around persistent memory profiles (source: https://www.gibsondunn.com/gibson-dunn-europe-data-protection-july-2026/, Jul 2026)
  - 2026-09-25: open, checked English and Italian sources (Garante decisions through 3 Sep 2026, Irish DPC, a 24 Sep 2026 EU data-and-AI enforcement roundup) and found AI chatbot enforcement on consent, age and deepfakes but no inquiry framed around persistent memory profiles (source: https://www.stephensonharwood.com/insights/neural-network-september-2026/, Sep 2026)
  - 2026-10-02: open, no DPA inquiry framed around persistent AI memory profiles; found only commentary that the ICO and EU regulators are interested in chatbot memory and a Korean PIPC adequacy review of Naver's AI search agent (27 May 2026), neither a formal inquiry into memory profiles
+ - 2026-12-08: open, Searched for a DPA inquiry into chatbot memory or personalization and found only older general chatbot actions (Italy/OpenAI, Replika, Poland, Ireland/Grok), none framed around persistent memory profiles; resolve-by is Sep 2027.
 
 ### identity-2026-08-01
 - Claim: OpenID Foundation members approve OpenID Connect Ephemeral Subject Identifier 1.0 as a Final Specification in the vote scheduled for 16 to 30 Sep 2026.
@@ -138,6 +139,7 @@ Format: see ledger/README.md. Append-only.
 - Grades:
   - none yet
   - 2026-10-02: open, d-you launches 2 Jan 2027 so no user, activation or download figure can exist yet; searches in German found only launch coverage (checked https://www.bundesregierung.de/breg-de/aktuelles/digital-wallet-2452384)
+  - 2026-12-08: open, d-you launches 2 Jan 2027 so no user figure can exist yet; I did not search again because the launch date is the single future event this waits on.
 
 ### identity-2026-10-01
 - Claim: Apple launches driver's licence and state ID support in Apple Wallet in Utah, shown by an Apple, Utah Driver License Division or major-outlet launch report.
@@ -146,6 +148,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-08: open, Nov 2026 9to5Mac coverage still describes Utah as upcoming (Virginia and Oklahoma already live) with no announced date, and I found no launch report; resolve-by Dec 2026 has not passed. (source: https://9to5mac.com/2026/11/03/apple-wallet-drivers-licenses-coming-to-three-new-states-soon/, Nov 2026)
 
 ### identity-2026-10-02
 - Claim: At least one of JPMorgan Chase, Bank of America, Citi, Wells Fargo or Capital One publicly confirms (press release, newsroom, help page or named spokesperson) that it accepts a mobile driver's licence or verifiable digital credential for customer identification at account opening, following the 8 Sep 2026 FinCEN and bank-regulator FAQs.
@@ -154,6 +157,7 @@ Format: see ledger/README.md. Append-only.
 - Status: open
 - Grades:
   - none yet
+ - 2026-12-08: open, Confirmed the 8 Sep 2026 FinCEN and agency FAQs exist, but searches found no confirmation from any of the five named banks that they accept mDLs for account opening.
 
 ### identity-2026-10-03
 - Claim: South Africa's Department of Home Affairs begins issuing the smartphone digital ID credential to members of the public beyond ministers and officials (a pilot counts), shown by a Home Affairs, gov.za or major South African outlet report.
@@ -172,6 +176,7 @@ Format: see ledger/README.md. Append-only.
 - Baseline: as of 2026-12-08, L 49 was introduced on 8 Oct 2026 and the minister hopes it takes effect in January 2027. No source found confirming a final vote. Earlier target dates of 31 Mar 2026 and Jul 2026 both slipped.
 - Status: open
 - Grades:
+ - 2026-12-08: open, L 49 was introduced 8 Oct 2026 and Danish Erhverv and secondary sources say it is still in Folketing proceedings; I found no final vote and could not reach an official ft.dk status page, and the resolve-by of Mar 2027 has not passed.
 
 ### identity-2026-12-02
 - Claim: The Judicial Conference Standing Committee on Rules approves a revised or re-proposed Federal Rule of Evidence 707 (machine-generated evidence), or sends it to the Judicial Conference for final approval, at its June 2027 meeting.
@@ -181,6 +186,7 @@ Format: see ledger/README.md. Append-only.
 - Baseline: as of 2026-12-08, At its 3-4 Jun 2026 meeting the Standing Committee decided 'not to recommend action on Rule 707 at this time' and sent it back for revision and further study. No revised draft has been approved.
 - Status: open
 - Grades:
+ - 2026-12-08: open, Waits on the Standing Committee's June 2027 meeting, a single scheduled future event, so I did not search.
 
 ### identity-2026-12-03
 - Claim: A bill is introduced in at least one US state legislature's 2027 session that sets a maximum retention period or mandatory expiry for AI-derived inferences or profiles about minors held by a chatbot, household-agent or parenting app. Deletion on request does not count. Introduction must be shown on the legislature's official bill page, dated 1 Jan to 31 Mar 2027.
@@ -188,6 +194,34 @@ Format: see ledger/README.md. Append-only.
 - Source: https://apcp.assembly.ca.gov/media/1143, Dec 2026
 - Origin: scenario output/2026-12-08/identity/scenario.md
 - Baseline: as of 2026-12-08, Searches on 7 Dec 2026 found no such bill. California SB 1119 and AB 2023 define 'persistent conversational memory' and the GUARD Act (S. 4199) defines 'inferences', but none shows an inference-expiry rule. Absence is not exhaustively verified, so the grader should check LegiScan for 2027 bills.
+- Status: open
+- Grades:
+ - 2026-12-08: open, The window of 1 Jan to 31 Mar 2027 has not started, so no qualifying dated bill page can exist yet; I did not search LegiScan.
+
+### identity-2026-12-04
+- Claim: A Chinese court or labour arbitration commission publishes a decision (via a court website, People's Court Daily, or a state outlet such as people.cn or China Daily) that rules on an employer's continued use of a departed employee's AI clone, 'digital employee' or distilled skill model, by 2027-03.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-03)
+- Source: https://www.caixinglobal.com/2026-06-15/cover-story-when-employees-leave-their-ai-clones-carry-on-working-102454093.html, Jun 2026
+- Origin: scenario output/2026-12-08-2/identity/scenario.md
+- Baseline: as of 2026-12-08, As of Dec 2026 no ruling squarely decides ownership or continued use of a departed employee's AI clone. Closest are the Hangzhou AI-replacement dismissal ruling (Apr 2026) and a Shanghai voice-cloning liability ruling. Caixin (Jun 2026) says defending against cloning remains legally difficult.
+- Status: open
+- Grades:
+
+### identity-2026-12-05
+- Claim: Workday, ServiceNow, SAP SuccessFactors or UKG announces a generally available AI agent that conducts the first-line conversation with an employee over a workplace grievance or employee-relations case, announced in its newsroom or release notes, by 2027-06.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-06)
+- Source: https://www.lewissilkin.com/insights/2026/11/05/managing-ai-generated-grievances, Nov 2026
+- Origin: scenario output/2026-12-08-2/identity/scenario.md
+- Baseline: as of 2026-12-08, Law-firm commentary in 2026 covers employees using AI to draft grievances. No search found a Workday, ServiceNow, SAP or UKG agent that conducts a grievance or resolution conversation. Status today is absent, but not exhaustively checked in vendor release notes.
+- Status: open
+- Grades:
+
+### identity-2026-12-06
+- Claim: Microsoft, Zoom, Workday or Salesforce publishes documentation for a personal AI agent, avatar or twin feature that, by default, archives, expires or lowers the authority of that agent when its employee-owner leaves the company (decay-by-default rather than retain-by-default), by 2027-09.
+- Horizon: 0–12 months (logged 2026-12, resolve by 2027-09)
+- Source: https://gowlingwlg.com/en/insights-resources/articles/2026/emerging-employment-law-issues-for-employers, 2026
+- Origin: scenario output/2026-12-08-2/identity/scenario.md
+- Baseline: as of 2026-12-08, No vendor policy on departing employees' twins was found. Gowling WLG (2026) says the law is unsettled and tells employers to address ownership in contracts. Zoom's custom avatar is on sale as an add-on, but no offboarding default is documented.
 - Status: open
 - Grades:
 

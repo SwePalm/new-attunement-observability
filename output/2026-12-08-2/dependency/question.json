@@ -1,0 +1,26 @@
+{
+  "question": "Now that governments are requiring AI to be designed against emotional dependence, and taking a companion away has been shown to cause real grief, should a person's reliance on an AI be treated as a harm to design out or as an attachment they have a right to keep?",
+  "shifts": [
+    {
+      "what": "China's rules for human-like AI services took effect on 15 July 2026. Providers must limit emotional dependence, show warnings when users seem to rely on the AI too much, and remind adults of their usage time after two continuous hours. The rules also ban virtual companions and virtual relatives for minors. Dependence is now something a regulator enforces against, not just something researchers study.",
+      "url": "https://www.sciencetimes.com/articles/62676/20261001/china-moves-regulate-ai-relationships-people-form-emotional-bonds-chatbots.htm",
+      "date": "Oct 2026"
+    },
+    {
+      "what": "A study of 89 posts and about 3,400 comments and replies on the Chinese platform RedNote (April to August 2026) looked at how users reacted as their AI companions changed or disappeared under the new rules. Users tried to keep, move or rebuild their companions. Saving the old chat logs did not bring back the shared memories or the familiar feel of the relationship. Users also organized together to push back against the platforms and the regulations.",
+      "url": "https://arxiv.org/abs/2609.15482",
+      "date": "Sep 2026"
+    },
+    {
+      "what": "A catalog of 30 disruptions across companion platforms, analyzed with Reddit data over time, found that each disruption was followed right away by more anxiety, stress, suicidal expression and grief in user communities. The responses were worse when the relationship was cut off abruptly and when users got little help moving on. These are community-level associations, not proven causes.",
+      "url": "https://arxiv.org/abs/2609.16907",
+      "date": "Sep 2026"
+    },
+    {
+      "what": "The European Commission's proposed EU KIDS Act (17 Sep 2026, not yet law) would bar AI companions and general chatbots used by minors from design features 'likely to create emotional dependencies.' Analysts point out that nobody yet knows where ordinary support ends and harmful dependency begins, or how to test for harm that builds up over many conversations. Separately, a June 2026 study done with OpenAI found that dependence often starts by accident during everyday task-oriented use. Five-minute daily personal chats over 28 days moved users' preferred source of support about 10% away from humans and toward AI.",
+      "url": "https://techpolicy.press/europe-wants-to-regulate-ai-friends-but-how-do-you-curb-dependency",
+      "date": "Oct 2026"
+    }
+  ],
+  "why_now": "A year ago, dependency on AI was mostly a research concern and something individuals worried about. By the second half of 2026 it had become a legal category. China now enforces against it, and the EU has proposed a ban on designs that create it. That makes institutions, not users, the judges of which attachments count as harm. The same months produced the first systematic evidence that the cure can hurt too. People who lost or saw changes to their companions showed grief and distress, and saved chat logs could not restore the relationship. Meanwhile, the June study shows that this dependence grows out of ordinary everyday use, not only from companion apps, so the line regulators are trying to draw runs through almost everyone's daily life. The observatory's tension between what gets outsourced and what gets lost now plays out at two levels. One is what people hand over to the AI. The other is the judgment about their own attachments that may pass to platforms and governments. Someone who prioritizes autonomy and someone who prioritizes protection would answer this question very differently, and neither answer is obviously wrong."
+}

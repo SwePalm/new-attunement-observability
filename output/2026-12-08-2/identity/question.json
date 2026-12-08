@@ -1,0 +1,21 @@
+{
+  "question": "When AI twins trained on someone's meetings, emails and decisions are consulted in their place by colleagues, recruiters and students, is that twin's judgment still part of who the person is, or has it become a product that whoever built it can own and keep using?",
+  "shifts": [
+    {
+      "what": "Denmark's parliament passed a law on 3 December 2026, in force from 1 January 2027, that makes publishing a realistic AI imitation of a person's appearance, voice or movements unlawful without their consent. Protection lasts 50 years after death, with an exception for parody and satire. Source is a sponsored Managing IP article by a Danish IP law firm, the only one reporting the final vote; October 2026 coverage still described the bill as pending.",
+      "url": "https://www.managingip.com/article/2h96j5tqrc3b8m7mfrfuo/sponsored-content/denmarks-unique-deepfake-law-a-new-copyright-based-tool-for-dsa-takedowns-by-individuals",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "Employers have started building twins of how their staff think. Bloor Research has built twins for its roughly 50 staff, trained on their meetings, calls and documents, and uses them for phased retirement and to cover maternity leave. Josh Bersin's company lets colleagues query staff twins about projects and accounts. Experts still disagree over whether the employee or the employer owns the twin and who is responsible for what it does.",
+      "url": "https://www.bloorresearch.com/human-digital-twin-market-is-arriving/",
+      "date": "Sep 2026"
+    },
+    {
+      "what": "Consumer twins are being consulted in place of real people at scale. TwinCafe (Viven AI) claims hundreds of thousands of twins, mostly in India, and aims for 1 million users by the end of 2026. Recruiters talk to a candidate's twin before the candidate, students consult a professor's twin, and clients talk to an expert's twin before booking a paid session.",
+      "url": "https://www.ciol.com/tech/twin-cafe-targets-1-million-users-digital-twin-education-12629690",
+      "date": "Oct 2026"
+    }
+  ],
+  "why_now": "For years the fear about identity and AI was about surfaces, a fake face or a cloned voice. This month the law began answering it: Denmark now treats a copy of how you look and sound as something you must consent to, even after death. Meanwhile, a deeper kind of copy has gone into routine use with no matching rule. These twins model how a person judges, remembers and decides. Workplaces build them from material the company already owns, and recruiters, students and clients consult them before or instead of the person. Nobody has settled who owns one or what happens to it when the person leaves. A year ago this question couldn't have been asked: the law didn't protect likeness yet, and nobody was meeting job candidates through their twins. Two thoughtful people can split on it. One will say judgment that has been turned into a model and is speaking without you is still part of you, so it deserves at least the protection your face now gets. The other will say a pattern drawn from your work output, sitting on your employer's systems, was never your identity at all. And it names a real gap: the parts of a person that matter most are the hardest to protect."
+}
