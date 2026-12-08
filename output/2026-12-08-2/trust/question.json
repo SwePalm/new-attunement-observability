@@ -1,0 +1,21 @@
+{
+  "question": "Now that the law requires AI output to carry machine-readable marks and the companies making it say nothing else will reliably tell real from fake, is it still worth keeping your own judgment about what is real, or is trusting the label now the more responsible thing to do?",
+  "shifts": [
+    {
+      "what": "On 2 December 2026 the EU AI Act's Article 50(2) took effect. Generative AI providers must now add machine-readable marks to their output, with fines of up to €15M or 3% of global turnover. The same day, Instagram started cutting off recommendations for realistic AI posts that aren't disclosed. Labels are becoming the official way to decide what is real. Yet the same week, fakes carrying OpenAI watermarks (a fabricated Spanish election video and fake images of Australian MP Helen Haines) spread anyway, and AI-made patient photos from Turkish clinics carried no label at all.",
+      "url": "https://www.resemble.ai/resources/the-deepfake-watchlist-week-of-november-27-to-december-3-2026",
+      "date": "Dec 2026"
+    },
+    {
+      "what": "A newsletter dated 23 November 2026 reports that OpenAI and Meta told the federal Advisory Committee on Evidence Rules (meeting of 15 October 2026) that they don't expect a reliable way to detect AI-generated content. The committee is still weighing draft Rule 901(c), which would make the party offering a piece of evidence prove it is authentic once the other side shows it was likely faked. In practice, the people building these systems are saying neither human nor machine inspection will settle the question. The newsletter quotes neither company directly and points to an October 2026 Reuters report as background, which I didn't open.",
+      "url": "https://blog.pagefreezer.com/osint-on-the-record-newsletter-nov-2026",
+      "date": "Nov 2026"
+    },
+    {
+      "what": "A Talker Research survey for MD Live by Evernorth (published 2 November 2026) found that 63% of people who use AI for health have followed its advice without checking with a provider. 60% would believe the AI even if it contradicted their doctor. 49% acted on the advice after realising it didn't fully fit their situation. People are already handing over judgment, not just checking it. The survey was commissioned by a company that sells healthcare, so it has a stake in the result.",
+      "url": "https://www.digitalinformationworld.com/2026/11/are-americans-trusting-ai-chatbots-too-much-with-their-health.html",
+      "date": "Nov 2026"
+    }
+  ],
+  "why_now": "Until recently, trusting what you saw meant your own judgment: looking closely, weighing the source, noticing when something felt off. In the last few months that job has been formally handed to machines. Since 2 December, EU law requires AI output to carry machine-readable marks, and platforms now penalise content that isn't disclosed. Meanwhile OpenAI and Meta have told US evidence-rule makers that reliable detection is not coming. Together these two shifts change what trusting well means. One reading: a person's own judgment is now outmatched, and the responsible move is to defer to labels and provenance. The other reading: labels are patchy, often never checked, and say nothing when they're missing, as the watermarked fakes that spread anyway and the unlabelled clinic photos show. On that view, giving up your own judgment is exactly what the observatory exists to notice. The health survey shows the deferring is already happening. The question could not have been asked a year ago, when marks weren't mandatory and the industry hadn't publicly given up on detection. The previous question on this theme asked about authorising agents to act for us. This one is about whether we still look for ourselves."
+}

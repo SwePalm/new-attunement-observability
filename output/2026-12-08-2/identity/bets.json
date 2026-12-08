@@ -1,0 +1,36 @@
+{
+  "ids": [
+    "identity-2026-12-04",
+    "identity-2026-12-05",
+    "identity-2026-12-06"
+  ],
+  "bets": [
+    {
+      "claim": "A Chinese court or labour arbitration commission publishes a decision (via a court website, People's Court Daily, or a state outlet such as people.cn or China Daily) that rules on an employer's continued use of a departed employee's AI clone, 'digital employee' or distilled skill model, by 2027-03.",
+      "tests": "Whether disputes over a Delegate that outlives its principal reach adjudication. Retention-by-default depends on the answer being 'the employer may keep it'. A ruling for the employee would count against the scenario. Chosen because China, not the US or EU, is where clone-of-colleague tools and rulings are moving first.",
+      "resolve_by": "2027-03",
+      "baseline": "As of Dec 2026 no ruling squarely decides ownership or continued use of a departed employee's AI clone. Closest are the Hangzhou AI-replacement dismissal ruling (Apr 2026) and a Shanghai voice-cloning liability ruling. Caixin (Jun 2026) says defending against cloning remains legally difficult.",
+      "baseline_url": "https://www.caixinglobal.com/2026-06-15/cover-story-when-employees-leave-their-ai-clones-carry-on-working-102454093.html",
+      "baseline_date": "Jun 2026",
+      "pre_announced": false
+    },
+    {
+      "claim": "Workday, ServiceNow, SAP SuccessFactors or UKG announces a generally available AI agent that conducts the first-line conversation with an employee over a workplace grievance or employee-relations case, announced in its newsroom or release notes, by 2027-06.",
+      "tests": "The Repair Assist joint: proxy resolution entering HR software as a product. Failure to appear by mid-2027 would suggest the scenario's 2030 timeline is too fast. The bet covers the platform step only, not the manager-side Delegate apology.",
+      "resolve_by": "2027-06",
+      "baseline": "Law-firm commentary in 2026 covers employees using AI to draft grievances. No search found a Workday, ServiceNow, SAP or UKG agent that conducts a grievance or resolution conversation. Status today is absent, but not exhaustively checked in vendor release notes.",
+      "baseline_url": "https://www.lewissilkin.com/insights/2026/11/05/managing-ai-generated-grievances",
+      "baseline_date": "Nov 2026",
+      "pre_announced": false
+    },
+    {
+      "claim": "Microsoft, Zoom, Workday or Salesforce publishes documentation for a personal AI agent, avatar or twin feature that, by default, archives, expires or lowers the authority of that agent when its employee-owner leaves the company (decay-by-default rather than retain-by-default), by 2027-09.",
+      "tests": "The 'defaults' choice. If vendors ship only retain/transfer-to-employer offboarding, the Nordhaven path holds. If decay-by-default appears, it counts against the scenario.",
+      "resolve_by": "2027-09",
+      "baseline": "No vendor policy on departing employees' twins was found. Gowling WLG (2026) says the law is unsettled and tells employers to address ownership in contracts. Zoom's custom avatar is on sale as an add-on, but no offboarding default is documented.",
+      "baseline_url": "https://gowlingwlg.com/en/insights-resources/articles/2026/emerging-employment-law-issues-for-employers",
+      "baseline_date": "2026",
+      "pre_announced": false
+    }
+  ]
+}
