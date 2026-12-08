@@ -1,0 +1,40 @@
+{
+  "method_version": "3.1",
+  "close_date": "2026-12-08",
+  "since": "",
+  "models": {
+    "reflect": "claude-opus-5-5",
+    "framework": [
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
+    ]
+  },
+  "status": "complete",
+  "spent_usd": 3.2569,
+  "notes": [],
+  "themes_covered": 22,
+  "sources": {
+    "governance": "2026-12-07",
+    "authority": "2026-12-07",
+    "power": "2026-12-07",
+    "responsibility": "2026-12-07",
+    "security": "2026-12-07",
+    "alignment": "2026-12-07",
+    "labor": "2026-12-07",
+    "agency": "2026-12-07",
+    "autonomy": "2026-12-07",
+    "coordination": "2026-12-07",
+    "desire": "2026-12-07",
+    "intelligence": "2026-12-07",
+    "learning": "2026-12-07",
+    "memory": "2026-12-07",
+    "perception": "2026-12-07",
+    "truth": "2026-12-07",
+    "creativity": "2026-12-07",
+    "identity": "2026-12-08",
+    "belonging": "2026-12-08",
+    "meaning": "2026-12-08",
+    "trust": "2026-12-08",
+    "dependency": "2026-12-08"
+  }
+}
