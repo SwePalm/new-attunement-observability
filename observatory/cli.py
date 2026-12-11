@@ -28,6 +28,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--dry-run", action="store_true", help="show the plan, spend nothing")
 
     p = sub.add_parser("close", help="close the cycle: calibration, delta report, frameworks, outlook")
+    p.add_argument("--budget", type=float, help="spending cap for this close in dollars, "
+                   "overriding per_close_usd (use it to continue a close that hit its cap)")
     p.add_argument("--partial", action="store_true",
                    help="write frameworks and outlook even if some themes have no scenario yet")
 
@@ -58,6 +60,8 @@ def main(argv: list[str] | None = None) -> None:
         asyncio.run(execute(cfg, router, state))
     elif args.command == "close":
         need_key(cfg)
+        if args.budget:
+            cfg = replace(cfg, per_close_usd=args.budget)
         asyncio.run(close(cfg, router, partial=args.partial))
     elif args.command == "lane":
         if not args.model.startswith("openrouter/"):

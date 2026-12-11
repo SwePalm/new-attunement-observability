@@ -25,8 +25,9 @@ python -m observatory close           # after four weekly runs: calibration, del
 python -m observatory lane --model <id>   # another model explores the same questions
 ```
 
-`automation/weekly.sh` wraps `run` with the git steps (branch, commit, push,
-pull request), which the user prefers not to type by hand.
+`automation/weekly.sh` wraps `run`, and `automation/close.sh` wraps `close`,
+with the git steps (branch, commit, push, pull request), which the user
+prefers not to type by hand. Use the scripts unless there is a reason not to.
 
 ## When a run pauses
 

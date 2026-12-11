@@ -1,38 +1,43 @@
 # Handover: where the observatory stands
 
-Written 2026-12-07, at the end of the conversation in which method v3 was
-built. Read this first in a new conversation or a Claude Code session, then
-`README.md` for the method and `proposals/2026-12-method-v3.md` for why it
-is the way it is.
+Last updated 2026-12-08, after the first complete cycle under method v3.
+Read this first in a new conversation or a Claude Code session, then
+`README.md` for the method and `proposals/` for why it is the way it is.
 
 ## State
 
-- Method v3.0 is built, on branch `method-v3`, pull request #10.
+- Method v3.1 is on `main` and has run one full cycle: all 22 themes in four
+  cohort runs on 2026-12-07 and 2026-12-08, closed as `output/cycle-2026-12-08/`.
 - It runs on Stefan's Mac from `~/experiements/new-attunement-observability`,
   with a Python venv in `.venv` and a Claude Platform API key in `.env`. The
   key draws on the $100 monthly API credits of his Max plan. He does not want
   the key on GitHub, so there is no GitHub Actions run.
-- Three single-theme trial runs have been made (cohort "custom"):
+- Two commands do everything, git steps included:
+  `./automation/weekly.sh` for a cohort run, `./automation/close.sh` after
+  the fourth. Each ends in a pull request that Stefan merges.
 
-| Run folder | Theme | Result | Cost | Note |
-|---|---|---|---|---|
-| 2026-12-06 | labor | paused in exploration | $5.07 | unbounded answers, 4,400 to 7,600 words each |
-| 2026-12-07 | trust | complete | $4.59 | still the unbounded code |
-| 2026-12-08 | identity | complete | $1.37 | with the 700-word target and effort settings |
+## What the first cycle cost
 
-  The 2026-12-08 folder was run on 2026-12-07 with `--date`, before runs
-  could share a day. Its ledger grade lines carry 2026-12-08.
-- No full cohort has run yet. No cycle has been closed.
+| | Cost |
+|---|---|
+| One theme, full chain | $1.30 to $1.70 |
+| A cohort run (5 or 6 themes) | $7.50 to $9 |
+| Cycle close (two frameworks, meta, outlook, delta, calibration) | $3.26 |
+| A whole cycle | about $40 |
+
+The first cycle including three trial runs came to roughly $50. Early trials
+cost $4.59 and more per theme because exploration answers ran to 4,000 to
+8,000 words; `answer_words = 700` and the `[effort]` settings fixed that.
 
 ## Decisions Stefan has made
 
-- Upgrade the existing repo, not a new one. Rebuild as a program on the
-  Agent SDK with an API key.
-- Minimal bias: theme as the only ground, the model defines the question,
+- Upgrade the existing repo. Rebuild as a program on the Agent SDK with an
+  API key. Run on the Mac, review by pull request.
+- Minimal bias: theme as the only ground; the model defines the question,
   explores and writes the scenario with as little guidance as possible.
 - The exploration (five loops of question and answer) is the heart.
-- 22 themes every month, as four weekly cohorts. Budget $25 per run.
-- Run on the Mac. Review by pull request.
+- 22 themes every cycle, as four cohorts. Budget $25 per run.
+- Merged v3.1: the grader must search every claim (`proposals/2026-12-grading-depth.md`).
 
 ## Decisions made for him that he has not confirmed
 
@@ -44,30 +49,34 @@ He was told about each and did not object, which is not the same as agreeing.
    rewrite it in his own words.
 4. `answer_words = 700` for exploration answers.
 
-## What to watch
+## Open questions
 
-- **Grading depth.** In the identity trial the grader read about 28,000
-  tokens for $0.09, the bets step 200,000. It may be opening too few pages.
-  Judge after the first full cohort; there is about $60 a month of headroom
-  to spend on it (research effort, or a stronger research model).
-- **Cost per theme** is based on one sample at $1.37. The table "Where the
-  money went" in each `RUN.md` is the instrument for this.
-- **Exploration quality.** In all three trials the five lenses differed in
-  kind and the questions were sharp. Check that 700-word answers still end
-  on a finished thought.
-- **Never verified live:** the cycle close (`close`), comparison lanes
-  (`lane`), the OpenRouter path, and `automation/weekly.sh` against real
-  GitHub (it was tested in a sandbox repository only).
+- **The asker's lens repertoire.** Across themes the asker keeps reaching for
+  the same families: developmental psychology (8 of 11 themes in the first
+  two cohorts), anthropology of gift and debt, political economy,
+  phenomenology, theology. Inside one theme the five lenses differ. Stefan
+  has not decided whether this is a finding about the model (leave it, and
+  compare with a lane) or a defect (show the asker what other themes used).
+  The recommendation given was to leave it for the first cycle.
+- **Same-family frameworks.** The first meta-analysis says itself that Opus
+  and Sonnet agreeing is weak evidence. A non-Claude model in
+  `[framework] models` through OpenRouter would restore the v1 comparison.
+- **Two v2 runs never merged.** Pull requests #8 (`observatory-2026-10-02`)
+  and #9 (`observatory-2026-11-01`) hold v2 grades and claims that are not in
+  the ledger on `main`. Merging them would conflict. Options: close them and
+  keep the branches as archive, or port their ledger entries in a separate
+  step. Undecided.
+- **Cadence.** The first cycle was run in two days. From the second cycle
+  on, one cohort a week gives each claim four weeks to move before it is
+  graded again. A launchd job on the Mac calling `automation/weekly.sh` was
+  offered and not yet set up.
 
-## Next steps
+## Verified live, and not
 
-1. Finish or leave the paused labor run (`python -m observatory run --date
-   2026-12-06 --budget 8`). While it is paused, a plain `run` continues it.
-2. Merge pull request #10.
-3. First full cohort: `./automation/weekly.sh` (rules-and-power, six themes).
-4. After four cohorts: `python -m observatory close`.
-5. When the weekly run is trusted: a launchd job on the Mac that calls
-   `automation/weekly.sh`.
+- Live: `run`, `close`, `weekly.sh` against GitHub, pause and continue on a
+  budget cap, several runs on one day.
+- Sandbox only: `close.sh` (pause, continue, complete, wait for merge).
+- Never run: comparison lanes (`lane`) and the OpenRouter path.
 
 ## Working with Stefan
 

@@ -123,6 +123,7 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
     previous = cfg.output_dir / f"cycle-{finished[-1]['close_date']}" if finished else None
     budget = Budget(cfg.per_close_usd, cfg.per_call_usd, state["spent_usd"])
     state["notes"] = []
+    state["status"] = "running"      # a paused close gets a fresh attempt
 
     def save() -> None:
         state["spent_usd"] = round(budget.spent, 4)
@@ -149,7 +150,8 @@ async def close(cfg: Config, backend: Backend, *, partial: bool = False, log=pri
             await work()
         except Budget.Reached as stop:
             state["status"] = "paused"
-            state["notes"].append(str(stop))
+            state["notes"].append(f"{stop}. To continue, close again with a higher cap, "
+                                  f"for example: --budget {cfg.per_close_usd + 10:.0f}")
         except StepFailed as failure:
             state["notes"].append(f"{name}: {failure}")
             log(f"  BLOCKED {name}: {failure}")
